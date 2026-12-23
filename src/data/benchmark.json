@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-22T08:31:04.511Z",
+  "fetchedAt": "2026-12-23T08:22:54.181Z",
   "symbol": "^NSEI",
   "name": "Nifty 50",
-  "latestClose": 25373,
-  "latestDate": "2026-12-22",
+  "latestClose": 25434,
+  "latestDate": "2026-12-23",
   "windows": {
     "ytd": {
       "label": "YTD",
       "startDate": "2026-01-01",
       "benchStart": 26147,
-      "benchEnd": 25373,
-      "benchReturn": -0.0296,
+      "benchEnd": 25434,
+      "benchReturn": -0.0273,
       "portfolioReturn": null,
       "alpha": null
     },
     "1y": {
       "label": "1Y",
-      "startDate": "2025-12-22",
-      "benchStart": 26172,
-      "benchEnd": 25373,
-      "benchReturn": -0.0305,
+      "startDate": "2025-12-23",
+      "benchStart": 26177,
+      "benchEnd": 25434,
+      "benchReturn": -0.0284,
       "portfolioReturn": null,
       "alpha": null
     },
     "3y": {
       "label": "3Y",
-      "startDate": "2023-12-22",
-      "benchStart": 21349,
-      "benchEnd": 25373,
-      "benchReturn": 0.1885,
+      "startDate": "2023-12-23",
+      "benchStart": 21441,
+      "benchEnd": 25434,
+      "benchReturn": 0.1862,
       "portfolioReturn": null,
       "alpha": null
     },
     "inception": {
       "label": "Since Inception",
       "benchStart": null,
-      "benchEnd": 25373,
+      "benchEnd": 25434,
       "benchReturn": null,
       "portfolioReturn": null,
       "alpha": null
@@ -43,318 +43,313 @@
   },
   "spark1y": [
     {
-      "date": "2025-12-22",
+      "date": "2025-12-23",
       "benchIdx": 100,
       "portIdx": 100
     },
     {
-      "date": "2025-12-29",
-      "benchIdx": 99.12,
+      "date": "2025-12-30",
+      "benchIdx": 99.09,
       "portIdx": 100
     },
     {
-      "date": "2026-01-02",
-      "benchIdx": 100.6,
+      "date": "2026-01-05",
+      "benchIdx": 100.28,
       "portIdx": 100
     },
     {
-      "date": "2026-01-08",
-      "benchIdx": 98.87,
+      "date": "2026-01-09",
+      "benchIdx": 98.11,
       "portIdx": 100
     },
     {
-      "date": "2026-01-14",
-      "benchIdx": 98.07,
+      "date": "2026-01-16",
+      "benchIdx": 98.15,
       "portIdx": 100
     },
     {
-      "date": "2026-01-21",
-      "benchIdx": 96.13,
+      "date": "2026-01-22",
+      "benchIdx": 96.61,
       "portIdx": 100
     },
     {
-      "date": "2026-01-28",
-      "benchIdx": 96.83,
+      "date": "2026-01-29",
+      "benchIdx": 97.1,
       "portIdx": 100
     },
     {
-      "date": "2026-02-03",
-      "benchIdx": 98.3,
+      "date": "2026-02-04",
+      "benchIdx": 98.47,
       "portIdx": 100
     },
     {
-      "date": "2026-02-09",
-      "benchIdx": 98.83,
+      "date": "2026-02-10",
+      "benchIdx": 99.08,
       "portIdx": 100
     },
     {
-      "date": "2026-02-13",
-      "benchIdx": 97.32,
+      "date": "2026-02-16",
+      "benchIdx": 98.11,
       "portIdx": 100
     },
     {
-      "date": "2026-02-19",
-      "benchIdx": 97.26,
+      "date": "2026-02-20",
+      "benchIdx": 97.68,
       "portIdx": 100
     },
     {
-      "date": "2026-02-25",
-      "benchIdx": 97.37,
+      "date": "2026-02-26",
+      "benchIdx": 97.4,
       "portIdx": 100
     },
     {
-      "date": "2026-03-04",
-      "benchIdx": 93.54,
+      "date": "2026-03-05",
+      "benchIdx": 94.61,
       "portIdx": 100
     },
     {
-      "date": "2026-03-10",
-      "benchIdx": 92.7,
+      "date": "2026-03-11",
+      "benchIdx": 91.18,
       "portIdx": 100
     },
     {
-      "date": "2026-03-16",
+      "date": "2026-03-17",
+      "benchIdx": 90.08,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-03-23",
+      "benchIdx": 86,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-03-30",
+      "benchIdx": 85.31,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-04-07",
+      "benchIdx": 88.34,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-04-13",
+      "benchIdx": 91.08,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-04-20",
+      "benchIdx": 93.08,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-04-24",
+      "benchIdx": 91.29,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-04-30",
+      "benchIdx": 91.68,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-05-07",
+      "benchIdx": 92.93,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-05-13",
       "benchIdx": 89.44,
       "portIdx": 100
     },
     {
-      "date": "2026-03-20",
-      "benchIdx": 88.32,
+      "date": "2026-05-19",
+      "benchIdx": 90.22,
       "portIdx": 100
     },
     {
-      "date": "2026-03-27",
-      "benchIdx": 87.19,
+      "date": "2026-05-25",
+      "benchIdx": 91.81,
       "portIdx": 100
     },
     {
-      "date": "2026-04-06",
-      "benchIdx": 87.76,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-04-10",
-      "benchIdx": 91.9,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-04-17",
-      "benchIdx": 93.05,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-04-23",
-      "benchIdx": 92.36,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-04-29",
-      "benchIdx": 92.38,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-05-06",
-      "benchIdx": 92.97,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-05-12",
+      "date": "2026-06-01",
       "benchIdx": 89.33,
       "portIdx": 100
     },
     {
-      "date": "2026-05-18",
-      "benchIdx": 90.36,
+      "date": "2026-06-05",
+      "benchIdx": 89.27,
       "portIdx": 100
     },
     {
-      "date": "2026-05-22",
-      "benchIdx": 90.63,
+      "date": "2026-06-11",
+      "benchIdx": 88.48,
       "portIdx": 100
     },
     {
-      "date": "2026-05-29",
-      "benchIdx": 89.97,
+      "date": "2026-06-17",
+      "benchIdx": 92.01,
       "portIdx": 100
     },
     {
-      "date": "2026-06-04",
-      "benchIdx": 89.47,
+      "date": "2026-06-23",
+      "benchIdx": 91.01,
       "portIdx": 100
     },
     {
-      "date": "2026-06-10",
-      "benchIdx": 88.7,
+      "date": "2026-06-30",
+      "benchIdx": 91.17,
       "portIdx": 100
     },
     {
-      "date": "2026-06-16",
-      "benchIdx": 91.66,
+      "date": "2026-07-06",
+      "benchIdx": 93.33,
       "portIdx": 100
     },
     {
-      "date": "2026-06-22",
-      "benchIdx": 92.09,
+      "date": "2026-07-10",
+      "benchIdx": 92.47,
       "portIdx": 100
     },
     {
-      "date": "2026-06-29",
-      "benchIdx": 91.49,
+      "date": "2026-07-16",
+      "benchIdx": 91.96,
       "portIdx": 100
     },
     {
-      "date": "2026-07-03",
-      "benchIdx": 92.74,
+      "date": "2026-07-22",
+      "benchIdx": 91.67,
       "portIdx": 100
     },
     {
-      "date": "2026-07-09",
-      "benchIdx": 91.56,
+      "date": "2026-07-28",
+      "benchIdx": 91.63,
       "portIdx": 100
     },
     {
-      "date": "2026-07-15",
-      "benchIdx": 92,
+      "date": "2026-08-03",
+      "benchIdx": 94.64,
       "portIdx": 100
     },
     {
-      "date": "2026-07-21",
-      "benchIdx": 92.42,
+      "date": "2026-08-07",
+      "benchIdx": 93.86,
       "portIdx": 100
     },
     {
-      "date": "2026-07-27",
-      "benchIdx": 91.69,
+      "date": "2026-08-13",
+      "benchIdx": 93.2,
       "portIdx": 100
     },
     {
-      "date": "2026-07-31",
-      "benchIdx": 93.17,
+      "date": "2026-08-19",
+      "benchIdx": 91.98,
       "portIdx": 100
     },
     {
-      "date": "2026-08-06",
-      "benchIdx": 94.13,
+      "date": "2026-08-25",
+      "benchIdx": 92.96,
       "portIdx": 100
     },
     {
-      "date": "2026-08-12",
-      "benchIdx": 93.37,
+      "date": "2026-08-31",
+      "benchIdx": 91.99,
       "portIdx": 100
     },
     {
-      "date": "2026-08-18",
-      "benchIdx": 92.29,
+      "date": "2026-09-04",
+      "benchIdx": 91.29,
       "portIdx": 100
     },
     {
-      "date": "2026-08-24",
-      "benchIdx": 92.54,
+      "date": "2026-09-10",
+      "benchIdx": 89.69,
       "portIdx": 100
     },
     {
-      "date": "2026-08-28",
-      "benchIdx": 92.37,
+      "date": "2026-09-17",
+      "benchIdx": 88.9,
       "portIdx": 100
     },
     {
-      "date": "2026-09-03",
-      "benchIdx": 91.22,
+      "date": "2026-09-23",
+      "benchIdx": 89.57,
       "portIdx": 100
     },
     {
-      "date": "2026-09-09",
-      "benchIdx": 89.53,
+      "date": "2026-09-29",
+      "benchIdx": 86.78,
       "portIdx": 100
     },
     {
-      "date": "2026-09-16",
-      "benchIdx": 88.71,
+      "date": "2026-10-06",
+      "benchIdx": 87.01,
       "portIdx": 100
     },
     {
-      "date": "2026-09-22",
-      "benchIdx": 89.14,
+      "date": "2026-10-12",
+      "benchIdx": 85.43,
       "portIdx": 100
     },
     {
-      "date": "2026-09-28",
-      "benchIdx": 87.04,
+      "date": "2026-10-16",
+      "benchIdx": 88.42,
       "portIdx": 100
     },
     {
-      "date": "2026-10-05",
-      "benchIdx": 86.18,
+      "date": "2026-10-23",
+      "benchIdx": 86.34,
       "portIdx": 100
     },
     {
-      "date": "2026-10-09",
-      "benchIdx": 86.05,
+      "date": "2026-10-29",
+      "benchIdx": 87.62,
       "portIdx": 100
     },
     {
-      "date": "2026-10-15",
-      "benchIdx": 87.87,
+      "date": "2026-11-04",
+      "benchIdx": 91.53,
       "portIdx": 100
     },
     {
-      "date": "2026-10-22",
-      "benchIdx": 86.69,
+      "date": "2026-11-11",
+      "benchIdx": 96.48,
       "portIdx": 100
     },
     {
-      "date": "2026-10-28",
-      "benchIdx": 86.73,
+      "date": "2026-11-17",
+      "benchIdx": 96.98,
       "portIdx": 100
     },
     {
-      "date": "2026-11-03",
-      "benchIdx": 90.98,
+      "date": "2026-11-23",
+      "benchIdx": 96.84,
       "portIdx": 100
     },
     {
-      "date": "2026-11-09",
-      "benchIdx": 95.69,
+      "date": "2026-11-30",
+      "benchIdx": 99.9,
       "portIdx": 100
     },
     {
-      "date": "2026-11-16",
-      "benchIdx": 96.63,
+      "date": "2026-12-04",
+      "benchIdx": 98.17,
       "portIdx": 100
     },
     {
-      "date": "2026-11-20",
-      "benchIdx": 98.58,
+      "date": "2026-12-10",
+      "benchIdx": 98.25,
       "portIdx": 100
     },
     {
-      "date": "2026-11-27",
-      "benchIdx": 97.84,
+      "date": "2026-12-16",
+      "benchIdx": 98.05,
       "portIdx": 100
     },
     {
-      "date": "2026-12-03",
-      "benchIdx": 98,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-12-09",
-      "benchIdx": 99.2,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-12-15",
-      "benchIdx": 98.96,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-12-21",
-      "benchIdx": 97.67,
-      "portIdx": 100
-    },
-    {
-      "date": "2026-12-22",
-      "benchIdx": 96.95,
+      "date": "2026-12-23",
+      "benchIdx": 97.16,
       "portIdx": 100
     }
   ]
