@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-28T09:24:27.871Z",
+  "fetchedAt": "2026-12-29T09:09:14.894Z",
   "symbol": "^NSEI",
   "name": "Nifty 50",
-  "latestClose": 25346,
-  "latestDate": "2026-12-28",
+  "latestClose": 25173,
+  "latestDate": "2026-12-29",
   "windows": {
     "ytd": {
       "label": "YTD",
       "startDate": "2026-01-01",
       "benchStart": 26147,
-      "benchEnd": 25346,
-      "benchReturn": -0.0306,
+      "benchEnd": 25173,
+      "benchReturn": -0.0373,
       "portfolioReturn": null,
       "alpha": null
     },
     "1y": {
       "label": "1Y",
-      "startDate": "2025-12-28",
+      "startDate": "2025-12-29",
       "benchStart": 25942,
-      "benchEnd": 25346,
-      "benchReturn": -0.023,
+      "benchEnd": 25173,
+      "benchReturn": -0.0296,
       "portfolioReturn": null,
       "alpha": null
     },
     "3y": {
       "label": "3Y",
-      "startDate": "2023-12-28",
-      "benchStart": 21779,
-      "benchEnd": 25346,
-      "benchReturn": 0.1638,
+      "startDate": "2023-12-29",
+      "benchStart": 21731,
+      "benchEnd": 25173,
+      "benchReturn": 0.1584,
       "portfolioReturn": null,
       "alpha": null
     },
     "inception": {
       "label": "Since Inception",
       "benchStart": null,
-      "benchEnd": 25346,
+      "benchEnd": 25173,
       "benchReturn": null,
       "portfolioReturn": null,
       "alpha": null
@@ -349,7 +349,12 @@
     },
     {
       "date": "2026-12-28",
-      "benchIdx": 97.7,
+      "benchIdx": 97.88,
+      "portIdx": 100
+    },
+    {
+      "date": "2026-12-29",
+      "benchIdx": 97.04,
       "portIdx": 100
     }
   ]
