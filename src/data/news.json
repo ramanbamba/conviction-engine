@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T09:21:28.182Z",
+  "fetchedAt": "2027-01-02T08:49:45.920Z",
   "source": "google-news-rss",
   "window": "30d",
   "stocks": {
@@ -8,9 +8,30 @@
       "headlines": [
         {
           "date": "2027-01-01",
+          "title": "Bharat Electronics wins Rs 619 Cr order for communication equipment and drones",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWRIb01GblVDVG5hNUpWYkg3RTl5ZzBPMkdJMmpqYW9HVnIyeGRCVmxVX3VHYzhYX0pLWmdCYXJEWlJfY0s5c19SM2FNeTdhRDl2ZWFfS1hnS2p3ZTIwNEc1SWlrOGJBMU5oeE5xenhqNHlHXy0wcWhtSWd4dkFYNTJITVVpX1pGZkNqSUJ2WXNsRWdvUjJicEk1VEZ2bG9uWjNlT0t6ZzZGdTRmZ3g2TFFnUEFGMEVQc2c?oc=5",
+          "type": "order"
+        },
+        {
+          "date": "2027-01-01",
           "title": "Bharat Electronics CFO Bhattad Retires; Kasana Takes Interim Charge",
           "source": "scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTzQ5ZWhwaE40YUVYM0ppQTZWY0N4dUlIY0stZFV1dUNyZC1NSVNfcl96dndIYmJTX3Z5QVZiMEM0OUJUd1g2eGN0ckNqSXV0dVlvb3pUTEMzMGJtd1lNY2NQeEpEclp2bnRlSG1hT1o4Q196RmVnU3JwaVo3QkhUajNDcFpLZW9oeG5CcTJSOThmczREM2FJQzhOV2daaEtBQ0ZMbmtmUUVpYjNJc2dORElyTllmbC1hRllR?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Bharat Electronics Limited Announces Management Changes, Effective January 1, 2027",
+          "source": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSTdmR2N0anRZVGlvRzJyV2JuMmhlTENNLWNpSEZiWVhlSXpQbFctLVMtYkFPY3dKMHNEWm55VHNZWkY5SU16czRubUNzTjUyV1M2NU05UFE4eVFjOEY4NS11VWFveG9rYmhZWDBIQmpUYmw4cTJDd281MUJoSEJTY2dKSWM4ZHBqVmdMam5TRVJlT3RfM3VnY0c3bnlwQ1RTTVhJWTFNeWJXVGhNVWpzM2d0UVgxcWdoR1pkNVBXMGsxTjlWajdHay1DVEI?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Bharat Electronics Limited Announces Retirement of Damodar Bhattad S as CFO, Effective January 1, 2027",
+          "source": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVXBJTVp6SFlpR3FVcGNQSVZmZVZid3dBUHNFWU5PSkowRTVKQkFnczVtaktuNjh3OHViVnRNRmtOWnVYTFpsMncwV0tLU2dwSTdjUGVkOEVtMDN5NkF5a2hvakNFeldFVGtRUENXUWJoazRURGVmVkpQeUdPQlpURGtnSUNkV0djT01RTkxtcnM2SmlfZlpvaW9aUk5hejRVSk9UVlBWV00xVUE1LVdaLU9sOWZ3bDVYWXhZWTl5MXd5NTFhTWNob3N1V0lReE9nMDNaLXF1R2prLUVIY3RvNWltY0lCQQ?oc=5",
           "type": "news"
         },
         {
@@ -40,27 +61,6 @@
           "source": "Univest",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXlHekhXOGt0dHZrRWtWaENIeUdJWGgtZWpUbVdybm8xcDVFRUZ4bl9NY0FPM0gxN094YmQ4MXZBN0R6eU43cVcxcjd6YUVHeGFoa1VtSllRZlFjZ0FuNlZMLVdmSTB0Y2VQcHdZLWxJb1AwM3Z0T0N5bWg5OE1wNFQ1ckxtOE5tSHBlTVBfV3FZRy1q?oc=5",
           "type": "order"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Bharat Electronics Shares Rise Over 1% on Thursday",
-          "source": "재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nd3RGc3Z6Q0ZCcVJaWGxqVVUzSXNJVUp1LXJucWdpS0JidjN5ZEthUHZGXzJnZzY3azNFZVoxc3ZWYUhRem9FZEVwQ21KbXdwY2hBQUFnQkZhRmoyS2VCMUl3?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Top defence picks ahead of Budget 2027: PL Capital favours Bharat Electronics, Solar Industries",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbHpTUEd3Tno2ZWEwaWJqNFJzLTl3N1BDalVRS2lrdEFHendST2xIQmN2T0hmQk1YUjIyWDFfb2xpWUtycXJLSkdNS3ljWkhfbEdBX2tqOTRXRmQ4WFYxM0dyQV9zRk84QjFOaEVYTURieUdSSFVLcVl5ZEJSSkZONmI0SnJTTEJhV0lMQTl4dnRLc0hfX2F1MzQwZDNqdnU4VTBJX0JpeGZBQjlsY25qOGVLdjNIWHZkQ2lvRllFdmRLTXA0dnluSzE0Z0pVRkhGdi04YnpvNnI5UkN3Q0JGRDBDdzd6RXPSAewBQVVfeXFMTnJINlZlVng4YjRNU1NZb3NWeUlPUlpsUE9rYmR0NVF1QWxoY21qZnZnTW9nRDVLVXRHdGRrVHFmV19TS3pBOXRacC04ZnVwdWRkdmVuV1pVM3pyY3VvOWtCQ2JfTHNrU2VPc3hSSHpMNUN1dVVkNktaNFI3Q2tnc2VtNkl0WWFxeHRPRVB2dVR0T1dtXzYyR0ROOUxOeFFUemRKSEw2NXZRLXc0Y3VDUHB3RkhpLXBKbUFZV01CQVpkMFZiaDc2X3hHNmIxZzhSNDljcjE2azVvQUpndHZ4TGMxdmpEWnJsQmR0SGM?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Bharat Electronics - Negative Breakout: These 7 stocks closed below their 200-DMAs",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR2p3Ym9jelU3NzU1SURWblMzY01TWk5DbjIxc1FIa09DUkNMYW9FX1g5aHJXLWQxZ21oRmd5S2NldTRzZWhkZ184RU9FRjZKYlAxTXJhdkpDa0NYOE10LWdQTDctdmg3YkhiZS0wQjFzbnVfOEg0ZEFfY3JmZzNUM2RESUNxU2E4LURucGt0U3FUWUFLRHF4Z0ZyazFTZ3k5bXVSR1M0S2lsOFlZLTUydDJQMG4wanBRNHEtU19ROHdzQkY5U3pic3ZjMmFMSzhScVFvaXVFTmJKUHh2UHBOV0xuMVd0QQ?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -69,10 +69,24 @@
       "query": "ICICI Bank",
       "headlines": [
         {
+          "date": "2027-01-02",
+          "title": "Bank holiday today, 2 January: Are SBI, HDFC and ICICI Bank branches open or closed on Saturday? Check state-wise list",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTThndEJEVGVYZVdzNVZFdS1fMHBSZWFYQjhZRUlXVHNSWkFoelNiOC1iaEZxbXlPb0NtUXpCM2IzbWl6enNXODBFLWtKMlFjN1J6YXBfNGZocHVVRlhWak5LaVJwSUtpOW80LVNud2xNcmpBWTVtNzFoam1HRVowdk5OTFpRVzdmbUlKMUYydFJzNGdYSWRRbWt1OUMzU3MyVm00dkNRWXVoTWZUQ3ZfZWtINFpBRkZsMFZHV1lrT3p4REJRNmdLbURPTjl3cWN5bGRtaUNNMmpaRmdXd1RtaFM1OE9sTzBiRzJJVi11MWx0Q2ZBVmx4QkxXUlF3SlYxNGgwMDRDY21vMnQ1UG1j0gGUAkFVX3lxTE5ncVhZLU01QXQzNEJxQ1F4eFBubENzbHgzbTR0TXo2ZkVVUldXd0NuRC00QUpQWjRRNTMwVFFlOFJsYXNEXzh3d2o2cXJMbWhZNmhpMl9JT3lPc2g5c3B6YTJGSUtSQ3NyUlRZU0o2bkhtZ3diYWlKcFBucmMwUjVpc1B6QUNEVEVjQ1pDRkRfZV9ZTEZleHdfdjFrMkVtOUFHYVlKcmlYU3luaDFhUHQ2Xzc3aEhLUFJySFVWRmlGS3l1RXVHWG9fTzFqMFUwLTh0b1lScEZpRU5fd3FFcXhOREczM3BuRS1CSnpQZnc1a2N5bXZ0Z29QR29ycG1EMkdPZmoycWNZRmNtZjFWMUlVS2FUdw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach",
+          "source": "ET CIO",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWmVUc0ZreDM1NXo3eUpHcjdMQ0pLRUlTU2VLR2psTHpzMmp0ajh4aUtxZEo5OElDOFBEcURnUE5EVDhfRC1ZeEp1MU43ZU1tbkhZRWNYZE5yZ1VSeWpfRXl6MTk0ZmJ6Sm1qanBvT2ZyRjhQTUJRNlpPTUVFMTVSMnhEZFctNjZCV3ZxWWhRR3lGRlJlZDRuWDV2TDBzUXM3UUlxTnFBV05ocHp0QmFEdmlpSDdOVU1yc1pXZTZpR255R25wYzJteF90bHZqMUxZRGUxWmZGQ1VVRWdOMnljVk5BaWVvSjFaX0QzMHFtcjBLUdIB9wFBVV95cUxPb1A4VnJKc0dqZExTMktJbV83X3ZWV0xkQW01SXVhUEctMGN2bEloa29BZjFFT3I3UHM1RnQ5RzIyZDJLY3hXV3N0eHJJVUZhTVQ4SFhBZXpUdXRDWGNlZ1FHRW5KbjJ5ZndWUzNMS1dvS0ZzRE40aEFsZ3BwdVE3OUoyRUlXLTdvWWNhSEE4eXJHblZ4RnJDODh5TTVMMGdKYkJ6MzdmOWM2VzAtWjF2a1dBWkg5Z2J0YVFVY0hueklUMU9tcnM4Z1BETzV4eXBvZkNHN0ZxcmhjOS1ZdnpxV3hNZ1RDdWFlMlM4SllITW1jWE1XQ0pz?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2027-01-01",
           "title": "ICICI Bank Share Price Rises 0.89% as Lender Restores Digital Banking Services After New Year's Eve Outage",
           "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ1RUZldPREFrZnY5YjJZUWc1OExETXo3SHZsTk5HM21DS0drRXppbzhiY19QQ1FWZFcyWmtyU3Y3NmhkTFVWVVBCdXB6S3R3SHNaeE1RZklwbDJYVnA1b2ZiMHBQS2hUU3JvdmRVcWtxRWZ0amdPY095U0tGVjZaX2ctVDlsanZhaVdYa0ExOVVtaHh4S214dlJIR1lGTC1oZ0VYNjg2LUJwMkJIZXBLN2piaDY4NDRvbzdpcXN2Rno2d0ladEsxNnNJX0tHSWVINzVNZ05HMlV3SjVicnRUemoybw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ24za0MtZWxHUzJ4WXUxQllDZ1Q5VzQxb2hsNl9raWVsUzRERFFFNkRSZEpGOVhPY2RyNHhmcWZOVjY1T2xON2ZUOHJ2ZHYxcnM0UEhzblZsNmhJQkVtX0E4UVFCQURxWlN0dGRtX2dITnVRYmtWb1ltdFVrU1N0bU56ZEU2UmtjMFpFeWswSEFfNFVOZThfRFN0TXVBeTBvUEctQndhNllrLVVqd2RTTkFJeGU1UVdkQnZZbU5mLWx3NXF3dHNPaE4yQjM1OVhpdUlEZTg4MGN3LWhYUDVqZ1d4Z3g?oc=5",
           "type": "news"
         },
         {
@@ -84,44 +98,30 @@
         },
         {
           "date": "2027-01-01",
+          "title": "FD Interest Rates 2027: 5 private banks offering up to 7.5% returns on fixed deposits; beat SBI, HDFC Bank, ICICI Bank",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY2tRNV9rRnk1aXV2Qy1Oa2tTakZNMnQ1dE1zdXZ1VGxsd3dVMmpZZldYUm9oMWRTLU9tcElEZ2VFZVJKZzlxNmFkNS1DQWNWT1oza1YtTmRqMG10MkpFa2E0Tno0dWx6WHYxaE90U2ZxNWpYak5CUzBfREJmeTZQdW93QmpOcGdnZmVhLU1seHNqdGt0YWd5ZXlVWlJCekFINm1wemF3X182WEJUSXEtWnk4MnotbVVwai04X0xYMmV1aTJaMlJUWWFEM0dmVFdPcm13ZllvVTRBMjU0QkctbUVydTVxMGQtSTNwRHpqZmxGRjNZdXIteFRZS0JyYW5nMGh3dlRvOFI4em0xMVHSAZMCQVVfeXFMT3ZZVVBEMjdYcTFhZFNFb2J1WHN0LTYyV1g3N2hqRlZUcFkxb2NqcjRZZnU1NGVZdUNDanFyNzVrc0VOa09Md3hldV9JeV8yb2w1T3BqLVI0RXNHb3FNZG42dlRsWmRvU2Z0Q3A1UFlqdE82Xy0ydEx1YlFWN1kzaV8xc2dkMnpTZTZyS1ExM2hoLWZoZXh1Q216STM4OFNHUEtKYUFvM3lzTjJQSFRzSGMxYlUtakpaTGZVQ05XWkJveEswS3BQV0hUUWdLSjg5OElITDI0LXhYcW9neXNyQVVfV2xJa2tjWEwtTUdmRmN4ZnVXN3VRTkRxRG5qN1Jod2N1dXBEQ3hUMFRySF9ob0R1aGM?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
           "title": "Are SBI, HDFC, ICICI and PNB branches closed across India on New Year's Day, 1 January 2027? Check RBI bank holiday list",
           "source": "Livemint",
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxON1RGeXZXLVdTZHhmRmE3VHRCSmlCWWUyTmZMYy1uamcxZEQtLWg0d09YdUlwa2pMNHhkVEtoQXJCbGo1MW5mZUxabmU1OURSaTQ2R3R1TEc5VWc0SXA3Q1FMdG9DSFNkU29Sb1Z4QlhJUUloVFROWUZPOFk3UVVqNmFtUWZYM3FxMk5kQjV0UWpkSXhNeXU3SUxnSlpjb3l1bEdnQzA1d0xtdmV1cFIyMVRRY1EybGhMdUVDbDM2bjVTaWFsTk4yeEJaQ0p0TVVVTGR6U0dVaXM3RHdmRFpKTzJQME53dWxSWXFLWGZoOUtIeGZNWjE1b05USUVIenJhS1RPaVJWd0pUS0x5emxjQdIBlgJBVV95cUxPQUNld2NyVDctY2tfb09Sb1NsSFJJSURvOWxfekJkYVU2MEM4OXVNNE16UTFxZzdNY0doaWZwbFpJT0hUX1R5WXQwTVJjQk12QXNvUnVUdHJWdzNYcnFRR3U5NTVrT2dJcTc0enpPbG1ralg5eWNocE1yblU3ZEZFVm1MQ2dEbVZ1UXoyOWpBZ3JpeEV1MGF6WDFrVXdHaU8tUnktMHd3SFVSWmdpOW00c2JfbTFLSTVhQUVVYmFwWFFpdEt2OGtITHFoRmFkTXhHYXhWcVlPckdWSm91UEJoWk93emF0RGdKa3NCMUNYemZsUmZvbjBaenRJdGlQb0hNajh2YTk3Y2Z3Rmhvb2Z1TzRsMGVLUQ?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-31",
-          "title": "ICICI Bank App Down: Users Face Problems Accessing iMobile App and Net Banking Services",
-          "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUDFGSkNxaUtYNzdZdXVmbVlxS19YejJGenNjbHRCNGpMWkpMeDE5RlJPOG9JZk5yWndwemw2Y19IYlQ5MG8zM0p6UzBxSzBDYWxqSUtqN05PaWpDSnF2cXFBaUMxMHlZWVJQYXQ2UFJjNnk3SWRiRVNTN3Niam1hMDNLd3cwOU5semJtb0NSeFdnbzhYMHBQRnpYdVJ1YmJYbFpaM1c2a0VwS3ZreFhFcFFpM2RDLWlYWnVmYmI0XzdqUQ?oc=5",
+          "date": "2027-01-01",
+          "title": "ICICI Bank goes offline for 20 hours. Disruption raises questions amid a mystery",
+          "source": "India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ2g4YmxzUmM3UlN3cnNYaUdiUXQxcFhWeG54UFU2UzZYQTVJOVJZeUY0V2wxdnJ4WEVVUnVzcThrN2lWS054UUNXU3ZQemNEYTZoWHZWVmlMbWVWdHdRR21iNDlfTmxUT3pxZWdQWm1mRWNuNFdSQVQxLXdVV3RHcXdPcjFIeUtTLTBFa0Y0R3E0ZTJERVhrOW9rNHBWcGlsX0xEN1NmTXFUTW11SnNnRUU1VkdKT1dYdkhDdFdkekVHbWtzbWdkSnJZVmg2XzZaOE9ZSzRDNENxREpkejdWamZuNkXSAeoBQVVfeXFMUEZfX1RUU2FaX3NiYXozS2swNG95SFdkQk0tbmFFMzg4SkZUaGp1OU83OW5wNzU1UGVWMTAxSmlvWjlGZGdTSUdnRFBiZk1xMlBIZGkxR0E5cklZVlZhZ0VKakZXSDNUTGhkWVdYalF1S0xpTEh3czd4Q2w4OFJPRU16RXRsT2hZQzEwTDljX1VlZktiX0lfUlcwQWhJUkNUQjNNOV8tZEpvZnFZWGVBbVN0OWdsRmx3RVhPX2Y3N3llSV8yX1BfNzkxZ21hY3pXbUkzNGJURFJoTXNjZFBMYUFlanhXdzBNR3RR?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-31",
-          "title": "ICICI Bank restores digital banking services after technical disruption",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVJUN3ZKWm1kcmNoM211N3lMUlRGY2gzVnpOa0JwZkQxZURLeHplTHN5Q3ZpVmpoNkhlcGhRdmFVUjZRSEsyNWFqa0d5Y3BwYk9QVHoycjFMTTVFOExidzljSlZQSUdyOE94QlU5bl9UeVJyaEU2bElxZTdfQ3FuUThGSndYbzhCNlZhblBNUHFpSDAydFdLMHlNeGxuVk1zanJidmxSSUpLQURQYjVUR2ZwcnUzUUJaNm5HS1VKWl9WSXBHejZZRDhtb0lYNHVzSXBMNTU0aWRUVENZVHMyR1dfNUpHWWRrZnpxdGhMd9IB9AFBVV95cUxPR3dVV2VRWDR3ajNRVWdHN2lFTkQxR2VaLWwyNXEtMy1vVzdDSGc5ZkdEemU5ckZqSktFV0haWlhpN01UbG9jZWVSMDA0QlBYZHRrUGNicmloRlZ6OHk2ZS1zS0RBX1NzcmxOcnZwVVFsa3lxVFhyR3dMQkJkclFxU0VIRnpNWFBDOXNVbU53WFMwQ1o5ZUxzc1BRT2s1ZzhtdGxLdTc2NmlidVpQenI3RW94ZmROOHBqN2lrVEhDWmZvRWQ3UnVhdXR6Y3V6TkxvYnhZaGRnRW5BRHVpM0h3MWIzUTM0eWNWalRVRUU4N0ViLUV1?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
-          "source": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSEpnbGxrdjVWdHh6dFpMR1ZYMHRGUG9SOWdtSUhoT3I5MTlpRnc4RmVrM1U0MXl0aXhwWXVhZGREVHBwcmtlRzNSaDR6a1c3VW1iSUotUkg4RTgwaW9QMWRXV3BsVk01MlVkT1dSX2RCcXJsaVdJNy1HSnpiT0lNUm9HMEFMZFVCTHlkUWVZSmZrS0lBSXMxOThFZ21rTjk0ZndJY010bTQzTi1sWWhObEV0YXBXRXk3Vm1ZaHpiOXc5NjFGeVAyTXRMUjhXUUNSc0Z4TmMzMGRKRjA0MW5oOFBydEEtRmtuT1ZfM2YyOXFGTkJEbmUtbdIB_wFBVV95cUxOZFlxWDBlRzUzNUhlbmZ2Ynh6ZlUwT20xUHVhN2EwZ1k0elpXQ19zRmFBQTZacjZDcG80OE8yRDVqeTRqYkxmM0tlSnpXckotMzcyRmhPS2dFUkZzeElZTUs2WDc3dEYyWEdMNV83bmF2YzRqQVNiN2pIcGczMS03VktqWlRhRmZUNXhGOEhNMVFWTkFXV0d4Sm1RMGFHR2dBSk9DZ2txak1FWWFMQS1VYTFrbVZfUUdjc2t3VnA2MjdQSmg1ZTlfRk01RjlURmwySHZJdnFITVpudEoyOElLNENxeUpjZjRPQzFPbC1MVmFOYW56b2diS21HT00zRU0?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "EXPLAINED | ICICI Bank App Down Ahead of New Year 2027: When Must Banks Pay You ₹100 a Day for Failed Payments?",
-          "source": "Open Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZnBjUGdjTWpyZzNIZmNHMklBZGczemVvSTAwTk1fOXlndEVaS1NNNVRmNlQtMnd4RGxUdlpoTGM2ellMN3VRVFdYZEJoWDZWWmMtRWxTOER0U3VTWDJnaXkyUVFONkdRYmJVdmp3aEVqWWtqQmNuX21CQVZvTXhzcHdjUFF1UjJqNDJQMXlwZXVqbWVxRmp4M1BSWnJMVWQtYmxzbDQ4UmZhc1h1dzBncElTbFlFdFpGTEdRYjdKSGQ1NVo1Y1pmbzhBYmlnWTdLb0tURmEzVkRFMGM?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "‘DDoS attack detected’: ICICI Bank online banking users report login errors, iMobile app glitches",
-          "source": "Telegraph India",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX2VXa0NVN0RqN043cUM1Z3dLVGlyTnlQb3NKak0ySzlyb2VfaHZpck00Ty1iWmVxb1RieGtRS0JHRU1COGhqU1l0bjBtSzZzYmc0dF84VTZod3JmTEJsaWJTa0JUaVZTT3M5MHA1cHZXdk5CUS1OdVUteG1Yd0tzMnh3dDQtWnR1WmQtOFk4U216ckZlTjdsWDlVTmtIeWl1OUZKZWwtX0Q4NVcxdW9ES29jajNfNTZqaWdFTm5iODdVck5jejVKdWFHenMyN05lZXBjeUYzSHZWZ9IB3wFBVV95cUxNQVZIcTQ2cVowNEZFdTA3NVVsaDVJZjNMMHVEaTRKaWxDZENzUTlpTHN0WjhaWTZtY1hpU0c4eGVfSWVWS0RpdjZtc252bXVlRHdYZ2czaXI4d0lkV3pUUEg1MW1DeG01YTl6ZGN2eXhJR0lJVHJoaF9yVWFIeGk3bzg3OXcyQ2NoTjF3ZzVvdE1qYWx6RkQtQmxrTUpvTmoxaWkwTFpJYVA3bHo0SHhYUVJCRkN4VVp4UTdodW1UX3Vlcm1nMnY5SGRuWnJaREF2R0lCcTM4NGdRTmdHMHNR?oc=5",
+          "date": "2027-01-01",
+          "title": "ICICI Bank services restored after technical glitch; cyberattack concerns emerge",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNREY5Z1k4MGoxM3hIQkVveVFaM3M5WUZSSXh0Rldmb1RtY1BZbVpITTY1VnJOcnZaT3N3bmo1RTVPbm55ektObzQ0ajRWRG9mNUt4akpGTHZlcVdjem0tTU5uX1dibWRkQzdUMnlUYkZ0SXBDTVdDMmgzdU5jOTJBaU5SVWtEdEdyT2tXV1UxZ0t2WGQ5dElUWjk5aE90VExtdnlqZHcycl9PelhOMlpOWnNpenRKNjBQWTEtRVo1T1BNczhJY2lsc09pekp0Wk14bEMzS9IB2gFBVV95cUxNdHljZFRBSDJoTF82a1lSZ2RGdnlxQzd3WVBxN3ltQ0dGTHZ1TE5YMFF5d0RJTGwwdXllSHVQamkxcVRsd0JYVVRJaWJOWTViZjdEdnVRalg1cFYtRzFCbzNBOTh4U2xiSWVVXzVSeXlSUTVhdEJMdVpYUF9wcGxfNFo3Y05oV2stMjNuejNOZnZ6WFVIYkV1UXJIeFpQMUlvbVgzNDF5cGU2Z0o5aEJZM2w4OUVmaHZ2bmNVQm5DbFRQOVM4THhVUFhDd0F0RE50dHk5WUVidjJxZw?oc=5",
           "type": "news"
         }
       ],
@@ -131,24 +131,38 @@
       "query": "Praj Industries",
       "headlines": [
         {
-          "date": "2026-12-30",
-          "title": "Praj Industries to participate in Ashwamedh-Elara investor dialogue",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYl82OFl4RUhGVWFMR2poYjIyRGhTall5bGFhQ1FoRGFra2dNRms5VENMODFGTjU1SWZFN0Q4dTJIaTJDQld5WGFtTDNTVEg4WGVMa0NKNXktYVlaVk9meUdLc1JSc2ZXUEFFelVsLUZnakhONFZyOXlPVzY3OFlUYmZ2ZGRSU3hnbmVZVk1OVXFjTnRoOUJNWU5qeUpVOG1BcTc0dkpHLTMtU2VDczJkS2xfN0ptNUFDR2c?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "9 Best Ethanol Stocks In India For December 2026 - Top Picks For Investors",
+          "date": "2027-01-01",
+          "title": "9 Best Ethanol Stocks In India For January 2027 - Top Picks For Investors",
           "source": "Samco",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDME15RTBjdkxxQTE0VUdQQXRpMkU4cDFyQk9XcDFQVGFpZzJpY3diT0kxYVhpOHQySVFHUkZueUxHVGxlM2pMUV9hdlFFbGtuSXJTMGpKd3VpX1RodXlFZFBhZGhvb0tsc1NZR0oxOA?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-26",
-          "title": "PRAJ Industries (PRJ IN) — Stock Analysis, Research, Financials & Analyst Views",
-          "source": "Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2dHhtVThPMlBiR1RIRGdiQTZLOFNaZEU3VHlYaVVhXzhYWU9ldVRyR0tybTFPbW9EQnZDQ1hTUVVFMEJObnloTnZMaEZlQ1BPaDR2c3VaX25HWDNOUHkzVFRWbUhpdUFJOTgtdTNaTzg?oc=5",
+          "date": "2026-12-31",
+          "title": "Praj Industries Ltd Falls to 52-Week Low of Rs 221.05 as Sell-Off Deepens",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ2lTVWhadWl1OXhiUnZFX2RHN2Exc2wtOGpoUDN4enhucmZxRk1lY2Zmb2tZaXVUU1lRSkpQZU1KVUNVUEsyVkMyX2M4aHhfOXVydW5ucUFYNG5YQkNLZzRpMjVyVlB1Z1ZlNFEtZ0NRQThxWFZzcF9uWDJLaVpEV1F2bVNOd1JrS0w3THZsTDlNREp2QW1qMXl3cVprZVFGX2ZFTzhxVU1xNGxGOXVPUExfbEtjdw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Praj Industries Share Price Target 2030: Rs 320 Base Case",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NG04S21QMkxXRkNBQWV3azRGeGZ2dDFSWERiZHppTWZCR2VGQ1FTSE5Vb3lYOVJKY0lJYVd2NFRWRUlybkwxRFVyYVJ1Z1BNME5Qa2JuYlpZbl9FTmo1NHViSndOVzB6NGl2MnRmVHJ3QQ?oc=5",
+          "type": "rating"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Praj Industries Ltd is Rated Sell by MarketsMOJO",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHhFSWpyVzhjVXNMQkdaMkJ2aG01NHJNcnJTNmo3NVdWY0hqUlAtZl8tSThwZDRrM2JEaFREbkkzMm1VUjVvcDNiT1N5LUV6ak9tTHpIS2EtUHkyVHhpMHplMmxxc05lRGF4WTFpTnJ4UjNDVWUwN0RzdXhMcWhtWDZXN3BmZW1fOXg4Wjh4MUQ5dWx6c1JhYnlib2JkRU9PbVZzQy1zV3BZUGs3U253?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Praj Industries PRAJIND Trading Window Closure Jan 2027",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1RxNjdGZDc1YVFxSW5RRHNqaUdNS01oZ0ExaGg5WDFCNlZKRk5JdFp1R0FaVk02R0J5ek85Yzl5SllHdVAzNHRSU09zZlZRblpBdFZmSDhMaGRza0VPS0tfVUFKWERHU2J4Uk9sdmJjbnRPUlNWVGFqMFI3ODZNZ0RQcEE2STdtYmUwNUhGczFGZHByZS10ZUVUd0NqeWh0MmVMSWRUZm85blpxWUxhRWtDN0Vja3pKN2hoRjFYQTd6QnFoelFQaA?oc=5",
           "type": "news"
         },
         {
@@ -159,44 +173,152 @@
           "type": "news"
         },
         {
+          "date": "2026-12-21",
+          "title": "Praj Industries: How Is It Building Its Data Centre Business Through GenX, and How Much Revenue Can It Generate?",
+          "source": "Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQnZXNU1yS0IyYUhfV2tkOFRHRU5nNWxWQWhNVmhNQk5pQ0RObV9mNjhfNF9VSWkwaEZaR0tiSmtmZlk1TTJZNHhtLTdfemNaaFgzNmRIbU5OcW1pRG5vY3JPV3lCYWFBaDdVLU1TSVJzVk9SVjhrLXRzMXdtUnd3aWlnN3VScTZYOUtnRVBXbmFfajVNR1ZxLXpIQlpjaXhfbUM1VjJtdU5DeXBCNFJGTUxQdi1GR0tDZVV1S1I3X0FKVGhVOTRyN1VJTGNtSTREd3NfcldyQWV3akhqX2o0dWJobUgtTzZJX0JsMg?oc=5",
+          "type": "results"
+        },
+        {
           "date": "2026-12-16",
           "title": "Praj Industries Demonstrates Bio-based DMCO Fuel in US Navy Drone Flight",
           "source": "Machine Maker",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkdTRXpkOHVyWG82bl9vTDBMSjBaUi1LNmpRdmF5YlRfNWVtcWx6V0Z6RTQyLTIzMVJHYS1ORUgxTzlYMW9hMjQ3WExnN2ZteG1ZQjlYcjN4RFJPLTRwVVlMLXNoLWkwUWpJQnFSUVJJXy1pRzVzRzg3bUZ2X0d3ajhrRDZoMkczNE8wVFktZzZrdW92RnVDTkpTTmdVTklFMkMtWEpSdDJ6Zw?oc=5",
           "type": "news"
-        },
+        }
+      ],
+      "ratingSignals": [
         {
-          "date": "2026-12-15",
-          "title": "Praj Industries, JK India eAgriTech Plan 100 TPD CBG Plant JV",
-          "source": "Construction World",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0k0SVNTc1JXaFI4clc3ZVB0eFR3bWFwVXdzQXlKRmxCYld3c01ERWplT2VCa1Y1eWFvdU1LYnk0Y3RYODJOd1NJbjBiS0tBRHVJRmRYQmZIekVzQUpHa0V6Ny12R2c4N2J5Y2M2eUhJbUlCazE3a1V5ZFBoZEl4UzZSeGhmbnJkb1N1ck0yRUttSWxIZDN1MFZWczh5WmFlU0dtZGlBQUNqN2F1U3BJVGRXOFpZMXEwSHhjdExrZ0ZWUTJJODdkUW1QcmpBMEU?oc=5",
+          "date": "2026-12-29",
+          "title": "Praj Industries Share Price Target 2030: Rs 320 Base Case",
+          "broker": null,
+          "target": 320,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14NG04S21QMkxXRkNBQWV3azRGeGZ2dDFSWERiZHppTWZCR2VGQ1FTSE5Vb3lYOVJKY0lJYVd2NFRWRUlybkwxRFVyYVJ1Z1BNME5Qa2JuYlpZbl9FTmo1NHViSndOVzB6NGl2MnRmVHJ3QQ?oc=5"
+        }
+      ]
+    },
+    "MARUTI": {
+      "query": "Maruti Suzuki",
+      "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki factory inventory hits zero, dealer stocks at one-day supply",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeHJnc1JCdXQyZjVObk0yUWpwbGtMaUlud0JLd2tHME9qN1BUMmlxeUdXc19SX1htcnItRWhGSTQzY2U3bmdBYzJ5UFFpVzBJY1JiRncyd2hlUWVLTVBRRmtpNU42ZmNPb1hBMWJRSWJ5OU5PbHRCejducTNKYXZ4Nm1PQml3WDBrMlpUX2NVXzRzcXpsTUFDWm80ckR0Q1BCYUNsNlVQbjQ4cmxhLVNiVVRCSG1OVXlpNUU2X1R6Rzl1eUs2SExoMlhXUzlmcmkxN0hJNGdQMUJVZ9IB3wFBVV95cUxQYUVuZWphTGdJSmM5N1doY3E2WnV2ekdLLThCWUo4VkxfMXJSWnFjbTZGMkpKRXhXbFhWNldCaGVSNDRJNm9zMGMwa2M5VmMtM2dyZnAwR0hBM2VZd2x0MUE0YS12ajdmbHh5SndENmxrLTZIdDV0VGZhUWI2ZnoyOEx5Q3F1MUxUVjB5Z0x1Q0NDc2pvTEwxTmRhQmdvN0xET1ZYN2JXcUV6bmRHN0tJa2NCM2R4YzY2NFphTkNnMXhsMG5sNjVrb2RiZjUya0hLd2lHMFVMOEVXYUdEaVlN?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-15",
-          "title": "Praj, JK Plan 100-Tonne Daily Compressed Biogas Network",
-          "source": "Urban Acres",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5ck1pSDV0eUQyQnd1cVVKSjFtdUJsSU9mcVRJeUN5am9PSjJwSGd3enZ2SzlwandBRzZQSFpuS1dFWFJ6c3BWWXk3d1c0S0xLTElteHZqcWg3dDBfWmhTQ0htT2d0TDlOSFFSaFJZTFB3Q1VOSmdrczdn?oc=5",
+          "date": "2027-01-01",
+          "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-14",
-          "title": "Praj Industries and JK India eAgriTech ink MoU for CBG projects",
-          "source": "Renewable Watch",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWJUcXp5Sk4zM2hnd2Jrb1BhbzJFcU8temRSZEdzVHRHNmtEMm42aUlDbzNaaHZsQnVvLXZCM2NxU3dPblhuS21EdGdlU2E1UWF5emNIOExQb1FaODhhNU1QZ2lwRnBzTkhPTlRZUGEtd2IxMkt2d1I5WkkwMVNDMV9DYTBSQlhUT3dHbHYzSEFudDlVZlg0UnZ1NHc3aUx3d3FiUTdn?oc=5",
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki hit by supplier fire in December; Mahindra, Tata, Hyundai report growth",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONERuZjYzbXVoWTZadlVCNkotTlVhRnZUUnRqNGkzZmM1cFZDX0VxTXBPc2wtZE5fbGQwRTlISHk3Q3hxcE5uVzcwTnpmN3RsLTZFdjRQaWRFZW9BU19mX0JGZk9ZcHdCV2dZRHRZNDJDcjF0cnlzcjhLNmpoM0Q4WjFISEZjcUVCZlZDQmE2YW1PQ0tYUE9UNWVkOU1wXy1MaEhwSFIwSzJ5eUVuSHBqOU16TzRRcHZaQS1uTkp0ODZBZndCTnEwczA5OVNXNEMxQXVaTWpWWGdESmlz0gHiAUFVX3lxTE9oUXRWWGh3a2lOeVhTY1ZXNUl5Q1hRaGVKRXFnbGJpdnZQOUFFZFFmVnByYUtfbHNUQ3RsZGYyT0Qwd0hXTlZwVE5kSmVyZ0ZLbENIMGpLSXdsMXdkb09kNzVvdk1iOUlsbGZWU0cwSlN2SUt0ZW1kcFdvM0VET1BzaEsyZnVxMjZTY29kVmhkS1hSZjk0TWR4cmdSUTJDX0RwbXdHbWZJekJwTXd0Y08yM0x1MmgzdWhMSkpQV25iam54THFOQnQzS3VEaVliNnpFU3Y4Q1VtcEJDZ0pHWGprZnc?oc=5",
           "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki Sells Over 21 Lakh Cars In India In 2026; Reports 2 Lakh Pending Orders",
+          "source": "CarAndBike",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTFc0c1FjNHRqTWNiSFFMODdTeEp0bGRYNExpUlJ4TjB4djhWTVotVF85ZWowUVVSNVlIdFFPd2pBaXI2RWUtLXUtY0s2Q0pHWHZVM2ZsZjk2REs3UnFucWxUbXk0YmV4Q1hVb0dHampXSG9wZGFtY3g1NmhXdk4xam4yUldtSlU1M0VMSUpuUDVBa3NGLTI4N09CN0NSZHkxX2w2ZDE1bHc2YmFpaHJCampRVU5PdDhkTjlJci0tVDNxQdIBygFBVV95cUxPNUxwMXdMR1F3d2hWTXF0dU83TXlmWTRTMFN4M3p3X3lXQ01yd1Z6MEkxMWlzLU5YdW9hS24zQ0VFdzNiZkhzNktuTkV4VkpYa2taNVJkOUI2NEhhaUNkMHFackozT2I4MXUzeUlqUTRXUnV0MGlLMHNYODhGUkZMUTRIRkZfZWFFQURidTVSckprdC1aVi00UjlncjNPcWlURVpGTFpmN1FfNWtkUXZFa054UnFGV0RySWJxckxHMmR6Nk1DbTZUbzNn?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki Sales Drop 19% In Dec, Annual Sales Hit New Record",
+          "source": "Gaadiwaadi.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamxPUlZuSGlpQW5nVkVSNEMtamFCRWVacTV2OEJzd1hfcU5BSHJVa0pBTFVaejVMdUE3dW9FcGwwY2VlcWowaW41SDhwdmx4amMxc2E1ZEdXNVFfMGtVdVlNSHpmM0ZoX0hPQm04TjJEeVBfOUhNenp6MDROTmFMTHBEcElGX2FLQ2dRNjNod9IBjwFBVV95cUxPamxPUlZuSGlpQW5nVkVSNEMtamFCRWVacTV2OEJzd1hfcU5BSHJVa0pBTFVaejVMdUE3dW9FcGwwY2VlcWowaW41SDhwdmx4amMxc2E1ZEdXNVFfMGtVdVlNSHpmM0ZoX0hPQm04TjJEeVBfOUhNenp6MDROTmFMTHBEcElGX2FLQ2dRNjNodw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki eyes double-digit growth in Q4 as bookings top 2 lakh units",
+          "source": "ET Auto",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMEduQnR6d1N4SmctUnFWdEpGa1JHXzdqSDZWc2tmX1lhby03bUxwUXZ2YlVWM2NDLVJTNTcyS05paUVwcFZDa2xjQjBWNWZzbmV5U2Z5YVNJQXNVVElBejk1ZnZVSmZTTVhtbUt4M0lmQXBCN2tDMWhKQkZYS1FydXUzOU93ci00T3FmbWtIMlI1ZzE3cFc5aElCNkdEai10clZVME1sNm5yVzF2SjBZX0t2ODhvNWFNd1lIZDl0NUR6b1JpLWo0eFhxeGNRLUVNa24wbDdpTTBqTkdhVVJXbTV30gHnAUFVX3lxTE5PWmlSNGdudGRreEtXUDlkUFVHY0dfN28zMlhCT0t3bE1oRExwY3FQSnpBTzFXUXBHaFEwUUN2eVhsVGpJQjNGeU53ZjZheXlqbm5UM1hPa0MxeFZtOUxNMlc4UXRLWGE4YW5mMjRxWDNnb1kwc1VaeDJJcEFMRkgyMGtHR2paWFIzZGV1NlNFVXVkTGwxQ3BPT1RuY1MwMGdYeElyM2g1eGxBMExLQ05Yd2tENVpTVWtzazVUNzR1SEN4YjZoeEU0S0RNX052cnBCVWpLODNLSzJEU3JscE10NGlrcF92SQ?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Maruti Suzuki posts record 27.43 lakh sales in 2026",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHQ1Sm5iYUw4OXNMWVhYd0M2RGdFZzBGSFJ1MUtSVk9nYlBrVl9qWUtHWlVHdDlueDBDanB6bXdIcENDWnFXZlNfVUtpSGtrNjdsSDRtREx4bzNPV2hKb3hQVEU5ZGRsOG1vWmpWblBiYkpsUktYVUhsZW1rYUVjLXZodm9xbjFLdE9ZdTg2RlkwdDNtSFBGb1lLTXFlYjlvUmJSLVpWR3pDc1lka2U2Y2wzeHdnTktS0gG_AUFVX3lxTE1xZVJhT0ZRRWpHNmFyZUZrdkl3NEdPNWpzemlLMDdWZndoWnIxT1B6MXNmRXhPb1ZIV1VRc2NZbmpjMWVBZGZGNlF2VjRfZ3VjNm9HNmNXTWR3MmRodV9EckN1Qzd4aDJUeGFXZUVaRmlPd0NNenFVQjFLbDY1TnNSRTJrRXMtdjg5N2pMRGsyaFFxbEltYzJrNGQ0Y1hldzlwMmxuRWxmT3lvZDZDeVNhRlprdTlQd1JfOEVHdjNN?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Maruti Suzuki targets 10% Q4 growth, bets on small cars and SUV",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2Q0ZXVyQ1pTZU8tN1NSbEtGWS13X0pPRjdWOHJYb0pYY3lVXzZOSFZSa2NPblk1R1lEamh4XzVEYlNPRjBxSHRlRHM1Ykx5c3ZmTXZKM3pKeGFJNDhOVE1MaDM5aE1pOV93QmNNMkU2NE5uTm9pWHo3MkcwUk1aWjdVZFJTazBtOFBVWUs0WERYRkh4RW9nREJCd0lVeUIzUENnZXBTOVJERjZPSjJTVXFBZVdyUXZfcjdrOUhuTU9XVmhVYWRn0gHOAUFVX3lxTE5YbEJUN3ZKZjYwWUh5cG5IR0NzZnNBbmlUQW9pMGZHQldERGJGMVFwWlBZZzljWldBb21XRVE3bmlZYWZmX0dmc01Xd3BIWWFoWGFVRGRNZGpuR3NXcnNMWGlpMlFUTHpiNi0xeUV5ai1tcDIxWXM0NWV0NklIbTd2UGo5bllQY09QX1pVbjFlNElOTnVsS0I3YjdQOW9pa1JOcHBBVGgxS2tfVE9ITHBoOWQ3RU8tN1VCY2xldm5SSGEyT1dGRVFieWl6SFN3?oc=5",
+          "type": "results"
         }
       ],
       "ratingSignals": []
     },
-    "MARUTI": {
-      "query": "Maruti Suzuki",
-      "headlines": [],
-      "ratingSignals": []
-    },
     "LT": {
       "query": "Larsen & Toubro",
-      "headlines": [],
+      "headlines": [
+        {
+          "date": "2027-01-02",
+          "title": "Larsen & Toubro: Mr R. Ganesan, SVP – L&T Construction, Retires Early",
+          "source": "PSU Connect",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkhyQll3djVnUWtNYnNkdUZVcVpKc1JCazNUX0RxaGo4bDBzV2ttMk1TU2VZVXVNQW94TEdEN1doaHdkalQ3MV9VMXFORk16cm56T3hfRWJQbHliSV9TdUk0NkJzdFJyM1pWMVpsMUlXUHlGaEtaTExiSkFfYVBiNlN1U1dvTF9USGozNnVxWWNPb3A4TllCbzI4aw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Larsen & Toubro announces early retirement of Senior VP R. Ganesan",
+          "source": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1g1T1p6QzdxVDk5ZGdEZDRnaXNCOFJwVTBWZDhtUlhvNmlyUnVjSVhQS2JESmNaZG5MZUVOUlVRMmpxN1JyQ3o2NVBfNTY1MkhzZWFFbFBZNnRGbXJPSm1aZ3Uxd3ktTGdXVVE3WEtQRFpLSUlGX3pmazk1Ukl6TTBGNHNHZ2tiS1FvTFBKT0RjbE1mWmpsVVZPRDBndzVfeHc?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Larsen & Toubro advances Friday, outperforms market",
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdHpldXkyaHdNeVdNaTFxLUhVS3g3ckZ6RFRrdjRUTXVkbmlFWXRfbzdlVDltUERIcTAyb0o1TjUwQmxMS05DUUo5X1Z3TmREdE1yUkhNcEhKdEthWEh6aFh6ZzVyWFJldG5MdWdxTVRDZmJwYjVpZmZjdmU5YW1IMVc1TTRPSkVHcWtoMzBWWHRpZFAtVTFKeFBzSzRhN2FjZnVyMXlPOA?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Larsen & Toubro Completes ₹1,275 Crore Business Transfer And LTNSPL Stake Sale To Vyoma",
+          "source": "Sahi",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGk1dnlaa29ncXg0YU1yWnRYQURLTzdGWHFjOTF1VHBsQlF3bFlHUk9GQ0Q5cEt3TzFQMzF3RHNfVjR0Nkc4ckNEWU5KYjYwV3Y1S1VzR2pvSGRralpSeEpncTJMdWM5NXBkdlhWQmF1aVBreU1PbDQ1eXJ3eXJmenJJUHJYUDlzdGJ5VmlKSkt3Y3hOYjYzMUNiTXJvQWhEbG9lajRMNlVnT3ZCYXVF?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Stocks to Watch Today, January 1, 2027: Viviana Power Tech, Cupid, Larsen & Toubro, Rail Vikas Nigam and Ion Exchange",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSW1qTC1NUTA3Y0xSQ2NEUXVuSmZ6eFNhVXk1dy00aDNrUkwyb1ZQVmx3RVJSckdQZ0hlSkNSRWZQeFpIMmVESUlKT1BHT3UxRGJrY1lTNGlfVlp3S0YyS3Z6ZWRsUEh5eXQ2X2l2ZmFxVmRxTXg0OEV4bTBYa2VHb1ZPbmlGR2dVVWQ2LVNpR0Y5WklMM2VYSGJ2X2U5TWgxdVJqRE1YOHRMb0h6YVlMbzhIbklTOW5UZVhzRQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Larsen & Toubro Completes Vyoma Transfers Worth ₹1,290.71 Crore",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1kyZzVfd3QwTUJpNlM4d2FhQ3hWR0Q0eXU2YS10d0tPU0NzWXFqb0NPQXotNEQydzBkRS1LdzhFS3ZQVmdHVUowTmlhVXJtUXkwM240YVFsdEt2b0pJbUxKSE42dk0xdTh0TmI5MzFEeDZmSWltQzhWWXZGMjUtMnpBZmxBc19WS2J1WUtxTQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Larsen & Toubro climbs Thursday, underperforms market",
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmh0QlRuZnpnSUJCMzRJOVBZUlRxZHA2RmRvSTFPQUVkemFKbUdMQ2JpR3pJOFNVUURoYjN2S3dqWjZxc2VSY1VVRldhbWttZVdmdmduSDZVRnA5M1UxMFZNUTZLSVJobTBSX3dpTmJaeWg4aGlSY0Y0a3dIVmdpQnlzMHF4YmlkU25wOXBLZ3NBcmIxUmx1Nm1RZXdZblp1VnNWQUlHOEdIdw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Larsen & Toubro Transfers Data Center Business to Vyoma.AI for ₹1,275 Crore",
+          "source": "Sahi",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSk9fZ3YyMi1JU0FwY3E2cDJtQWpJMGR6UXQwZ0g5WXJ4ZF9jZnJaVjJrWDdPWEFJX1JERzRVSHVZQk9PWXRqMWxQUHY2cjd6aXBZWjQteEZrWjg3dEk2aGVoQzJhVDlnNXdMQjBLN0tHM0VoNFdjSmlYTVVEZUFTdUgtRnBubWgzLVN5U0RnZHlSWTZBRndqeC1xb2dZR1E?oc=5",
+          "type": "news"
+        }
+      ],
       "ratingSignals": []
     },
     "MANAPPURAM": {
@@ -213,7 +335,7 @@
           "date": "2027-01-01",
           "title": "JPMorgan keeps Muthoot Finance its only Overweight in gold lending and stays Neutral on IIFL Finance and Manappuram",
           "source": "Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZGY3V3J3czk3OGV3dy10S20wWUV4N01WanRzNnQzUkxGdTJoakYxRGVuMUcwU0FVODhiZVAwSGtfNERsaFJwb0FIcEFHdkhYODdLRmtBOFpWWVlPOXFxTW1IT1Zlb0thYVBsaWNHVzFUNjk5Y21iLVVOWDdsQzJmWG5xelE5ZjNmc3ZnZ2MxYWdIWmwwNlkwNHVjbktKREF5eDV5WTFtT2xOR2g4eUlYRjBjc0pHUktDYXE3aEVuM3Y1NE9TRk5kaGl6ZEwtVmdzZnBac1VVLTgxY0tvTUpUTU1SSEk3UHFGMDFNMkU3akFmdWdDRGE0d0otbGRrVmMyMVRLYWtlc2hzOWM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMG01djRlcXBnNnZzN2NQYnlWdm5ocmlfbDFQMTFPMy00SElKb3BQU1BnT0tvTVpBYWtPdVk5ZkJZT0VzMFJaSDJHZ2JsNVRMaFNKSktlb190ZUdlT3RpMHJyQl9GazZUWk9xckMyWnVWM1FIYmxseHg5Ukh6b0p0aWVIOG84MGhmQnVHQXI2dmdQdTBMaXE1NFpOUlRXeEtiZUtjSWk4aW9JR193VEU0ckpVaDR4TEVHZFFGNUJEUHRoREpnaGtvMXV4eXc4ZGNFSG9YbFdWY05ZVTVHWnhpQ3pMODlZUzBQcnFDZXhpNWIzVFZTUi1OOWNNSzM0TGZ3X212MmZR?oc=5",
           "type": "rating"
         },
         {
@@ -265,7 +387,7 @@
           "title": "JPMorgan keeps Muthoot Finance its only Overweight in gold lending and stays Neutral on IIFL Finance and Manappuram",
           "broker": "jpmorgan",
           "target": null,
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZGY3V3J3czk3OGV3dy10S20wWUV4N01WanRzNnQzUkxGdTJoakYxRGVuMUcwU0FVODhiZVAwSGtfNERsaFJwb0FIcEFHdkhYODdLRmtBOFpWWVlPOXFxTW1IT1Zlb0thYVBsaWNHVzFUNjk5Y21iLVVOWDdsQzJmWG5xelE5ZjNmc3ZnZ2MxYWdIWmwwNlkwNHVjbktKREF5eDV5WTFtT2xOR2g4eUlYRjBjc0pHUktDYXE3aEVuM3Y1NE9TRk5kaGl6ZEwtVmdzZnBac1VVLTgxY0tvTUpUTU1SSEk3UHFGMDFNMkU3akFmdWdDRGE0d0otbGRrVmMyMVRLYWtlc2hzOWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMG01djRlcXBnNnZzN2NQYnlWdm5ocmlfbDFQMTFPMy00SElKb3BQU1BnT0tvTVpBYWtPdVk5ZkJZT0VzMFJaSDJHZ2JsNVRMaFNKSktlb190ZUdlT3RpMHJyQl9GazZUWk9xckMyWnVWM1FIYmxseHg5Ukh6b0p0aWVIOG84MGhmQnVHQXI2dmdQdTBMaXE1NFpOUlRXeEtiZUtjSWk4aW9JR193VEU0ckpVaDR4TEVHZFFGNUJEUHRoREpnaGtvMXV4eXc4ZGNFSG9YbFdWY05ZVTVHWnhpQ3pMODlZUzBQcnFDZXhpNWIzVFZTUi1OOWNNSzM0TGZ3X212MmZR?oc=5"
         }
       ]
     },
@@ -273,18 +395,39 @@
       "query": "Kalpataru Projects International",
       "headlines": [
         {
-          "date": "2027-01-01",
-          "title": "Kalpataru Projects Bags ₹1,837 Crore Orders; FY27 Inflows Hit Record ₹31,000 Crore",
-          "source": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHNadW0zS3RjUFdYajc4VWdsb1MzZ0NkcUowQWRwdmFIQzFjT2ZlNXUtNXdBOVpkZjVtMTVJczhta2RZdXlMQnR4SlFNLXN6eHNKNmhScjVxakFqSlEzbnA4VlJEMWN2MjNEQzVoc0xzLTgycjdiTUNmdjNtXzk0c3hxRTZKZ19EX0tBMVFXOGxWd3J2Z255eFlQczRxU3h6R2NONEQtR0VBRG1rQWdpUjk3X3QzM005cllXTw?oc=5",
+          "date": "2027-01-02",
+          "title": "KPIL Secures ₹1,837 Crore Orders",
+          "source": "Machine Maker",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJWFJpVUYzYXBObGdNR2tnZWc1QnNmYzZOd0Q1VGlFdmlINEFRNVdCY1hfN0hHQlVkeFRNVTVhQkt0cVQ2V3BTb21lbS04aTNqeEZScERrX09KTER0S2ZpV0pRYzRHN3ZyYy1RNlVKTTFtV2MzN2JNYUpicTk1dw?oc=5",
+          "type": "order"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Order rush: Solar Industries, Ashoka Buildcon & 2 companies bag over ₹8,000-cr deals",
+          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVnFYTmpnU0lVazNiQTQyY0ZqZnAtTks5VjJXa2tUX3A3QUUxdVV3OWZDeUJOdlVIX25tVlY4dmF3aEVHV0k3N1NMSUI4NTFtdkVRajFKZi1UaEVabTJ1Y1Q0T1UyQzdONzlERXRhM0E3d2l4cVFHZHlreFB1QUxKTEtSbUt4aWFha09keS14Yk5CN1hzSkZlNU9LejZ0NWkzSkpuM2tpNldab0RSUnRHY2pmUzdNR0tVcklTZllWanp4U3BBay1BWTZTekpzU3RLWXdPa9IB2wFBVV95cUxPYlNuX3B3Ulg5RVpFT2RveDMtTXQ2bnUzM3VQQWowR3hCUUlOTHRMYUNpdFhNTVBFUnFVc05mSzF3dWlXTEJReldLRndrYUV1Z3J4c29kNkxvaUl4X3BnQ1Fla1pwVWFtbERSUFZlSndkUDRSLVY0T0l4eWtJZnNrZmRjWW41bWJEVGdfRXhDa21sLTRDWWtsZV9hVlNEeGQweVpHT2F6MTUyeDBwMFgzOE5fc184bkZRZVdiQ3NXWEFhWjh3UTZ4YjVjU0kwSm8tNzhiQkV3R1pUM0k?oc=5",
           "type": "order"
         },
         {
           "date": "2027-01-01",
-          "title": "Kalpataru Projects International bags new orders worth ₹1,837 cr in India, abroad",
-          "source": "BusinessLine",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU3NZX194MGVKdVU1a25GM3VBNlZ3VVBqUTVpYTFzb0tSSU1KczBfX0did25hRE15U0I3cU5KWjFwUmtxTGVVOG1oUDNGTTl4UnRDa1VsTTlOT0NlNS1NSXhJSTFHZDBONEQ4VzdCU2UtNVlSOE9NdmdZMHQ4djNwRVdqOXVCVnZXd0RscUVCUkRmZWRMNFhlWHJpdkctUl8wc2gwbTVLUHRWM3J4VnFid21fMlZqelcxT3hzTUNEekJUYV9XNHgwRXZJaW1CNTIxTzQyN2thd1JqQ1p4YmhnM2RKZDZPVnPSAe4BQVVfeXFMTlNKU0QzWVNkN1ZxMEd1SFUtT3N1MWp4M1hfbmVLRU1ZN1l5YTNiVFAwWGl3RFhtY3F4MFV4X2hvU2lCd0JBblNmeWlES3drZjhUUDFhVUd2bmNhX2xDMEVVTGFid0M1N1BvRWxySFZFT3M3R1Y5czdleFdvNGxuMk84bXFWbzNSbnB6TE9VLXIwbHZaX2NETG1aSEFMcl8wcm1iOEs0RFJkVElWOUVaU19CenlqcGpOZEJLeEMtWTRoSFlEZHV4Z3JuZWN6STJVakM3OTNZc2NvVVdZeVJUM2F3UHcyczJVUHRUREtrQQ?oc=5",
+          "title": "Kalpataru Projects International bags new orders worth Rs 1,837 crore",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdDBvRGxESGtxOWNILXV6NGI4UWZVYkhJNEFNLU1EczJoQmZJTVMzU2hVblNYMXZMREtITjV5TFpPVmloRHY0cGNiZHhXZEdWMndjeUdfbFRZbmNCUHdVUnlFeUI3TVNFNDU0OGZLWjFJT0tKUDExZTNfdkZqU1QyY0dqSzlobEQ5YnNLUmVZc2lta25tNnZydTVlNkJRYTRLOVE0Y1ZyV2ZINWl0a0w4dGlDMXpVWlZuMkpNTkdVanlXbWxqeWNnYzRVVkcwQ2tOQVlN0gHYAUFVX3lxTE1ra0Q4M192a1cxc1E2bkZ5RjZyMHpRZnFlT0RQQjM3UFFrbmxqajlCckxsMzdSNV93XzJqaXRNcnJhWTA0clJHUTMzVHFBdFNwbmx5WVoyR3lMZ3BYbExrTnc4dzNZZ3c0NWJJeDNlM0lud2lQSnc1czh5VDJoZXoxSFlYU2lmOXNnOHpiaW9BdUgwQ3czczhFSVlmZUMwTDl4bHkyZ1lKVXRUc0lPSjdLQmx6SlRNYVpaMFhnQUpiaVlub1FicnFiUHQ4aEhGY3VFY2xLTlVhLQ?oc=5",
           "type": "order"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Kalpataru Projects Bags ₹1,837 Crore Orders; FY27 Inflows Hit Record ₹31,000 Crore",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUZYUHZSMDg3S1ZTUVRJUWY2OVVBdGVQeUhTMzMtZ3BkRGhybm1NakNvR1RYMFlZRjI3ZVNzSW9veEhscjZYWVRZOGp2d1ZGWDZJREhoZWxxMmNJRGllWnBDSzVESnNZOE9ZU2dTZW1GdWtsSlY5RzRuZ3FRUEFrWnRQandQMWpZYUhwV2JjajNEeWgxTEtGZXhGMmsta3Nrdk9GMTJGNFF2ejhrSGFaZ3NGY05DMVVMS2NFRVd3?oc=5",
+          "type": "order"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Kalpataru Power Transmission Share Price - Live NSE: KPIL Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSm8zaGhyN1RsTVpuM1ZNRnd6YmpZZ3pkSnpJTmkyVGRfSzdBYVVFcGU1cDZxS2phNEZkNEpsakxITENlVk05bjBwVWNoaGNFMGhNdW1WN3FzTm8wMm9ZSElVR2gzTC0wdlRGR2xiR0R2Zw?oc=5",
+          "type": "news"
         },
         {
           "date": "2027-01-01",
@@ -306,39 +449,96 @@
           "source": "CNBC TV18",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUkU2UWVfWEQyYUhkU216ZmF0LXhaZl9PeHNiTURhbndUazVEOXNHYTJ0ZTZJc2RyQlYxODV2WF8zSy1QcGJrbjhTaG9KV0hGQ0F1OGFYZ0tUdHl1czJBSWxWYnVDNENNMHFrTDh4YW9qUXlSd1ExdzVPSDh3dzNuckVLa1FqVjBwU3RBUVNrZDU3bkgyand4MVBkY24tcHF5NVBaZ1pocDRYNFJJaURHNmp1cTA2VE9wdjFvbkMyUUd2WFI3QWdMNU9TcnhXT1VQVTVFcWo5eVJnODhlX29zcXJqd9IB6AFBVV95cUxQREVZUC10T3JVRzNaUkVudThEN1NaTmd3ZXVOM2pTY21DMWc2aGN6aHk3MFVRTUhzS1VPWTNoVHM5ek1rZjFNUXRheE9wZEFvUlJYYW5BNHpxMXd5a2NKaFl5akdESXpJbzRBdkhIQUprZFBQUHV1aWtGNXZQT1hYemJDZDZwRnZMNGdSdUItX2FZTmE4ZVcyN1hDYzNYQmE0Q000Z1NFNThxWF93bm5iWmxCbUU2c1pVQWNDQ1FleVRSZHRBdnowblAxNkdaN05vaGpQaExZbDhnRDNLUGlqM2toMUFlUkRT?oc=5",
           "type": "order"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Kalpataru Projects International Secures New Orders Expanding Overall FY27 Inflow Pipeline",
-          "source": "Sahi",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXE4N1FHTlU1cnE2c2VOa01Oek8tYW5pZmJPOGpXODNDbHdnWHAxeUVYMjhQSTV1N0ZPOXdTQXZ5U2x2cmRhRGtTWndUXzdUWGJqMHBPSUp2VXU5SmMyMVc4YmxIb21TSGFNNWdJVnpZYWFud2xFSWl1UEF5bkxLaEZ0OVhBVGV1Z3g3OHJQT2FtdGFacmJTQmVlN1F3Nzc1Zl84WncxcVZhVTRRU0M2MW9iS1hjUDg?oc=5",
-          "type": "order"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "News by CNBC TV18 on TradingView, 2027-01-01 — cnbctv:237c2964f094b:0",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZ096RC15elRyanoydG1Ec19QS25IaUNkcFE0MGh2Y2tGRWduUGtoQVBHcEpBQndBRnVGNFNnN2FaR1JyYi04eERHTjZIRlAyT1hnNWNMeDVQODRPWXgzNWN6V1BPX1U?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Linjemontage wins SEK 127 million Karlstad substation contract",
-          "source": "Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZWJHT29CVC1QNWhaNUhadm9TdlVXQURkbVRyd0JDRG53R3QxSVNyUHhTbVBodE9rS3h6bzRiQkxZMWJ1SkZBUHgzWmZEXzdJRV9hWHBRcXNZVWxkN3RCOUFoWktSaWwtUGwzbzJtaVdBalJPU3hhUFgzMWNNcTlGaVR1MlpyWVEwUF9SdmRLbXNDUDZ5NDdEVWJxOGthejZEVURrMXc2d2V5QQ?oc=5",
-          "type": "order"
         }
       ],
       "ratingSignals": []
     },
     "KEC": {
       "query": "KEC International",
-      "headlines": [],
+      "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Kec International wins ₹1,041 Cr mega order for T&D, Civil, and Cables projects",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG9MWExTN1dzaXE5MWU0Wm93NHl2QjlOTWlBaXJsbVdvUGoyY2pyTmFwMzdnRXVUb081TzBfWDNsNXhWTS1WNVpmeEtseTRLRFF2cXpzOXZqUGVjZDJublI5aDBMbUUxVEoyMHFJLWdrLWVLRXFvNFBCa0dWd2dKSzZiTjVZTHBveFoxbnVIN2tRc0lSemc2VzFiUU9aSkR6LTBnNkRlVEFqdXRrUVJPMVRlazlfYnFVU2FfM1VaeDRYSE56?oc=5",
+          "type": "order"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Antique cuts TP of India's KEC International on near-term margin pressure, domestic competition",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbUVpYzYtVmhnNGs1VW53RllxUjJ6Q3pGWVU3WC1aWGU0T214LUp3WVdjWkN1YWo4ak5YQmRaQzEzWlZ5Y01LV0lMV1kyZ0FlVUdHTmF6a2VVc0JsZ015OWVDbS01djRKM2E3R29vOFhoMm5fZTlFc3dPVkR1TTVqcVllSmRwU3d1by1FOFk5bEt4amUwcUtweGRYcmkyS2ZHOU0zRUgxa2RPYklyX3hVLVFLOGRpT1lEXzVoZ1o2S3VxbFZ1ODg5MmZ4anVWVTdIODZFVlB6NmpWTExNcUUyZkpTRE9MZVAyVnRrRWI5dDFZelVYWVd3?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "KEC International Limited Sets NCLT Hearing for January 15, 2027",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80SnZaeVlTdlNwbEttVnVxekUtZVBoRlZmSW9kMDdrNEE4NU05MFpDc1RCTkFuMlNVbk5zaVZiaUh0ZHlMMUNmQ18xbTU2U0l5TjVIVUhqLTROZl90LWhoVENYYktLZWhYMTVKUTczbThJOVFueDZmMDV3?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "KEC International (NSE:KEC): What Is the NCLT Merger Hearing on 15 January 2027?",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS1h3Rmc5VEdJaWN5VG05YThFbFplSDNJekxTR1FKN0JuTmt1bTFpRDZCR3ZEZC1QeE5yS0dNcVZtdDIxdGZnS3NEbVJVNmZlWllaOEo5VUxhMjRCTzFhMVFfZF9ReVJ4bHZpSExOd3FaWlFacDJsVEJCeXJBOEl4U2tBU242bFdWS2J6YnZqdmZrU1F6OFMyaVJaZWt5Z1U2RW9IWXZsWExiOUlqQVVMdGlzbnFRZnJOUWhYUkVfWVY?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "KEC International (NSEI:KEC) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPek1HeVdFbVlodFlmdUo5eEI1Q2V6TlktSXh4OW1CUlVrSS13MDlBa09iTXF3QXdCLVp5MEtZU2FNd0lpdFVEWTdGZEotQ1hQNzJ5TFZydTctYXJydzR5NUIyNDVtb1VHR2J3bElUcEFUMlJNaEdIaEF4bDFXamJrdERkbXJCMEYtOUVLLXNn?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "KEC International Ltd Technical Momentum Shifts Amid Prolonged Downtrend",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzVlOGRZUXVrVmxzbktndUtKZ21oY01nbGItREpNQXg2MHJjTVk4RnpQTXNyOV9TZlhYZ0txMkpjMjc3OUhZcV9JWGVKd2NaTXNwdU1vWmxrci1JeU10ZklJRjMteFB6ZVJGSDlYWDg3WVR3cVVkX2JaeWxMY2JPN182RWRObWJxOVNvOHEwQmlLQXMzNzAxVEpHcHlkTkRCOGEzRHNEVFVOR05fajBsNWcxcHE3V2R1T3BCNWNhLWM2MGNYTm9HSHpR?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "KEC International NSE:KEC Trading Window Closure January 2027",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeWQ4ODI2enN4UVhqZmZ4VmNCX2VVdFA5RktvVlVuRmhobkhGT2xBaWRtMG1EdlZFVnlIQW9obE1LQTYxZHdCNnkyNktOQWFqTlRTTjRXMnJ5TEVsUUVqWkRqMlhyNHZiYUU2N1FWNXBjZ0tUSDRrQzJXTHM2cC10ckhNaUpUU1ZiTk1feFhHZ0VkbjhCTEVGTy02WjlIS3hyOUJWd1NsZXg1WDdzU0JsWVBDWWk0a1E1a2RaYjJoX3BhakE1bzllVg?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "KEC International net profit falls 42% in Q1FY27 as margins compress",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTVVMMXdFaTJkVmdMMUJrZEVKdTA3ekdZc2g5NTROVTBRZGtTdndVUWhYbkE5RWVKU1lIM2pOVm40UWcxU3dySVEzSEM0M01jOTQ0OUl3NDBubENlSExxWWRJdEdabkJaYWtFTzZmaWpnQ201eEZYMnBLV3RoNHJDYnhMejVSaDYwcFhpYlYwZHlaSmFNM3pxRkR5TmdLems4TzNpbzhNYndfd29yRVBUdVljVnR3dWdRVXJGeFk2bjRPMC1WY0RWNHB0OEhpZ05WVmFhMm5QYWVTY1JE?oc=5",
+          "type": "results"
+        }
+      ],
       "ratingSignals": []
     },
     "ASIANPAINT": {
       "query": "Asian Paints",
       "headlines": [
+        {
+          "date": "2027-01-02",
+          "title": "Who Owns Asian Paints? Founding Families Hold 53 of 100",
+          "source": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2YVlHdkMya010STJWbmdwNm5GeW52VkJwVGVpbGtzWkp4dFhqTW1PWkVENW9ndzE0b3JmMkl6dW5icXIxQ2xaOWtCZFhFOGswcXkycjRPZmtaQ0VHSWJkdVNESQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Asian Paints Share Price - Live NSE: ASIANPAINT Stock Price & Chart",
+          "source": "Upstox",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14U2I2TUt3bmZGekZ5VXZvNkliTmx0YzZNYVNfWjJuaU41OF9OcjVBaEltdUxaMlNlMl8zMm1QQmUwOS1jMDJHMTFDNHV1SUREWTV6TjVERW83VWR4Z3AyQld5T1N4VkR3cVBZ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "TCS, HUL, Asian Paints among India's biggest wealth destroyers of 2021-26",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zbW9OMWRYdkdqZ0xUVjJjZVllSGx3cnV1MWh3VWpSbV8xUEd1NTJBQzBwTmtBdk1qUjZ5YkhycTVYWUw0Q0JrU1doeVFOQmlTbm91X1NGNTk3c004QXNUY1FB?oc=5",
+          "type": "news"
+        },
         {
           "date": "2027-01-01",
           "title": "Crude oil prices drop 5.6%: IndiGo, HPCL, Indian Oil, Asian Paints, other oil-sensitive stocks rise; here's why",
@@ -373,27 +573,6 @@
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdlFmM2p0QS1jaXhucG5GSUQ2eXY1aTlBV3AyTGxjb2FlQ3pVazVZaGdsaDVZbWpqeTNyWDVnRGFhZ245RlRBdnJPMkxtczNrajQyM0p0dmxlWUp3VUtqdnEydjVLWnZfUjZ4dTZWWE0xRWkxbC03SV8yX1NmUWNxNFI0X2hLNnBES0F2RGpQNU1KYTdRS0ZnV1JZdG5ENHJvLXZpUjNEMmFZblVqNUJsTjA4cDhqRmc2eUVjaVZ4RUN0eS1WcnZ3NGJnb3JuSnF0LUpiTFlEMGRrME5waXlNWGlTQ3k?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Asian Paints (India) rises Thursday, outperforms competitors",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGRNVFdvV0RiYmpBZVl4T2paQnFHX3NvN3RvN2Q1ZEtncFEzRmI5d05ZekhoN0w0N05WNXY5UHhxcUhYQXBCQUdBdUIyWW9JbGZWTkJQS3ZhcEpBaHJzZjJiLW1VYS1JZFgzTmgwN3hKd0hRMlVkbEpkc0xmMGdHTkw1a2VYbHBheE9tUF8tcU8yWXhlT0NPVV9DM0ZHSHdQLUZxZ014cTNLZmU5YWRvTnJaQQ?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Asian Paints faces over ₹120 crore GST demand and penalty for FY23",
-          "source": "A2Z Taxcorp LLP",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJRZDR0eERVMnFyT0pJUnJPN283c3RrMm10UEJSb0ljX1NGd3dkd0s1aGxLR3dSZjRTamVmYktMWEdpQnRmT0RtYk43RG5LLTd6MnZ3N09GUDdUNW5WNTg0M2F2aktNTm9RdDZIZUM5aE9kdm1sSFRkTzQwQTBWWXkzUEdiZkNwMy1SbllJRzNhSWdkTmo2Vm9HZy1OSVE?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Asian Paints Q2FY27 Results: Consolidated net profit at ₹1,085.3 crore",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcnVPQlRDY0hkeEZCbnVZcFYxMTMxUmgxb1gxQlRLUi1DRWFUQkdpbkpNTkxuYTMtVGFMaW91dnplcjB1dUVsemhHX3Q3NHFjSi1BOGJrd2lKS09pNzVGSXJudGtscThrT1ZRRS00MTNsUVcybmFiMU41cVhhaWZ4bTRncl94MzVUTHBQbE8wMVBtUnFFdmhvNmJWZ3RmZTdsZWtkLXRuUFlJREFfV3dFTGpuNVJxN1A3VlFkRGpCaw?oc=5",
-          "type": "results"
         }
       ],
       "ratingSignals": []
@@ -401,6 +580,13 @@
     "SHK": {
       "query": "SH Kelkar",
       "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "S H Kelkar & Company Ltd. Share Price Live Today",
+          "source": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1JBZUw1a3BqTTlYMi0wLVhYOG9sMUlXeHdEUlB0MUIwbGRLdmdpcFlwR2RXU3BtUkhRV3VMZWlhdVZaNW9XVHpEdlhJTnBHcThGSHBlTDVINnVQVEh5MzZ5R0RrWWYzQVBFR0I1R3U2UllVR3FTaWFObnRxcWIzQmxFVDJEODNv?oc=5",
+          "type": "news"
+        },
         {
           "date": "2026-12-31",
           "title": "(SUPREET.NS) Balance Sheet - Yahoo Finance",
@@ -444,17 +630,10 @@
           "type": "news"
         },
         {
-          "date": "2026-12-30",
-          "title": "(SUPREET.NS) Recent Insider Transactions - Yahoo Finance",
-          "source": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByWE1kelNueHhNYzhLSXRYQ1lIQnlIajFFQzREeTZDdTFSeGVUMnB1VUo4VVNUZWdINmZabFo3MzljSldma0ctNHJfY0JHU0NlYmJoNGE5aEt5Z3JhODIxeGQyZXZiaGxjeXlmX3lUV01JQks0Vnc?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "S H Kelkar Launches Keva Ingredients For Specialty Chemicals Business",
-          "source": "Sahi",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVkttUGxSMjI3ZjhxT19iR3ZHeDhpZVdUVEFQSGZEdXB5VURMR0FqTllTNThIRGgxZEpnNVlMMk1jelZwX2VNb1RZbzQ3MmtseFNVVExmLWhpTmdXc3E0aUNFbUNuVEJVWnZUc21oV3Y2QVU1ZGQ2X2ZHWHNrdzRfQ1pZUW9lNUgyN2xrYUFlUHdpamY1OU14LUtFTQ?oc=5",
+          "date": "2026-12-27",
+          "title": "S H Kelkar & Company Ltd is Rated Strong Sell",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUF5SktOcUozalp2RzVDVzg5UUFSczRlLVZMbTVHLXNYcUlaVDROejNrQUk3MzZLUjBLUUVhR1Jkd1M5SUtGUjBlY1hBb0VUV3paeG9pN2RLSm96eUlYV0ZxZDJUSkp6UE9PeGg2QmFZS2txaTg5eFR6V29WYjIyOVppU0tFMFZRZ2tORHlUTENLUW1hR3hMNTNMM1pZRXBDWXVlLTBQU2I?oc=5",
           "type": "news"
         }
       ],
@@ -485,31 +664,10 @@
           "type": "news"
         },
         {
-          "date": "2026-12-26",
-          "title": "Mayur Uniquoters Promoter Kiran Poddar Increases Stake with Fresh Acquisition",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMmNzeXM0dko2R09LTG1uYldDdkl5TkhnczBvVDVrOHVoVzF2amkwUHZPWklCV0RfMzZGVjZhMlBhUFhGTXUxMERqVHFSRXhkNVJkckl0aDJQT21FSnRMdUoxdi1BZzJyQkZrWEJBcGZYeDRJbHFsTVVCM1VSeHN0cWNTRVNnMFM2Mkg0ZUlnQlRBcF9RODY0cHdGR3ppU0VCNjVDeVFNdnFQVUtFQTBKUkdtQnAySEV2ZHFqWWxlUTB6RFRhQVBsakI1eWRFM1c0eExYbHZ0b0dMZnNISVBFX0w2eWZzdw?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Mayur Uniquoters MAYURUNIQ Trading Window Closure",
-          "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGUyUVZzTDVzYXlmT251X0pkRmZnZndHbWRPSU5RczZUaU9MclJRN0JqblQ5cVFHN1NQZ1MwMFdGOVQxbV9lNEtEM2JUTE92NXNVYUlwLVh1LTZYQ1dOWExTQTZka1VPNzl2STJPYmJXWUJReWZGbEc1Z0Q1c3VrVDA1RXlkYmdSbkdlZ1ZHdWxtQ19uanF6S2EtLWJNdUVPRFRLclZVa1JKbnhfaTk3U0hJUjI?oc=5",
-          "type": "news"
-        },
-        {
           "date": "2026-12-24",
           "title": "Mayur Uniquoters Solar PPA Deal With Bhadla MiniGrid Explained",
           "source": "Kalkine India",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeldpRHBMNVJ6SlBIZS1VamstODRqZ0gxcGg0anNtNnBtbEFNRlh0ZVFtWC1VUU1qVDhZQ0dGaThNbEdSRFFLT1g0WHlTOEQwOWd3RFViSEpVdFdIcUhnVXdsTjcxaldudnNnaE1aS0FBekNPRmJuUWxQTDRzM0JKdjBrbnhOOHl5TlpKbVUxbG44Vkc5WkxKMTB3SElqNHBiUVJvVFM4Q3dJcWxkSTQ0TEUtNFZNcW90aF9NQUpCemhlSXMzamlKeERwbXFNQQ?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-17",
-          "title": "Mayur Uniquoter Trader Analysis | StockIQ",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb081RWNJc3FuSlZKdHRoVy1DN0twZDBQQklnWTFfbm1tV0RCOHN2OFZQQ0RFSDRmMWtzNC05RUFJbU1BdzZpSHV4NG1sejlrbmtRRXZKWHAyMWItU3cxOUdsYVpwWFFqVV9TZU1nSURwR1laNmI2bE1IUFpRanZPOWlZU2JTeGlrd1g4anNR?oc=5",
           "type": "news"
         },
         {
@@ -518,6 +676,27 @@
           "source": "Univest",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcDBoQl9IZXVDZk9idDFWQWQzaUh0VDhvVFN3WTdFV2FPS1d4Q0lMY0Z6d0xZQUdLV243cVhyRTJ4bW5BNGxLWHZ6YzAwNHNvSmRRdm5Za000cXVIZTdjaV9DSy1pVVpNZ0p5aklDRWxYeFJjRHFlalAyV2l1ZUdkcVk3M1BFdw?oc=5",
           "type": "rating"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Mayur Uniquoters Share Price Analysis 2027: Q2, P/E and Risks",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcVc1M1dWYnZkLUxHbmVJRGtoTjdiRE50UmRVVE9Cejg4LXY5T1MtalBIUXBQU250QlJITTZjWFRfX254NHZhdVZTbVgwY0ZWTnozNzU1OGNndkhEc2cyNkRWdjJhRXdlcUdFcDNmZw?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Zee Business. . जैन सा'ब के GEMS...\n\nआज Tradeswift के संदीप जैन ने क्यों चुना Welspun Living और Mayur Uniquoters?\n\n कंपनी के फंडामेंटल्स, तेजी के ट्रिगर्स और टार्गेट...        \n\n#StocksToBuy #StockMarket #Investing #WelspunLiving",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxNdlRMY1VpdTBqTHBSVW5CY1diZnJCdmt1TlYtVVpveW5RZEhCS3hYWVZCNGs2SFNNbTdkVDAyeWxxWWZRb2pocURYTmJ5Qm5aVXEzSU1wUUNEVElJZGZuNVZCR1liZXRuT1BnUFE2SUwwb05yRDFVMVBHaEJxamZtS0RVWmgxTzBYNTdsMmp5bUdqQ1dxM0xmMU43cUtFTUZMTDg3YnBlcXlrWXhMQ2FObmU2WHdrMThKRm9HODRRTW1tanVtQzZNQUhrYndsUkpzclJpRGg3UGdUMTM3ckRqRWVadnlvNzdLZk55T3B4NkxsemZvZ3A5S2NENU1yT0hSVEJDQlhuQUF2OC00T3ZkWEtJMXFKSTFYRWwyd1RCdTE3VjZCNGZwOUotU1Nhc3ZfVWE3dnduWGcxR2YyTnFUc3ZyQzBVN05FdkdiOE1zSDE1bk9WRzNodjFLNEp4ZUUtQXc3WHdJWTRxNHdadE5mcEJ1TzNEbTlyZzduT00xajZ2Y3V4c1YtZ0RKbEVsd3R6RllIUEZyR2tzalZkVFNxOHZIY1FDcy1CVWJXN3V5Q3I3NmZDR1RvM2hzNHJNeXYzdVNxdHpvVVMyajBTNXdua2hSaXdPdEl1NnFGM2VSNk5NT3Q4MmwwemNBWVJVbUtWUDBrTzJmNDRPa2lMSmhvMS1iNlVKeTFjN2hrZGI3aUJxM240SjRDc0pCQmU3R2hzRFE4UllRbWpiRTdodUVGZk9Rcm1yM3NJd0hHUXRnSTZEUQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Mayur Uniquoters resumes operations at Jaitpura plant after fire loss of ₹5.48 crore",
+          "source": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMm9iaXhFbm1PTjJrMHdwZWpaZFRfMHNwVEhxbkx5SG01SmNjU2tQMnJsMHFVZjY1Tm9oMWxIc0dnMHBBQS1aVTREQm9kU0IySVFpRmFfYkZsdGNvVEc2RnJOblBlV19YM3p2ajVOVEFMNUNSMjQ0bXAzY1c1eFZ5X0NEOHRLUEdER2hzbGJEMnRET3JXWXlCZmw2VUthdnM2dm5lUnJib0NsajdSZE9EeVVKZ2JsakxCcm13aENnZw?oc=5",
+          "type": "news"
         }
       ],
       "ratingSignals": [
@@ -549,6 +728,13 @@
         },
         {
           "date": "2026-12-30",
+          "title": "Dabur India Share Price Today: Price Fall, Ratios, Sector",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hZWtqaXNCMGJtUVVjMEl1VEJyc2xvbGtDRGdldHZmSTNrMUtId2hOdUltR0hfWVd1dWpDdmJGb290cUhSOHFwZjJTVmVzNHladmVFdWppSFZkaXN6TS1hSjdBYjJXQWJkTFl0ejIwVEVFR29GT0xJ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
           "title": "Dabur India (NSE:DABUR) GST Demand Order Karnataka FY23",
           "source": "Kalkine India",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWhSRl9QYVQwbVlFQktpVTA1NzBkTi1QLTZWci1KWndob01YeTBUQkY4bVpnM1RPWE5MYlRsdnQ1Wk5BbXlrZmwzRGNtQ2psMFlTeE9TRlhhWml3alFiWlZvRXdvNXVNZk1NZ21IX3VvX0xsTGRrMFFJTHdUX29NU1hwQm9pMzVjajVwYmhyd1ZhTFE1TktmRHI1b1YyLV9janNQYjdXRURJN0J1UmNENnVRdkxFbk1POU5xTk9vbGRMbHNmUFFGLUdGVHpNQ0VG?oc=5",
@@ -563,6 +749,13 @@
         },
         {
           "date": "2026-12-29",
+          "title": "Dabur India Capital Structure: Equity, Debt, and Shareholding Pattern - Moneycontrol",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmNXb1FIeXBUYTdYU3hlUF9mNERabjZhaXI4ckpMTzA4Wk11VWRtZGJFbUFlSUNRZUlYb0ZxeHBKZDAxTDIzT0t0MkFYMjBWckZUd3FrQmRaM29KY1dOY01WV0VIOHBTbjBuMWVwN01vR1ZhUW91MEdyZzd4ODZmUkJIaE94blE?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
           "title": "Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform",
           "source": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYS0wcWlwaS12OXZEZl9zZ2c5YThWSTN6MFpiWEpuUU81LVZlRTNjZnlMa0NrZm93MHBCSlEtVnVGZmY0SklSM3RCeWwtNUh3RUhqYTlQbDRVVzBVWGZSUmdrVWMzT3lCRjBzMVFzdWFIQTM1d016QlhDU3NmLVJLc2VZN3Bsb21uV0ZsYWxlMWQxYXp6RHdsTHhkS0tvdU5zN1NlVkVWM2ZKWXVrbzlRYnoyNVEtSnhTVUNtaG9xak9QZUExVnZTcGl6eG9EN3dMWVR2UThxYTZpcUFIZmJVR3ptdHE5TEZlb0xSNNIB8gFBVV95cUxQa2NHYUtjMkRHSnMyQ3RkNmY1UXNEUU04ckF5RjBiYTEzQ25DU3lkMHV2S1laNDBFckZRMW5Ddjk2Mk15MFlSbk9YemZNT3pXTTZMdHUtdGlLUTRKeU5NeFROS1Fya1JCZ25RVFVZZHNHOEF0QmwtOEJEMF9DQ2NtTk1ZUUZKY0NwUmI5ZVpnb043RklFczF4VHUwal9UdkxvM3RmZ3FTTW84TUtlRDRWUmh0VzRxeTNJbzFlemdmbXBRMFVRZGhndmY3WWQtalpHWGMtdk0xcXBkQVRRYUpYNnkwd2tJNWdacUVfRmd2NEVOUQ?oc=5",
@@ -574,20 +767,6 @@
           "source": "Sahi",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUV5S0VMeXpKdVQzdk8zWm80SjQ0LTlLeTd1Q3lRNXFZRDM0VmFEODJtelR2aE81SVhpY21HSTY2WmE5OEx2Q2xSa2VISFRsb0Z0ZUtJc1ZmQXZ2WF9mMzl5RFdHNmhkWHd5TDFDNVBFeDVaT2pEUVFfUUo1cFp1VDhvUWVRNWxqMEIweURteFpzR2V2azlGSlZiZGRkN28?oc=5",
           "type": "order"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Dabur Signs Up for Zaggle’s Invoice Platform for 3 Years",
-          "source": "Equitypandit",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0FDV21QZnhReEVhRzhMZlRYa3gyQTBDOXBNcEN2VmFxdXlVZVpRd001WlpNZVRrY014SW9ORWJzZWdVT1NsNDMwenoxV0VyVEdXTTdRRllTVHktbkFMUkhRelJ0UTdyNV9Da1VmRnBZVVBkeGxvWTBvWVBxWWlfR045SUFLb0FKbjVYY2JB?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Dabur India Ltd. Downgraded to Sell Amidst Weak Technicals and Flat Financials",
-          "source": "MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQXN3akJaNXNBX3pndjQtRm4zVy1zU0dQWUd6QmpRaldvR05vNGlnbTVISXB3Y0M3ZjV1NGEwWlE0c2Q2dFJEVllQSEVvOTk0RWlPX3NjTlFJb3Z1YnFlNzBrSXNLTGdtNnBYZ2FnSFlyRHc5LXBRajVZc1VDV0lGZE9waEhRaHIyOVM1eUVJenY3Rl9RbnY4cnB1TU4wV3V5TlFra0E3T0RIemZNeUxHMF9RZ2xDcnRueEtQS0lzYTk1MmgxTmhVaVROZWFvM2VrSWI1bXR3?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -596,7 +775,14 @@
       "query": "L&T Finance",
       "headlines": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-02",
+          "title": "L&T Finance (LTF) Sold Holders Shares at ₹65; Now Near ₹265",
+          "source": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWhNc1hzQzZJX1VZWTU5VXluZUlCaERGeDRLSzZHdHBQWFR0cG1GaVRET1UzZnNOR1oxV3k5Y21GdEVkTGtTRE4ydTdBSHpMbTFoNzVvQlBlOW1fdjlNUEQteGNMN2k0Nk5wV3hacTJjTUJjNHlnajdydnVsOWZNSA?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
           "title": "L&T Finance Ltd. Share Price Today - L&T Finance Ltd. Stock Price Live NSE/BSE",
           "source": "CNBC TV18",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Cd1NEUlpoVkNUa0lobGVfcVhwclBwejN5eDB3cWYwN1lWdHpXY2Y2cHdIMXJVaFZrU3RnQ0NTVmJRc0gzT2UxZGRmQ3lCX2JHcGpSaDNYRVotQTA3OTJ6UEFHTXpLWktMSDZSWWwzZEVnaUJrZzRPdHJGLTJ6dw?oc=5",
@@ -614,6 +800,13 @@
           "title": "Mitessh Thakkar recommends buying ICICI Lombard, L&T Finance and Trent; sell Hindalco",
           "source": "CNBC TV18",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWVxeS1PMjJGN3ZPRWV2NlFmQU1UMjdFR0hYSWdOSkZZUnF5SndyQWUwSFFvYUxpNDFNTkJGbkVTc0Fsb1hDTVc1bmNhVGN3RktKb2dBS2J6N3l1M0VDbmRfUGhHLUZjUVFiZjlaNDh6VHUwMDBfYTFZU3VrUkQ3Y3JUem5hLXRkVGhYa0ZZU3ZxVnRCZE05VlZkNHpfNEItUFhsVWFueVVVWS1iajQ0cm04cG9qNE1xMmdDZkZPVHVtRkhtLWxCenBB0gHPAUFVX3lxTE9yNWtEcmpIN01tOGZ6ZGVVaTZRc1E4blhWXzJDNXVYSS0xZVNLbDhjSDB4VG9FNTl3OFhYUURCbFN2LW1JYVNfSTcyeXViWFBKNXFMZmVUdHFjc09idjJqU0szbUw2OWRUMjdOaGlWU0xzUl9WQmpZX0RvM1N4ckp2TUlGbGRNNWhpTEJUSUNyekxFTW1PQ2ZOb0lpRTVDeUF1aWRNVW44c1dDYkZ3LWFGcXZkeUhpeXRKZEFObFdBUlUxb0lLRXV2SGpSZzJsZw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "L&T Finance (NSEI:LTF) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm9oUjhaQUNLUGh3NHdHb0FYNWtnNjdBM2ZZY1lPRUxvM0tsakVrVk9FdlYxVkQtYi1KcFg2MXp1S2Juc0NkR2dwcEtmdkgzWlJuUFdnekZvakl6Q0t2UE9LWnFqM21XaW9FcGhLSFBMekhhWnB2STJvajhOLVhnbUx0d212TGh4ZURJeVFYVzM?oc=5",
           "type": "news"
         },
         {
@@ -636,20 +829,6 @@
           "source": "BW People",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMG50MVVHNXpMV2xBSjFNR1BCd0VmeHFLbE5yd1pQa2NZRjd5NE9JX0wxOGJ1NzBSQVpGOTJFeFFtZ2RCRXU4ZUN3aVBoaldPcnR6eS1HN0dzenNZQUVhaWt5WGpzWmVabEV2VHNYQm9NQUlEaEZVLXhVaFFST3o1b3NGOG9hR1Q1S0ZOSHNJNjZ3UXdpQTdnQkY2QWFxWUE?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "SAR Televenture seeks Rs 119.50 crore Tikona stake swap",
-          "source": "Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDl2X1FUN3V0YzNuWURQNG9EbE9iWUV2WXR0SExWelBtMWVQeWhGZ0JxMUNOcVhJTVUtcmRiVFR0VVZBUkVLaUdrSFEwZXpITU9pbUNGMkJBVXBCLWIxR0Y2M1RyMGt0Ti1rS2hJb20wUmpOS0s5R0M5bkY3bmExTjZGV3FEaGtRVklEWERSeThVc01kX2puVA?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "L&T Finance Share Price today with market cap and ratios",
-          "source": "Univest",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnJJMjlsVnA3N2pOUFh3WUJkbnMtNlJ3YXZaenNHWmtMa2t2Zi1wUEhqXzJZa2l1cHl0N0QwaWdpWmotNVgxOTZqcWlDSm82LVREczJhSkZpYkRRelQzLWJkX2lvcXVsU0xSbUIzVHdyM2kzRUVZTW80ZHN6Q1ZLcGJn?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -657,6 +836,20 @@
     "TITAGARH": {
       "query": "Titagarh Rail Systems",
       "headlines": [
+        {
+          "date": "2027-01-02",
+          "title": "Ramkrishna Titagarh Rail Wheels commences commercial production at ₹2,181-crore Chennai facility",
+          "source": "ET Auto",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSE9mT1VORHBkWDF4dEVKMWtUOXdOVDZrc2tEbUdRWFlsbml2TDU0TUhqTGVpZFZqUGJzSllZT1lmM3dMQnBONTJSTjBjeUpfVkE2ZXJzck5qV0NXdElXNjdRMl9hMWQ4RDJCeDVYZUdsVk0ycDdmSjlLbUVlaml5Vm5zWWRNSlRJN1pFOFVzMW1uUTFBeDhWbkJnZEs4S1ZqQWxFdTlLSFhBZ0MtblZVSHo5bFRGeW5uQmtWUWVHdWdreGI5TnVNVzNYZWVjSjM0RXBKRS0xQ2lCNE9MZXVCcExfNkN3N1dlMDBRWFNCYktXc3ZkTjZZV0VDWdIBgAJBVV95cUxQRkQzWTl1Y1ZvTDdHSDEtaTJadF9HZ3NKWTU5Tl9XeldsNTJYaWx3TWJRT3k4dTVuVnRPaWhLV25zTnRhcktteU9lRnRQRENfZVM1X1JCWU1pMjVJRkNfZFJyaUV5ZHFkTHk5a1ZQbm82X3Z5OUgwVnpBSDVZOERfazJhQ1Z4WFRHdXdmYnQ2LXZMSnhrYy16eU1jRldOZF9pQU5kTTV1dkhvUlNTQVkxcFl3YTFydzI1eUhpZC1sU3BUc04zeEIyZWtwNDkydTNCeWktczRDbkhNZ21kNTFRMzhycVRFcV9DWDNiT2tzNjFtWWhhYjRzRXBxMTg2bl9t?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "Ramkrishna Forgings-Titagarh JV Begins Commercial Production At Rs 2,181-Crore Chennai Facility",
+          "source": "BW Auto World",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM013aVpvNk5ZLWpHd2I5MkRMUWJJX29FSkQxOXZjT0NMTGl2MWFvVzR1VnZpS0oxSVl1ZHktQmFRSGoxQXJwYlBEcXlqVjNmdzRtcGp0QWJrNUdjLU4xNk9ITUxQSzNsMUVfbnRGTjIwMFZ4VHN3S2xhaDFzSmtjclg2ZW93SzRzR2lNUUJTdExmVllpN2M0VkNzUldtWEVLdzVBbkhsLWQya1hhSTBmWl9peHFneXl2UDhKT1NLSTU1eVlXcEs3a2N2ODJIOU0?oc=5",
+          "type": "news"
+        },
         {
           "date": "2027-01-01",
           "title": "Titagarh Rail Systems JV Starts Forged Wheel Production",
@@ -673,6 +866,20 @@
         },
         {
           "date": "2027-01-01",
+          "title": "Ramkrishna Titagarh Rail Wheels Begins Commercial Production at Chennai Facility",
+          "source": "Machine Maker",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2VzZGh3eFctb0hvZzRPVEJSRnhKaUZzTUZac0dNTGFqVGs3UUFTcEdnRXRFdEJKX3NUa25BYTFoS3RiOUdubGpMTGY3emptMlkybUpCLUh4MU5lQVlwejZaV3lVWnQxYmJ5NkJiZFkwSW1RRHNZb0dVbVoyQmtZNU9KbVVSSHgwT3JKX0dfTmRXRjJpbG1Qa0Z6U19ZcnVMV0NGRmN5eklYTUx5b2xXZkhMSGY?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Ramkrishna+forgings+and+titagarh+rail+systems+joint+venture",
+          "source": "ET Auto",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3Q0dXh5ckpyanZjQkF1X3gtOEM0aFl5eVZnOTAycmhTblRkREZiOWlCSTQ4NkxvRG4tLVhGQjk2UGZZd0dIcnJxRkdfeE5vRk5WT0l4WFFmdi1vSmZCTlIwWDhNS281RUlaaTVIR05UcVdBeWxTNXQ5SjBMZkt0SUlsYndQdVV2TWluQ0JxQS04RkJuVS1vZmtqTVBlMU5RbHFlOGtHMHE?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
           "title": "Titagarh Rail Systems JV Starts Commercial Production For 228,000 Wheel Facility In Tiruvallur",
           "source": "Sahi",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0Vyb2I5elZMS3EzMHkxN1dFZmVsd01sWF9UNy1MT1VHMGRSaE0yeXBKUWlKb3dKQlZfVEdFWkVYczYzX25zLXg0NWJzOXVEQ0tqNjdlVlpveHJ0V2IwVS04MlBoMmtTV2RHSzcxWkxJWmRDYlg3QkdNYVU4TVd4Smk0ZTA5bDgxYWFUMU1PdFcwUTZuOVJ2cEpoR2VSaDZUNzc3b3BxVk0xcG5td05wS1llWnhOTHlDT2x1OQ?oc=5",
@@ -680,37 +887,9 @@
         },
         {
           "date": "2027-01-01",
-          "title": "Titagarh Rail Systems JV Starts Wheel Production in Tamil Nadu",
-          "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPclNtVEZZVVlKNzVnU3JxRmFtZUJFbWRXdVViYlJnR2NpMHdseFVsVnl4WFctOHNUU2xkXy1iRVhNd3hLWEhaREI4OE9fbzZGWUh3VVlITnFBMW1kcE9NLU9UX0ZfUFNsYy0wYU1aaXdyR1NfWlVlTTRhNGlYVV83SzJDUG5LcENMeXNockF4aDlPQkhkMk9oYzUxVFlyd1BTNkhIdDcta1V4NUFja0t2MGNWVUJPcmllN3VrM3FUZVg4SGxjSnppaDBkZkc?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Titagarh Rail Systems JV starts production of 2,28,000 wheels annually",
-          "source": "Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3liTWE3M3dpQ3cyT3lDMTJYLWJJUXNmMHBibFpoTmtTNk5CVmN3cWVVZ2p3WG9OVkhJSEJ5QTFmamgtOE1zZ1VoNmkzQ096c0VxTTdYUF9VcDE3eUIzdXNWN2J0S1lSQWpmZXoyOTJBVlpjblVNNi1WVTJpRWFRRlZBX1ItQVh6VXNZUUJra3hwT1pSWXE4cmMzNklVRmUxcmRKdG5xY3R4ZkE?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Titagarh Rail: Ramkrishna Titagarh Rail Wheels starts production",
-          "source": "Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQl90SXhBaGExUGVDRkozczhMNzRqSGRncnEtaWY5ckM3c0VEWWF5Qm9ZbmJHZmlha0RMUkdtNDNQelNsZnhndEYtLThtNzVtU0dEaHJjRC1lc1MxSVhDX25mQ054YnZWMEpSOVNVbkhfS05NTGxvVDV5blNLSlBuckNvdHp0VmdKWjV6cTR6cUZrbW1WeExrSzM2Q3hJSFZVb0pQNGliM1lnRWtOeEg0ZC0yME1mTy03TE80TVNydjdpdWhUT050YUpzaDJJSXRiYU9ISjZmRXYzaDA0MUhrek4tOVJnTUVFN3RKSTNCUGRzdw?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Titagarh Rail Systems Ltd is Rated Hold",
-          "source": "MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkZtV3hqMzdxMTFpYU5ZdWZHMEM2Tld4RXphbjhFS1l6MWVuQ3JsWUtNNENvbVl0U2l3aWd2Y3VlRDZabTl3OU5oSFFFV256Z283Q1VDekJ1aVYxWWo2aG1oZWZwZ0tuaUdac2tyOFRLZ24xNTdGVHpsTVJpVmRCSXpWcjlWZVByTW5EZnhmM3JiRzVtWTBFQWZfaDNvUERvQjd3?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Vande Bharat Sleeper, Siemens Partnership and Metro Expansion: Can Titagarh Rail Systems Regain Its Momentum?",
-          "source": "Trade Brains",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPejJMd2hIb1BaenhycWxDbWZYM1pRQUJ1a3lVTTIzQlo3bDd6Si03Qmc2X1lSVmJONkU1NC1WamlHSnBmd2E1ajhpTmRBS1hYQ0xhNU05S00xcS0tVElTT2VqV19QUlRwZ192SXBTRTdjZ2s0ckc3dHd2MFIzWW1JYUw3Q1hfZzdmNnV3OG5FeF9FMFRhMzZEaEFucWdQNFBGS0taeFNTa1QwZ2tVOUtIQjNINEtmc2NNalVuNXBPMXRNOHZybFY0b2RQb3JseWVmdUl0NzVGWm9aQnhOeElGNEFLUFN1aEUy?oc=5",
+          "title": "Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUFQTGxFVVQxLVJBVVNLd09nbkJURWpGZUwtdHppeEVnVnJMd05MdW9zZjVscXFkSlNCeXVmR3pYY0E3azJPSkZ0eVFBcDM1QVREbjJwR3dVZnEzTWx1emxvYWNRR25kZXUyRVI1NUlOOHBrUGwxOG1telhJTUhkNnkzNEl5OUxYRXBaZDZ3c1Z2UkpKOGtnT0YtRFk3RUZUVzJNZEVOcGNvT1gwZDBtSTliV3ZrdTAxcVFLZndiSmpPTlEwcEhtT3JvUFl1QjkxaEhjLUpCV3A3T0RsT3hwRlR0TWcxV0dPeUHSAfABQVVfeXFMTkdndVBUbU54NkIzWUlLZG5UUHNmZGpRZkNMQnQ1b1BmTWZubGpub0hId042dkVwb1k3T19pVGdkUURoLTNwTXF4ekp4cGpPNmdZVWtDR0p5M3kzbmUyV1dZTmZMaUY5cEt1RnlhZTFucE5KNU92bUtqOHRuQjQ1MDlaa3pnb2ZiNlMyUGpyQ3g5TTl0UEotNEtsZE1nRzUydzR3OXlfbmtZMEtlTE5FQUdLUjdmUTY0ZkczMk1NRzBBZnFzWDVrNUE4T3FOTzI5LVJpYmRIYVJBSmhHdHRRYzdEUHRILUNST1A5aTB0N2Qw?oc=5",
           "type": "news"
         }
       ],
@@ -724,13 +903,6 @@
           "title": "Bata India Ltd. Falls to 52-Week Low of Rs 550 as Sell-Off Deepens",
           "source": "MarketsMojo",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenpuclZxenpBUUwydHdaWmZHR2lvUXJzSzFsM1JsR2VaUXdyNHVLbXQ1d3F0LUxHOGhJR1ROdm5EdmUyeDRRZWozVHgtOU51NHQtLUNOZTNwUVNOZkFlZnFiSzRxa2JSSHFKWllmZ1VtSzJZQk5ua1B4S0tzZFlWTG1WeGEtN0I0UHh0WjlsS2VaaXNZaTRLaWRnNl9mUW9GMEJUMWh6Y0h6VkdreEtmdW9vVUgzNHNQTEJydFlGeTFob0VXNVYwT2tjTG5lSTl3eGl6RA?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Bata India Ltd. Falls to 52-Week Low of Rs 573.1 as Sell-Off Deepens",
-          "source": "MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVNzRmpoNi13T1Q1aFhhZDFVVkZQR3BHenBBSlpFRVZVNERyanFwQVpPMmEyMzdUSjdWRGJMZkRwbG00QkhzcEZqSWYxZDYyV0g0Z1c0b21hcDFqUUo1bEtPMGFVSzQzQTcwVERQdVNKZHpiaDVuckQwdG9VU2NsQUJtazFqWFlBRDF1YlF2ZU9ON3lIbUNoMHQtNC1zTE01YnYtTFk0TXMwR1NhRjJtTUF2eGNhdWVrRk9hN2hLVER0ZzNDQnZOTEdoVlc?oc=5",
           "type": "news"
         },
         {
@@ -756,9 +928,9 @@
         },
         {
           "date": "2026-12-23",
-          "title": "Bata India (NSE:BATAINDIA) Announces Trading Window Closure Starting January 1, 2027: Key Details",
-          "source": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWlJVdmhZNXBqbHBtX1lQTGJGMlhTaUNWZ0wwTXdxWUpFOVdNR2VaM3hUMkpHdUo3VjFMMTdkRjc4VUw5Ul9uN0wtdFhOM1U4MmcxRDBEV2RjcHBITU5GSHNINXQ3ak5Bal9IZGJNcGpsYUZPYW5MbjlXb0RGV1l2a2QzR0xJckZWcnZENTVVNWJHQ2RYSmxGdXd3NzVOWTY4Wk12YXNpejBJYzJ1M05FbDZsNDJXXzJLLUN1ODhkNExURVREZ1NnN0ZGM3dCSW1tWk52TXJR?oc=5",
+          "title": "Bata India Ltd. Falls to 52-Week Low of Rs 581.9 as Sell-Off Deepens",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbmxFWUtnX0daTy0ycWZsOFlmbXUteFF1WHdZeG01VUVqOW84WTFlY2VRODVRbVJRNGhkWk9aTVlpQlBHSkxXR1J4dklTUjgtY0RkX2tDRDRaRk9WQV96b1A5cjhJWjUyTUpuNzlUVG14c0Y4eVFjRDZ5NENPdlBySC0wd0VBSmFVTmdRVzJ4akhWRWFNT0Vnd3h1Z016U29sN3U2dmhpc2VqQUpLVVN3cjZTUTNaak9MU3lMWFVyVGp6STR2bGYxcFR2RTB1YmR6dWhLNXRR?oc=5",
           "type": "news"
         },
         {
@@ -769,10 +941,17 @@
           "type": "news"
         },
         {
-          "date": "2026-12-17",
-          "title": "Bata India Trader Analysis | StockIQ",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONExHcUtsWUFmbGZzamp2MUlEMTVnd3hlMzZhV2RWVDdTTWttejZYREx6M3IzTHJ0dmFLblFTOHN2Z0t3VnpSY0thUzI5NG01WGhlZ3NaRUh5Ym9ndlU5RExwaEliZGthWXJGSFlPektxNi1sdGtUQVZuSHd6RDRxa09BQnN5YUk?oc=5",
+          "date": "2026-12-14",
+          "title": "Aspirations and discretionary spending of the youth have gone up significantly : Bata India MD & CEO Sanjay Rao",
+          "source": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPLTFBZ3NlcVUyaGhINzRiSXBiYmVacjdHLWNpanMwdmJHMmNiUk4tTHFJVEN5Q2RBOENfRUt1YWhpZ1A2eFczSU13MUIzbHRobG9vUVZlWWdUOFJCMHhWQmRsWElfeVllUExiT2cwcXBleG9wVWk1c0szNkxTODBlM01uRjJqNjkydHZqd0o2MVIyLU1xTjN5QWQ2RGRZbUt5aG54c0V0UzVXNVNQVXNGaWl2cnRWNlpKRmRHV0hvM2k3R1B0TmRzbG01WmRjdXJBd2ItVEh4dzZHNGdVQUpRSkNwNmRVeEpNakdCVWhVUnMwSTk2MjNGaGk0VEIzSW9XLXcxVdIBiwJBVV95cUxNdS0wSE9BaWRjcWxpTWwydUhmci1EWk1QOUl5aG9ZRnU4M1VSc0lVVV9uN2c3VDhsVU85dWR5OENNRGRlLVBPbEFzWDdIdWt1aDV4bkNNMktvYXRESTRlWEhTUmpteks2ejVnVmtQWmNqd3ZZeGpJa1pNVEVIWEFfMEJBLXNFSG9HVlRSY1ZJZWI3TVZFS2xNMzR1aDNWSWRiYXJSTXlRRWZ3b0dlTUtKYllGRmI3S1dRWGlBQVVuaUZJNHI2Nld4LTZTSkNHZmFqYnpxX0NreWFWN3ZWNGVpeVVQSmU4RVdDdHk0WnNQeldQZHdJcVZoUU82YldWai1YenpuWlVGX0tWcUU?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Bata India Positioned as India-Canada CEPA Removes Duties Up to 20% on Footwear Exports",
+          "source": "Sahi",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDJjbTRHUjVGX0pLMmwyMWZ3RmkyUXZ4a0lGS1ZzUWc3TDVDM0paSG02Qi1FajA3Y2xuMTF2aGhWVG44Nzl0MFB3c1pDdUJKbExzNENTYlk4RDFZTndvbnZmazhEenFDTXIxcFQwUmt5WGJPc05reThxckFaOFQ2ZnpINkRiRUNzZzFRemxsTkVaWllWZEhsaGlpa3JMdy0yZmwwMmxta1pwQlVacWZieFBB?oc=5",
           "type": "news"
         }
       ],
@@ -790,18 +969,25 @@
       "query": "Balrampur Chini Mills",
       "headlines": [
         {
+          "date": "2027-01-02",
+          "title": "Balrampur Chini Nine Monthly Results, Nine Monthly Earnings for Balrampur Chini",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOank4em9hRzdDN0NhUDRQT1NEeHA1Nk5tVGUwUHBYOGt4VHB3V3NzRHNta0gtR1dXSnRzXzlwcEVBeEE1dGxVUHpjQnp0SEgtNjZSQUw1UkEyREVSdGUyOHY3NmJ0a1pDbF9wNnRBeWZoUFMwZTZ4QS1WeDNwQkp0N1MydG9OVno1Vjc5VU5CTmw2UDRLMWhPNFVQeWk?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "9 Best Ethanol Stocks In India For January 2027 - Top Picks For Investors",
+          "source": "Samco",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDME15RTBjdkxxQTE0VUdQQXRpMkU4cDFyQk9XcDFQVGFpZzJpY3diT0kxYVhpOHQySVFHUkZueUxHVGxlM2pMUV9hdlFFbGtuSXJTMGpKd3VpX1RodXlFZFBhZGhvb0tsc1NZR0oxOA?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2026-12-31",
           "title": "Balrampur Chini Trader Analysis | StockIQ",
           "source": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSksxeFRDN1B4V2lTQkNHYWliSnNzVVV2QXRCVUY1NTQ0OGNvTUcteExvMmJmcFoyN184WmNySk1SSTZLXzF6ckdQZ1R6WU15Y01LLUlsXzIwRHFIS1prdnNkblhJRUQ4c1dqMVBnZEdacVl6OU1TanB2dnJzRkd6dkQ0cTlRd2NybXRxeUtIT0t6WF9vU2c?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Balrampur Chini Nine Monthly Results, Nine Monthly Earnings for Balrampur Chini",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOank4em9hRzdDN0NhUDRQT1NEeHA1Nk5tVGUwUHBYOGt4VHB3V3NzRHNta0gtR1dXSnRzXzlwcEVBeEE1dGxVUHpjQnp0SEgtNjZSQUw1UkEyREVSdGUyOHY3NmJ0a1pDbF9wNnRBeWZoUFMwZTZ4QS1WeDNwQkp0N1MydG9OVno1Vjc5VU5CTmw2UDRLMWhPNFVQeWk?oc=5",
-          "type": "results"
         },
         {
           "date": "2026-12-30",
@@ -825,24 +1011,17 @@
           "type": "news"
         },
         {
+          "date": "2026-12-29",
+          "title": "Avanti Feeds (NSEI:AVANTIFEED) - Stock Analysis",
+          "source": "Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWY0VDZwSllfLVVlRmxzT05wVjkybnViY0s0QUd3a1BQc01zZ25ieFBCZVkyRXpsNVlFMjRoQlR6cDJRV0tUOE9UQ2tBNVZ1d0VYWVBGWDA2WXpuVFBZeXFLeWdVVlBVSkhITjhqZXpEMGtxRTZ6dUNGblQwNXk3bmJudUdmemZHMGZSS3NzclRtQQ?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2026-12-28",
           "title": "Balrampur Chini Mills BALRAMCHIN Trading Window Closure",
           "source": "Kalkine India",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGFmZm0tNzM4UmJ0aTgwY1Y1MmtRTDVLbHNOWE90U01WcFVkVFVhYXZfX0tWdUN4ZmdqaC1CNkpxRmtPTDlra21yMTB2NTYzRFdDOXJnd0VQd1dHRGRET1JlN2ZyVDNfNWF3LVp3aF9JZk5Nc2t0MnQxOG44SF9FemZzbVZ2MmVrLTNIOS1IRDVNa3FESnBzeVR1djRMTVI5Yk5rdnhFZHVBQlVMa0tWaGNjSFplQ25uRjNRTg?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Indian Sugar Sector Outlook for Dec 2026",
-          "source": "Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGR1NzZSNUt5emZ1OVdQU3k1Wnp6UEl6aUtmSmZtVTBZZjE0YnJXXzN0b1dnNTZNZGw5M1VELWR6U0lTUGFOV1VtWmRXcVo2cU5VVW16OU96QVFKNlIzNGRrZXBTSEdpaGZxZ2JGQzJOZVg0cTh3Mmdfb29WNzVoeHhJWFJzMnJxbjdtQ3FuOTJIU2lJM2toZS0yUTlFVEdPZHlCMDUwYXY1QQ?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "9 Best Ethanol Stocks In India For December 2026 - Top Picks For Investors",
-          "source": "Samco",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDME15RTBjdkxxQTE0VUdQQXRpMkU4cDFyQk9XcDFQVGFpZzJpY3diT0kxYVhpOHQySVFHUkZueUxHVGxlM2pMUV9hdlFFbGtuSXJTMGpKd3VpX1RodXlFZFBhZGhvb0tsc1NZR0oxOA?oc=5",
           "type": "news"
         }
       ],
@@ -850,12 +1029,83 @@
     },
     "GOKEX": {
       "query": "Gokaldas Exports",
-      "headlines": [],
+      "headlines": [
+        {
+          "date": "2026-12-31",
+          "title": "Gokaldas Exports GOKEX Trading Window Closed Q3 FY27",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkhYSmV6bUE4a19rY1ZETzJDT09vWVFQeXJKTTdRR1FSeXZyRTJYSVU5ckpPanBkd2NCcWhRQ0RRSjBJSEVWcGZKOWdwR1pzVnNwdjhJWUhNbkJySWd3TlJmcEJaLVFCVzVWc2Q0bUNXdlB0YjB1YUpGOFlXdE5Xblk0T0VmSV9pQ2RCb3I4WHZkREJUS0xVdXU3Q1BIM19HaUJYY3ppM2h4TjBjNHdUc05mY2lKeHVGdWZzOGI3Nnc3d1JwUlpn?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Stocks to Watch: Experts pick RR Kabel, Nykaa, Gokaldas Exports; advise caution on IOC, Yes Bank",
+          "source": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUmhENUg4VWl6S1lCQTdadkpzMjNDZW1QZnhuY01UOHRqQVJEd3kzTTA2Tjk3Zlh1R2hXMENuQjNGRWJBbko1UGhlZVkzVGdFejBzZFdNYmsyZlhrNUZpWEFpY2RydjRZUURQbTU3YzRXU1RGSWhsaFZXanpUVGNuUzJYUjhEUzB4MmhGSTBxUmozbW54bDVscUgxd1dhY1lvTmd3c3UxbzFjNl82N0plODF4M1YxN2p6TVhZcjJSN1FwcUtlYkIzR1p2UkJPc0NkSHVKRtIB2gFBVV95cUxQQWg5d0RkSjgyUl9nLUJfZ0FadzA3c0lFdkw3TFNablZaTU5rZnNyUzlqZzU4Mi1YaTQ0R3VMeXNDSjJLelZteFEtdjN0T1FSQjByYkZxcWZURlczYTlRTU9sMzNzdnRuSml0VXRWUnhad01xWURoYUxxT1lqZ2lOVDVadE5KZTd2c3RTRWUyRi1wcmtWSVBMb3NYZm5qNG5HWmp0eC0zZmZHME1OVlU1Rm1IaEVKYzh5LVJWb3R0c1F6a0FUMnloOENEMjB1UXpTVmZZYjBLcGVodw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Gokaldas Exports Share Price Analysis 2027: Q2 Profit Up 410% and the Stock Up 33% in 3 Months, but Pledge Is High",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSW80enc5eENMVEZESkJlRU8wdURmOGxjaEYxWTkxZDh3SXRwRTBvay1fYjVvODJaQ1V1VjA3MGo1dEdPVW9zeE83VVdobk1nZWFhSHQ3VFQzVWJXZjJfbkVEaGszVl9FclZydFI1aS1sVF83MWkxY3ItM2pHbGhUeA?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Gokaldas Exports Allots 46.53 Lakh Shares Under BRFL Merger",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPby1fZDN6dTNlbjhSWi1NZEZJSlJrUEJTaGxoQXdrLWFSTWl2Q2UxQnk2RWhWZnpTSm9DSzRzWnI1c3gzcUhBVVMyZVFibExJTElfcWgwR0pZTy1NV05iU01JTGF5X09wX1g4WGE3UGRMVnZULV80d09pQ29xaHFQVVd6UUdNSWhMckpJUw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Gokaldas Exports Ltd is Rated Buy",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRXhUT3lRQWdacUVjcWhBY2otcFBuUGVqb1VnRGhnd2diazMyalpkS0EtNmJrYnJYbkpTN3ZFYS1LMWNOSzh5WkdkUTZCeVpuazhqQnFXLXNoQnhiUnpmdzZvdFFLWmI3d1B2LTRGN3BsNXcwemxPdzJjcGEwNXI5SEJpQWI3T1Z6ZDFuSjR5M0xKNTFpd3hFYjR6OA?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Stocks to buy in 2027: BSE, Lenskart, RBL, Unimech, Gokaldas among Motilal Oswal Wealth's top picks",
+          "source": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGttWUtMSUlCYmVqUFFVUG1yUjRqQlQtVmJnYXdfN1RsYUdIZzI4WlYxVHotN215VWN6TlN5Z0FzQ01raTJ1TGZtLXRmN3M5N1Z4c0w2bnNkOFFvUGxVaUFiRTRsNUNxbU0tMHlvMVAtRnlGRnFsdmlVWkxfRlEycXRsbHpRRGtqanQwd1A0Q3EtZWwxVnRwZFUxRXFxeVVrRkpFaWZqZTZnT1BfNmxvb29PRVRvSGFoMy0tVVlEMXM3eDFpZi1PUWdkbmhrczlqSHdUQ0VBaW8zRDUwNnY00gHkAUFVX3lxTE1TaGdDOEk2SXYwU29manR6RTU3ZmtlUktDVTQ0cG16bFhXYl9yVk10VXd2S1p0LWJnUS1XOTE0LXB1cUtRMHdFUFFzcTlkenBYSlY0Sl9MSERGZHhMV2hFWFFSRG1OZ1BuNl93Vkk1UnlvbGtGMi1OOE54OGJGZk5Ca3JDMHpRSXR4Z3FOSkVENm5mLXdLS1AwNmpoZWtMWVVPWmd4U0F5VXFaNlBCUVlLWVhsZXpQOWFOLV9OVWNSZjNtSzFQbzB2emlvRE5BdUxGZzlJMnNRaDJ3YW1Uc2FsSDdscg?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Gokaldas Exports GOKEX BRFL Textiles Merger Share Allotment",
+          "source": "Kalkine India",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGZodEY0SUJqbWtJdEVPMDVMTzBsWjdXYkhUd0RmSVRKaTA1QXZyMGNpY0YxcUwwQnJBdHNPaTg0cTU2UVFMM1BSNFlkZHYtOGdoRWFEMnRwU1M4bjFhUFdRZHFaX1VpdlRLUWJrcDRpWl9zVGdPTlE2dXktWUpfT0JsMnF2WU5Zcl9aVHoxVlZGS0FzeEthQ1hfdWlOYWhsLVRkcVFrLVllczJIQ3FNR0Iwbzg4MWVJNm91VG55SjlPY2QwZHZBTzFCWQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLU0wdEdxaVU3blFuU3ZPMHhYNG9talZjcU54MWh3em5mV0MxM2pIUnF0bDh3UktkOTZNR054ZThTMHlUV2t5SU5aUXZWR2NJSzhYa0trTXNCdjhHXzBEUHZKT2I2VTI3ZllfaDRGdnNvV2xYWER4TWJSV2h0VktZSkwtN2xjZXVOaG1aMkxVeHQ1WVJUdHlweFotNjJ1OWdkQlBkU3NUVW5MMUd5Znc2V1pKT0NwSGpLN05IdVNPUUNwblNPS0hpTExLYkJOMERhbGJfZndYYnhTS0pHMWtKN09VbTg3eVhYRE9KWUNVUzBXeWl5aUxkT1lB0gH_AUFVX3lxTE5yWmo2SVpNeWJWaVdQNkxNUHB4cEZLdkFPNVVvNjBIVGxpcldSalN0dFJwejhVOHhNQmpIcmVsOVBacWFxY1FoUzR4cjVza3BZTDBwOHgwajdyeVdpV1hFNWZGXzk0c2NYcWNIN1M1WGFzRkxidXRCWDNJdzZlTVJBQTB2c2pwRlpCS25vYmhuZ1VlYmZ1MWJ1dDFlajdITUk4WU10bkdiWnpBZEN5M281cWtEeVN1SG1ud2VVeHFVMEF3N1VfYkE4c2hzQzNEN3lmbkQzZl9NOXJRZnY5d2t1WEdwaFdmUGpnLUpHWC1VSXdQX2hSWWtyUThXcmZGaw?oc=5",
+          "type": "news"
+        }
+      ],
       "ratingSignals": []
     },
     "INFY": {
       "query": "Infosys",
       "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Long bench time costs Infosys staff dearly: More employees hit with low ratings, PIP risk as hikes average 4–6%",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeVNKZWttMHZLZkpUeEowUWdZLVl3NWZTOW9TZEdpaEpRUUhnQlppU0U0WmhZYk5VekY4d0tJbjh0SVhLNXVncWtsc0ZWYmtxOVA1enNNbkxDdkYzUmNnaDFjWnROTVduNHRyZUlmLWF6c3k5a1FNc3RqWXJNbnRpQ0VWWFhoWTF6ZGRvdFA1Q3U1eG9jeTNZenpTQTlhX1EweUFMTzdmMkR4YUlUaHZNLXBjMGZlU1p2SE9XYk1TbktVMmF2TlZoT19xYXZ2UFg1c1NPUjBOMlBjSGtlWFB4dE1tUW9aSnRLdnVycFhRSFU3MEF5T3c1RW1Kb9IBgAJBVV95cUxOX0Y1eG9KTW93WmdVLU13azZfUV9KVFV4NmNDYVNtb2xUSjlnLU16RU5Gd0hsQjNxUGRDanE2MHUyRkdGOHRXWjJFczE4d28tWGltNUQ1TnQtRnU0V3BCTmhkSU4za0xFMkJYR2tnNlpRQ3ZTVnlJaW84cGlWWnc3T01BREdYdjR4YUtnRzlPbDVqSE5ibV9Pb3ZFbGVNWGRuUkZJS0x6Vi1EU3FHS2V6cWdLc05Jcl9ldW1WQTBIb29DX3dvaDdVT1BkU0paNWRkTVFFckZocm02ZmZoVVVSYVF0Q2w4Qlpsd2cxc3A5UnNDWC1CTExUM1BGXzYtX0pM?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "TCS vs Infosys at multi-year lows: Is it time to Buy, Hold or Sell?",
+          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXZiQXFKOHFlUFhmYUhJaUJicDd5RmFhNWFaMHVIVkdHNGh0NTNZUUJMT3BxcVNtd1NHVUFfYjJnS3ljdlRzMWhWY3NONktoMElKSWJTd0pNUkc1cng5ZWJMZlVvSXJjM09oRGpabGk0eUZ0bk10YVZkNGpjME1kdXBUVnRpU0pkSGQ5RWQ3RFFFX0kwbVVsMjlaM3YzeHJXcENsUmZsVDlsaHhscWFqMnVnNNIBugFBVV95cUxOZkVYQkR0VEx2c2MxQlMyWVJRbFNHQS1LNUFnY0Fib3ZkSWtMU1dueGJvb1BqR0JDaDJkNndKY3dYc05oeEZabi1aY3V0Z1FJYV9JWWJMYlVjeF8zdkhIVU85dTd4eXlyZV9iRTV1WVNib1M0cWhILTVLN0FVUk9HeUFfeFpsYWZuX3o3MWQ3YUN2b0dPNkUzRDNOemhKV05rUGI5RWx2UGc2N01VOUJqOXpCNHNjQW9kT1E?oc=5",
+          "type": "news"
+        },
         {
           "date": "2027-01-01",
           "title": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
@@ -864,10 +1114,24 @@
           "type": "news"
         },
         {
+          "date": "2027-01-01",
+          "title": "Infosys sees $400 billion AI opportunity by 2030, remains Nomura's top largecap IT pick",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUGlTWFM0WEhBVmUtdHkxLUQxQ3ZhSWxybmlnQUJ4Mm9JRmkxM0FCU2paME1CN0x1LTk3WHBpNUpmekEzSDBYSEl0dTZwRmxRTG9Wa2RyTVdQc1NEM2o5WmdnQjNTWllUWjBWY3BzcmN4bVJ0eUNKcGR0WW1iUEVub3MzaVVxa3Y4ZEhRc3RNeHNoekRHajVYR015b1hyTXZkU1ludFp2NG5pZGRFM05nSnAydktjaXQyZi1IVG1FeFZVT0h2cWRfY0FDdWthbElTMUVPYVdkQXU0ZnlGUU5KQldB?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "HDFC Bank, Reliance, Infosys and Airtel: How 4 stocks ended Nifty's 10-year winning streak",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSE5zZGNJMTdFRmI1ek5sMTE1ZDdVUy1mRERUTmdnc0txOXBFZVdrMVFOeDdwV0J5OHBtY2NQcEZmWnF5SXQydmRYX01oTnBYeUh0MUxoTEhNVGZfUGptQmo0T1hBMEJxbE1yWFZkV2p3TG1FZHM0ajlyXzVqM1llQzJLU0J4bmh4alAwRjZzZDFldGtHc2hIWHlSUlhnRnA4VG9KcTRaV2RZdTluYXFLYkxkMHRlejU4R2NONUNOZnJOeEVhMjJvMDBMVkJRVXIzaHdLSEZBVFNIUDR4LThGUEIzM2tKRDNYaVhFcENrTURrQdIB9wFBVV95cUxOSHJ1ZzU2OGdPcnMyd1JQRG5DV0pPT0JxSEFmVG93RW15VjJKWGhRc0dybDVpYmhkMEMtYnAtMFgtamlLN25fMExYWVNyOW9QLXlQVm5KMzNUVjVVR2xpV2RtdElqRjVQdmVBSlllRVFHZ2xialljR0VSTFdsRmFmU1lhMk9LOE4wYk9raXp0LTdaR3BFaEo0ZVE3UzhOcXZWSFdYMDdLS2F2TUhYT0V4UnF2cFBDbVI3QnE1cGwzbWFyTUJpLWcxOWlnUXpsN3l3YkVFWUVjb0IwQU9UeGhnWllPNEdxNndQbmVTNGdtWl9nb0hOWGhB?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2026-12-31",
-          "title": "Infosys rolls out 3-6% salary hikes for most eligible employees, while top performers get double-digit in",
-          "source": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPaXZ3VWw4OEVUcVgtZXRzVWZyQmRobFpvMkpxYlJrdHJUWjFiYTN6eDdTS2F4VjFtTGFZRm1sRFg2ZW5GM3l2MkJiaEZoRHp6ZmlHcnhLc3pYVVNsQXNfY3dCdi10bnJBMGdzUnhyZGg4WDcwSkVORjNwdTYxSGFiY0g3LXdYdTJYQnVUV2tNTzZzX3NvRHB6dHdCak1UMy0ybDdQRF9ZMmhCQTM5MTl3c1NENWNKdU1PZUQxc3U4VWY0N19PNk9ZTGtYSTZIbHZQVHBhRXozVHk3YkFqM3NicnhDUllMb0lwQUQzNmlhc0NpQUlVRjM0elNBaDVYbWhUMzF1Qmgtd0RYWXR5Y2hFdTZ6dmxoa1VlUzdCN25iWkFMWEtHSE1mYVVBNHZGSjEzWHhfVzBraWJZYXdqaWZ1UEwwZGI1Q2I4aUZWVDcxMTl6Qks2Z21IMFJrZlo2SjA1cmVNeWZxTU54U2JTRHh6bGtudlY4cHE2dUtPamJ3WTVDeWxTczA0VFV6dWRMZjdQNWZmNlozUTV4UklUNlRONNIBpgNBVV95cUxNUmVNQ1R6Q29ndmMzSHc0YjI4a3JEbFlNbzhFbzVsVFZnWEtMLUdVVzJtSTU1bENYU0hiX1N1RDlkTDl2MkFHb3FQRjRibUFWT2ZoNFpVOWo5MHpFMFBsX1g2c0FnRkZEcExZSnJGeUZtdjdBZXpzZlMwYndRNWZQY1RtZXZ2YmI3TERVaVRiU0s0Z2xFdk5XalJMUDhCMFdjc0dPVWdtWUVOMkl0ekE4NnUtX1loajVYTm50TDhzTXI5VHZTQ2VOUGM3NGhoNXpicEpmdUw1RXlEVDR4MlptQzZLNlVrN25uR193LW5mTnNvZEJjSkw5cm5Fby03Zm9zd3hKMS0zdzgyV0YwUUxrUTFKSXdtcXZCRkQ0YUl4TXZOTEM1SFFIQWFyaWRQQWRFbWVvMlc4OHB4Q3ZHNXRiaXU5bDBRdGEybTdHNzJKbVk0NDRSV1dZeVdKMk9Oa0x0MFZfbjJvaDFRR3BXX1FRYld6dkR3aHhYbk5uWmdDaHJtazNhaW14YUNwUlJvZThzdHBSSXNQYnRuU1lxMDJ3QXdNZEhXdw?oc=5",
+          "title": "Infosys toughens ratings for employees on bench",
+          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlZkVC1OYkNxT1h0QTV1elFpaHFjSTZ3cHhjSVRZUjVmNUZadHRValJfWWQxSHk4YU51amQ3S0ZZVklpLVVINkF0UTk2QUgyQnBEcG9POXEzRHpLaXpkSFBySjQxNmhOZVR0UFpzTFNUdlZqYkpZbGo4QjVSNEJGT3ZsaTBKeTZaMUdCYWd3am11eFdJcFdleXp3TkNHOEZSU0VOV1N30gGsAUFVX3lxTE5xMmQ3OTVENldacUN3cGY1dXZYWGlZQzVPZlQ1NXVMYmtPWmczR0VHMGx6UW40aENURGc2WlAzRFpfTmxtWnd0RzNnUHZQdHRaVGhsUGtjN0laUTJkUTdpdzRHaUtBcHc2bTREelJxcXFTUXo5NFhzcVV4UzFKeHFOVWpfSTU3NlhsVksxMkJ1d2pkaWQ2dXBqUkstSnhYM1NFVXc4a3g4aWJCeVU?oc=5",
           "type": "news"
         },
         {
@@ -883,41 +1147,70 @@
           "source": "Infosys",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OREZja2Jza2hRT2tuZ0RaZHFBaVpCOWR4MTU3Y2xodzhlX25BelVxaWZpLUthMnJFUUVSYnpuc3M1MXN6ZTZUbzRPOUtsZTNrcGhyZDdLUWdxdEh1NU9WYWhfOWxOZnRi?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "The Road to the Dark NOC at Sunrise",
-          "source": "Infosys",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOMkJUS3RjRmhoSzB0WHNud2FMa1ZIaGo1ZUVueDFOWGxYdHdpUmk2X2hSdFZJVDZjcFFkbXZCcjBfbUZkMVk3M285RVpWZnMtUXNpbVV5amZmRHhZRTNyaTcxOGJEWHZ0VkJ3OHk1aUJSdG5Qd213?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "New Infosys Gratuity Policy from 1 January 2027: How will employees' benefits change? All details here",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdHlwVl9lQTRtYjlkRTlhMkV5ZXhRWUtSRkJMRjFveFN5d0VSR2NsbDNWYThxX0lIOVE5WWhPUEVJMmc1UGcwN3ZmNmlLMzUzelNkbWhYUWpnXzFfVHNxUDl6VXhQOEgza1FSVGx6MzgtY0xNcGRBRGFfbW0zdFVBVTljcHdhWURRb2NTU2IyWTk4V1M0VWpndWFRNmNHeVdBTzFLSkJORGdCeWNHYlJOR0JBWFJRajNCTnBBaS1WZ1RjTnZkcHNTdl9ILVBaZ3NnSDB3UXdoNTNOYmhPY2dQZldXYThrXzBlSno00gHwAUFVX3lxTE9lQnl4NTQ4UWVoVjVEMTlvZDlYOWtJMUU0eU1FNHR3SS1VSVM1LWJpUGNhc3BINjc5QzBnQ1QtOEZPYzRONTk3ZTRmM3JEYkZQRFZ2a29OanFTSUwzdUZPbVBzT0lXZlJscnh3VTFfZzZ0NTlrWmlJREo1SDlaYlZGY0MweFRxajRWZm1GbHVNUElqS2dMcTFfQ180a3lWMjBmOTdtWHEzU0dsNWxMUEllajFfd0QtR2JxVmlwQThGWElvRVkyQzZ4ejVDa2JrUlJmWlppRTVYTDB3WUc4UWRZYS0tWkFteHF3a2RiemNrMg?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Infosys revamps pay structure: How new rules could impact employee pay",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUm55RUQwdGp4SWdDYTRrblp5VnZ4VlN1cnkxYk9YdXdMaVdUNkZTWUNaVVZPVHVPMS1YVTJnQ3hNVnBqSE9uUktUZkJZMU95YVZUQjNiMlc5MHIxd2JNb2RwOG4wRWVrZnk0YnY5WGcyTTlNRU1yZGwzdkR4YWswNnJaZm1lYkJ3YlA4cF9MN1BfYjh1WktvSzZITk9tcU4tbkwxYk1Kb2hhc0xuY051bFB5cG1RU0ZNX29ERnJuWEg5MmdSNDdnVkhodXhRbHFiaFFQTtIB2gFBVV95cUxPT2h3R0ZETDd5N2JfLTJYQXRkd0FNZklfVmZmOEY5S2sxcG9TU0lkaDg5UTRlLUhENExjRExYaWw4Vy1aXzF2ckZJaGp6MFB4Z3JiS1RFVjZ5cWpTV2IzZjNWMkdRTXdOdU5Ka3JmMFVhRVdDRnAwS3c4Q3pxeWo5dFBtY2t2U09CRjdXZVo1UXN1V0xfWDlUa0VjcHV2R0hrbzRyOVJFMXdYVjd1OTV5eEdBbFEyXy1IR0kwZXlIeUs5a3h6R1gzZWF4R3JuZzJ4MkNMZFh0TUd3QQ?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Infosys toughens ratings for employees on bench",
-          "source": "The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlZkVC1OYkNxT1h0QTV1elFpaHFjSTZ3cHhjSVRZUjVmNUZadHRValJfWWQxSHk4YU51amQ3S0ZZVklpLVVINkF0UTk2QUgyQnBEcG9POXEzRHpLaXpkSFBySjQxNmhOZVR0UFpzTFNUdlZqYkpZbGo4QjVSNEJGT3ZsaTBKeTZaMUdCYWd3am11eFdJcFdleXp3TkNHOEZSU0VOV1N30gGsAUFVX3lxTE5xMmQ3OTVENldacUN3cGY1dXZYWGlZQzVPZlQ1NXVMYmtPWmczR0VHMGx6UW40aENURGc2WlAzRFpfTmxtWnd0RzNnUHZQdHRaVGhsUGtjN0laUTJkUTdpdzRHaUtBcHc2bTREelJxcXFTUXo5NFhzcVV4UzFKeHFOVWpfSTU3NlhsVksxMkJ1d2pkaWQ2dXBqUkstSnhYM1NFVXc4a3g4aWJCeVU?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
     },
     "TRENT": {
       "query": "Trent",
-      "headlines": [],
+      "headlines": [
+        {
+          "date": "2027-01-02",
+          "title": "Trent and Huijsen out as Real Madrid prepare to host Getafe",
+          "source": "jadwallive.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BTHZCckdLR3R2Ym9Kcm45ZS10Rk5BZXB6V2FjbFlKejFsamt5X1dpQ0t3dmg4LVE4RDJ4b1NqWDl6Y01GWnFIdEZHckE?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "‘Will Trent’ stars address the possibility of more ‘sudden departures’ after season 4’s character deaths (exclusive)",
+          "source": "Entertainment Weekly",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjdTUzMya2RvU3VpZW05YmdEX3VnMzhuMlVJb1pRb1Jza2dMQndQSlRDZkR5dGtNTkFObVlyM1k5VkhPTjhtRnZKY1h5dWdaTlNsUkVmRGRCclh1ZWRpaWh4QXVGVGlCWXNsZlA1UUxmUl9EVjA5aU1sbDR1RzNWdUhXOUN4dk1obUppTXZB?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Trent Alexander-Arnold: Jose Mourinho makes COMPLETE U-turn on Real Madrid flop",
+          "source": "TEAMtalk",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObWh0NnA0RUowYXVNZ01WTUJ6NzFMbFlia1dkVS1tNVRaZzhBbVpPLWdwNmlteElLRUtEU1htbm5ZcVpMUjU2cU92SV93TDZRNUpXRjluZFB3MThicHlvd05veTFaamR4c2Y5NlJGZDY3RnhaNkVmOUJjbGs0dHN4M29NRTBUSzJtTk51X0JB?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Will Trent Season 4 Recap: The Ending and What’s Still Open",
+          "source": "Digital Boom",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RUmxVTWJhaUU5Z2xMUjc4R0dQU3dqN05OLUZWZHdRRjNYRjZzOXc0N2JaNWc0Z1gxOExOb0FMZjNVb0VwV1JVb2FWOGZ5UnVtQVhPOGZkZ0NEbjdWblI1aUJ2UnphbFBlTnVr?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Trent still isn't training and Mourinho's absences are piling up",
+          "source": "MARCA",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3lReklVMjhUWkxxYnZFTGRlbHMtdjFOYXB2b2VlMDZNYjFQanhXSHRfQWt2R3VxMnAzcThKTmh1WEdGTGNDWWh3Mm1QWk5INk1nOVRUNDh3Nk1UYm8zRzZnWEtwRFRWeEJOZGRndUYzZE45X2k1cG1uSTRCOTRWR2NYaGpuNXFVczhwYXg2V0toRWtKcE5vaVVRUlBnbzZSZnNqNXhvUGg5b2VnVmxYYWpQNjFGa29zeVFhdzJmaG80cVQtOW5GM2FtZ9IBywFBVV95cUxPcmFTOVg5WmdRQk8yelh1djE4STdxWmJ4X3JxREtCV1EtT2JIQmJrb0Y2N0drNHpmbGU4MmNCQm5lWVJVOHZ3aXJ1UzZkN3RIMzR2MFZFYzVRQUt4MGlkSUJXcDdtMFE2dnhuajBlcGp3cy1IdV9kT0puZllFMU9Nay1xc0RsTlV5NE4zajg5bUNObWdZUU1PSGUxVXdRLUVudmpuWElKbmZUTzI5cnRnRWxFZF9ZVkJ6SVRiNlVsWDZtbnBDQUhuNW1maw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Rolls-Royce Trent Durability Program Doubles Time-on-Wing; Trent XWB-84 EP Delivers 1.8% Fuel Saving, About $450,000 Per Aircraft a Year",
+          "source": "Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDcHRpcGZ0THVqZFZXRm9BQjc2eTdMYUpranUwWVB5R1p4VE56WjdIMVB1cWxvRl9BRkNIbktuX0J4M3Itc3RpOUNxdDhxeGp5X2VxLS00NmtkeU5rdUdiMXNPNVRFM19fY2FrWEVYVFNrNTQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Jose Mourinho has new Trent Alexander-Arnold plan as options running out",
+          "source": "Liverpool.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEZqY3U4ODNTbDFTZWhWb2VSZDNEajE3SldqRUZ3eWpJOG9JX1UtRDY0UFhRVE1HWHM5TlBsSkJLMnhDTjhXZ093ekFlRmJ3T2J5bjh2OWFBZ05zWHdiQUt6WUhEWkhJbGpYMmZmQnlOSVVQU1JnRVEySm5VQTBQcXc5aVlOeFdmTzBMbjQ0VEdFVXBHQ3lQSnNObw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexander-Arnold as Real Madrid tactical masterplan enters new phase",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeGd5MEFjUG5pYW5pWmdpT04yYVhiMW1LbnlaWDJHeDlNelhsaDFVbVV4cjZTT0E0SkU5dmZIZ3JVeG9wLWVGa29vYnFPZURZWDNDeUM1cDR3b0xDQ1hkbTVlR0c1RXJWY3duTnZfZWRrY2RDUXBEUFNSazRRaUQ4dlZNM0l3ZU81RVBNQUdUckRxSmhFeV9GVDNRY05zYldKcGcycUhXUnRQckxa?oc=5",
+          "type": "news"
+        }
+      ],
       "ratingSignals": []
     },
     "AHLUCONT": {
@@ -987,13 +1280,6 @@
       "headlines": [
         {
           "date": "2027-01-01",
-          "title": "DRDO advancing India's defence self-reliance through indigenous technologies: Rajnath Singh on 69th foundati..",
-          "source": "ET Manufacturing",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcVU5OTNkYl9LbVVEWFZIV1lDaWxIbEQzdkdDMlQyM3RDRWtDWnZYVk1iQmxJSVl6UWtfQnZfTkRzbm5mWHVPNTE5eGlzbHd3TmcxMS1yVkQ2WWt5WnN4NlpfSU9ZSUhrN3FIWWE0SmtiMHJOSEJHRllKZ3Rsc2xDVGhsbk5ReGE1bGFlWTk0djRMZXdmVWxWcXBqYUhXV1hGMHNCMEtlUF9kazFXTXIwRzBtSzFHRVgzenQxeERYZ0NRX1p1eWZiMTY1aGhxNzJlVHphWlMxc0p2Tk45LVVtb1BOdXd0eDJtZHJUc2RFckpfWmZ1RkVfaC1jU19mckxrbFJjZklrS2lLWnctQjBRWXpac1MxWFRRVTV2eTFXZzdyUdIBpwJBVV95cUxNYTUyS05zSk1tdVc4eFVtdjFIUE5FR2t5RER4ZDFMMUEyU2FWaFJmcFctbWNMaG43V1A1SzZoLXpjdXRJdzdWa2MzLXhnWEptdlJRbWNRU1pBZDFOdXBKTWJlNnJLR3c5WFU5RDNvYU5PWEZKWHRZZllNdmxNaER4WHJ1a1JlSG5wOXg5eTFTOUNjblRWZVBIaGNHWmE3NU81RWhOb1ZmYTFLQ2VsdEtZdzAwSzZnVTRIczlOTl9meVlSb0c2eXVfV3JHZWtWeHpuNm42TEQ4MTJOdmpvVEF5SHNlLXRZU25Ra083azVnd2drZVlabDZjaVBJUWxMb3FEUW5Dektoek1jYjlvNDFiQl9pYXdCbGJfbUxXajJrSnowQ2xvWFR3?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
           "title": "Hindustan Aeronautics (HAL): IPO at ₹1,215, Now Near ₹10,900",
           "source": "FourWeekMBA",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IQ2dXSkk3WkVucFBOMG1CX0pUWWJCenF5X2NSQ0ttMmgyLUpDTDdwYTVycUFad1psSXYtTUt0Q1NTVmx2TmN6V3lEdmtsU29Femx2dE05OG9hX01pRDd6UGRuVTRHX0VXWHVXUFRnQ1ZSZ0cz?oc=5",
@@ -1040,6 +1326,13 @@
           "source": "MarketsMojo",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSnJPc0lkNVU0UkE5b3FWQW9LLXhwNkhfY2FrMVhvNnZJYzExaDMyREtEUEdqZ1VxeDA2a3d3ZE5qTmVia0RIcWs3N0FmeHhJYXVOU19iVU1jWUwtUTR5NmIxLWF3M1Q5THFOaE8yRlEtcWZtU1J3ZEZKdXFrejM5TVgzaXVYMDliVnpkOWU1Q0NRRjB1MXNOOC1YUWRMWlhkQ0N0dmYyTm5fa1c5WDIxeDF2Um03UTRpRGJoV18wX29xOEdWYms4NU5zdlBVNG1UMUE?oc=5",
           "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Hindustan Aeronautics Limited (NSE:HAL) Announces Retirement of General Manager Sandip Barman",
+          "source": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25hMmhxRmRSRjVUeVR6azU3UzY5ZDZwcFRnZlZPeEN1aVlELUMwTlV6VzNPNVZsSmNCWG1UWS1HSmVUT2pCZHpqUjl3WHUxdTc2MGdYdjd2UW8zRFVFWFJfakVhUDNKQk9DVzhUMXhoQWZmUkYyR3NFWEU4eXVNSWo3ZXpkSWNfZzRIM3lXdS14TFU0TG5IWlVqZTNFem84Y1U5ZU9Jay1MYzQ5Z2FIbjd2MkoxNmNiaTlQUE9jWGdTNFVWRVdjWmMyelNWeWpzNXJ3?oc=5",
+          "type": "news"
         }
       ],
       "ratingSignals": [
@@ -1056,6 +1349,34 @@
       "query": "Indian Hotels",
       "headlines": [
         {
+          "date": "2027-01-01",
+          "title": "ITC Hotels, Indian Hotels, Leela Palaces, Lemon Tree: Elara Capital sets target prices for hospitality stocks - Details",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSUxBSElUWnZZb1R1T2swb2NpcTFEem5hZlpGLVBiREZLZ0c4OE92OVpxdjU5OGt3VnJPVjMtb0N0VWF1MFUwUXlnTExWOTE4MkR0OU9tdk5NLS1tTng2MFFWWWEtLWlXUjlfRmszamFmNzN0NWVTQmhoRllxMS1nYXlrUk9YLWRGUkRVblNOb1FXM3hXTnFQR0tObGxiRU9GNmVzRm9pdzBCVnlNaVJCVWhaTHpEVXppVEt5RWFScS1ueGg2cU53U3k0enRtcEVUSEZWUjZ2ekNRbUloNG1LUUdJSVdHS081dTM3czRsUEE4clpQd2pabDNOVzZ4aXpOZjdHdUE1aEl3OUxteDFJN9IBlgJBVV95cUxQYXQzU3B1VHhac0VxNTBfVjBUQk1aNUkxMFR0dV9ad3pJcnlOSWxzX3JYVmtqRVpUTDgxQ2psZXNrbWZRQW1RbVd0Tk54UEg5QVNsYVFFWm13TnA0RjhDOEk5MUh4aXMxZlhzM05zeEtHVEZKU3lyQzNyWW1nRW1NVG45aWF1UzMyRFFYVDM3WGJ3X0oyU29ybE5tZ0prZGQ1OFVLZDVMZ0cydmFqcU9WbWNVcUFITUJ3MDVVLTAxWTY3ckw0eGF3VnhCV19FSkdLMkRqV2xaOFduM0hCajM0ZGFMUWU0ZTQ0b3E3RWI3VHh5SnFaX3hQV1lNWUVvemVtekdZUW4yQXludDF3NmNobEpGaHIydw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "IHCL Opens Himalayan Woodcroft – IHCL SeleQtions in Himachal Pradesh",
+          "source": "https://safariindia.com/",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6RVNCRHJQRTd6SWItMXBPdTlCa3ZWdi1xSzhienZhTEZQTkVrR1lVMEZtemlDVFM4ZUJENW41U25HdFNXR2RDSG11cElINVFSSGprM3kyMEV1WTVsN01pUzM1dENfUQ?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "IHCL Opens Taj Yelahanka in Bengaluru as Its 400th Hotel",
+          "source": "https://safariindia.com/",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uLTZnQmpsMEtTZU9MVVlyWnE1V1BfQ19tSFpGeERQSmlaOXU2M2twcFk3QXJIWkY4ZTZoNS01Zk5oa3JGLXFKZzhvd0V3bFVVUFo2eXpoV2IwSVUxUzNZaUgtajk5MWhNaG5V?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Taj Palace Opens in Lucknow",
+          "source": "https://safariindia.com/",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbFNfcG1FMnY4OW9kYUZZd013SVlTUGNHQTRBMGhBUS1WRWlJS1ZiUDFPbjJCcEEtOHdXNlpfSVZHOGtJeFBxbENlUkdwaWZBT2dnVHpnV0NCeEF0Ry1LZTJR?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2026-12-31",
           "title": "IHCL Appoints New Vice President – Africa for Taj Hotels",
           "source": "https://safariindia.com/",
@@ -1064,51 +1385,23 @@
         },
         {
           "date": "2026-12-31",
-          "title": "IHCL Reports Q2 FY2027 Financial Results",
+          "title": "IHCL Reaches 628 Hotels",
           "source": "https://safariindia.com/",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tcERJTW01Wkdud0dndWVYZEtkYXdjSnZ6VFdELXF0QXg4c1laZUtEZkdzZHhPdlZVcXg4Um15dW5oVVFqei1RVC1fRlEzeFoyOEl0cF9oQ1pvVHJaQVJYc0VWelU4dXJ4blBiVTBvYkxheEU?oc=5",
-          "type": "results"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GdXhDYndJN1hybXhPSVhXQVBuTjdKXzN1UERnMzJXZkplaW1LNEdySFltOEhKTDdZMXRUN0pDQkZidGEwblJmQzcxV0dSNFA2dWVNdUd6ZVRuYUJN?oc=5",
+          "type": "news"
         },
         {
           "date": "2026-12-31",
-          "title": "IHCL Launches Taj InnerCircle Member Experiences",
+          "title": "IHCL and Adani Airports Sign Deal for Eight Hotels",
           "source": "https://safariindia.com/",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MENXSjBlaDlqVE9tVVAzYnAxT0VqeUZtcXpjZE5PakFNeTYtcE9MU2ZvV01tSkNDa2NvalVyMHF4SlNTdUtPVHdRajdsWEJqYzhzMzVUOThkRkRJY3NfRVVsdmpaN1NLQ284NHlMeXhuNGQ4N3FvNmp5U2t4Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWFfV3lNdzF2UFBGTkNJeE9CRGFURS1CTkJaSnR2ejdjZDBsRzdCZkZaUFNfZ052SEE1Ylp4SEVpZUpNZ2pSWWZQT3ZsM0p3NVF3ajVhdHpVMWotc19PYzhTRTFHQ25rWmJldG9JaWdOblpGNnJmdGM5T0RrZS02ZA?oc=5",
           "type": "news"
         },
         {
-          "date": "2026-12-30",
-          "title": "Stock Radar: Indian Hotels stock on verge of a breakout from 40-session consolidation. Time to buy?",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQURtbTJmdnQtNi1vdXdDRnZOei11MV92blF1ZmxfVFowZTZhUVl1VF92aXNCaGp1cmlrMURpS1I3QkptbERRRVE1X0lER2U2eFdHMk5LbXh0T2NKQkVKRk9Ec01KRGVlQVRCczl4TllUcEVOZmJad2M3NkJkVENBV2FPdE8tTlE5SXZ3Z2N2UjR5d2NZa3ZHazJkdkY2Y3Z0OWZBMFRQVjY2QjVKSWh1WmxId1ctTkl5dmlOUUpVSmkzNDZhTkYtTW96aHpZT0IxQ1otSGphZXVPenJmcFhsVmE3Z0ZRS2NTUDlhcHdxVWpxTFhpOEVfVTJXWWxSaDDSAYQCQVVfeXFMTk02Q2hZWlBrQzV4bW1kSjNDOXRqOTd2R3J4THFvYU9BWnkxTjcyVjNNcXQ2N255SUdGYVNIWDdmT3Y1cmVSOGhLNGhfSGZNdnU2ZEZzWFlKTDVPMHJLdTRybG1VUnRpLURYVW5KUy12R0xDODFCOHhYWjlUbUg3a3lKeHM2ak1JYzJoa0xpUEdsam93VG1aSUZZb1AyYktMRlRISHYxMGNmMThWdURFMVEyN0Q3WGJzTHdZVzE5eE55Y19aa3NJRzBKWUNhM1phYTZsNkRTTUJYa2VFUDQyaW1QUUo1ckZybWU0ZHoydEZCSEhGTmFYNnc3aXI2anR4aENWVmY?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Buy, Sell Or Hold: Tata Chemicals, Hindustan Copper, BHEL, Indian Hotels And Kaynes Tech — Ask Profit",
-          "source": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUlqS1ZLUWJ3UWZpY2Z5aGF5b3EtWFRzc3htR1ZvV1lqeU1FQWp3eWlMcERkYjhfV1Z6U3Y1T1R6WHJ0M2dGSlczUEpSdDVLX2dwV0xTTnBQbkpEbWszVkcwOURHekQzeDJNb0V5ckp0emx4YzZKWW5fQk56RlFhTlg1RTN1MTN2Z2x5R2hXUHctUmNGQjZyd3hqRGZuS3U4MldfMmJrRnQxaklhTTgxM0RGR1FWUXFyaFFlOVFseENmWV9Ea3gzM2s5YmR5TkRfWHlDd9IB3AFBVV95cUxQOFJLemlWYlc4UGY3ellvSVVrMVZsa0dBc3FIYmZ0eDB1NF9zZGhJUi1PcDJQOHpfbUdQNDJRUktrQkxNbG9vRG9yMTV2UUQtVnZYbzZIbjhfSnd6X1ZIbzFJa2l0Q09RT1F3ZzFJUGpfNWhLLWZIZlRGMG1YQzhIZ1ZVZXhWNUtNcVJ1UHlkZGtwNU05MDVqTkV4VHFub2w2Z1hRdmRLSFRrZnpLZFMzX0NOeUxvSmNUdDE3NU00OWI1amgzUHhZWnJ1bloxSWMxVXc3M1BIUXlFRHV4?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Chandan Taparia is bullish on Indian Hotels & 2 other stocks; here's why",
-          "source": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcTkwV0g2U0dvUVpaSENPck5QcTRCOGdUcnpMOWozVC1lRU02ejBtNlJ2NFBZMGdESmN2RUxrVkotSElfYU9ReHE3Z0ptZk13X290WnBmNHFWUW9xbHBTVGxuS0JtcTdORE1BX0loNmlWdlVVb05rdGFGWGV5Ym9vNFdIQVprcnlfeTBMRnA2c2F6WmpsZzg3M3QzRTRDTWRsTHZMSXJGLUY2ZHpzS1BjN25HdzQzMEZXLWZORV9vSHQ5RW12N0tPUGZ4bWFxUk9VV0HSAdcBQVVfeXFMUE5WcmtPVExjdzRiNEFwSlJZcEtsY3J3amRZY0UzX1BENk9sbUdwdDVRSGJlUzBzYVgzeTZfOE5sQTA0OW1XMnJkR1pPYTJBekZZV3lFT1NMaHI4Rm5VMUp2QXdrTnVRdHpQREpMZThvRnhKX0lDVktBZUdDR0F5QmMyNUVMNnZCVnRDYk5DQ0MxZmxZYnh2eFdvdlRBM3ZxYTV6TUVDcGdXUXpYM2pQREVLeDVjbGl5RW5TRzlFUzM5czZHTS1XcXQ3bFhjaFUtMkd5aFBSTlE?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Domestic travel cushions Indian hotels from global headwinds in 2026 with premium occupancy at 69-71 per cent; ICRA sees 7-9 per cent revenue growth in FY27",
-          "source": "PropNewsTime",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQWxlVjFNQ0RyS2ZNbXpjT1FpcUtuZElNekI3eURPVURldFZETV9waEdza0pWZUxNSnRRaUxQRHkwX1lxUmVHajBNM1ZPWkpCX0VuVm9zRjFQVkM2Slp3S0xyaUdNQzdVQjAybTk0LUtHMWR3dEtpejBpOUlHcWppTkJjVjZ0ZmhJcjEwQ3RNcDd0MnhyUDZzdGVLeURrSFhQWmxsNlFVeHhkeVJlSXZTcEpQZm5TU29GR1JjUll2UWR2WXU2TjRLbWhQY3ZwTHNkMEk5VFlJZm5jRExOTzNXdGRZRWtzYmwwVHFKV2pQVV94d01EVFRMaWpRVWFfYTBMWS1hTUY1QkQtWkZjYzgwVDNBa0dUOHVLY29JcEJkRlJzUUFTLVRha05BZ2tiVVNG?oc=5",
-          "type": "results"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Divis Labs, Indian Hotels, Acutaas: Top stocks to trade — Check key levels, targets & more",
-          "source": "Business Today",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQVVsSGU0YnZhckdYSmg1d3RUc2lwN2x2YTlVdkpsclVURFJhR2hfMEVHUDY2QVhNM05TcTJzOVNFNk02X1BMLUhRS0tvRzhwdVNHMjdwSVA4Zm9wd2pTdkVGWTdXemtnMjhIei1QY3I5Y0t3ZUFoTEMwN2NSeEpQUFVVNWZ6aTBTdnZOYjd1MnduSThmd3l2SUdnV1J4bXZyYjhLanRDNHJWb2JpeTdNeHM3bEN5TG4wd0daYTYzeG4tOElYa3NvODl1cE1sWGVBNE9vTlNCR2h3S3R2MG9BeXN3SkNvOUY4R1hBR0VUTE_SAfYBQVVfeXFMUGNuc1FzUEV5ZC1SR1QwOVY3TmdaOHZsQ1d3WDI2b05sR0ZoMnItUzZDblFsenA2c01fX0EwQ1phbEhUNnNPT0hMRUMwUHI3S3J0ekdEX0JWcG1TQ1FVN0VFTU9LV1RWX0l2Qy1yejFtQ0V4bFVrWGNmMTA1czZfMzZKRmZnRXNiYTU4WkliVGFyRmQ2bGpZaUIwV3lUVkxHZnVHcENzVDVHekRmUnFqQjhKdmVuRERHVnBTMy1LX3QwVE01Y084TVd5NkpBMGkyVDc4a2lzTGQ5V3JVMW1rSUE4SlBxWmJvUkgyZUxFcXBmaXBNeTln?oc=5",
+          "date": "2026-12-31",
+          "title": "IHCL Signs SeleQtions Hotel in Bodh Gaya",
+          "source": "https://safariindia.com/",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03MlZMZWpCRmxJbk5uU0RGcXNGMHlqSEZmRmpGYnpXZ0JwZXZqeFlfQkk3SFpLUGMtcFhycmFrVHJZM0FkczZKWGozV1FMdVUyNDVwQkpCdW9EQmh4b280VTg1aVhqbFFDY050QW1DSGVPMVE?oc=5",
           "type": "news"
         }
       ],
@@ -1118,10 +1411,24 @@
       "query": "IDFC First Bank",
       "headlines": [
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "title": "IDFC First Bank Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
           "source": "Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tdlA2TFJMeXJKVWY3S1Rzc2RnWE1BdVREcllqYno5STU1VnJ5d0dPYkd6ZHZ3SnJ6cktQaDBad2JSNlZ4cENCbXRNcTdueE9OV0ZWMG15Y3Z4NWt0T1ROb0VmSmJkTzhNTHRJMUJzSFRSZFM2RE0wZkRR?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "High FD Interest Rates: Know What IDFC FIRST, YES Bank, Bandhan Bank & 2 Others Are Offering",
+          "source": "ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc0dwTF9NVWlsNE9McTZ0ZDVvdWhSc0kxamxoQjFwMHN3Vm8xZmR4d0sySlllQzB2WHNPeGotWHlvb0NaYnd1SFpranlQY1RETDVObFVvN0ZGQzFhOFZxSEZmNHEyN0I0UUd3VUkzZV9ySXBxR1k1eWZKNWlQbks1UlBnU1JuZUoyQzJrTmd5a2xDN3lZNzFLcE0zYkRveUJIZmhIc1lHRmM5NXNEd0JIQlk3eFBhNVctQmh1S2l0STIxaE53X2Q1cGpZcU5FZEktRjNFWmhtR2RXSzVpa2k4SWhvZ1ZUMHhzS1k1Q2pxRnpzOGp2d1FOTNIB_gFBVV95cUxNODEtZS1SZHZiLVNzdUc4alBKZ0VNeElNRmtzVDBNaklTNTZpWF9iam5lOHViaHJ0SkRIUWprRkNGZGtuQnlGNXJGQXpXb1BCZHcxOUo5VDN3bGRXM3hhMEhNb2dSdFRTWVZRNE91WjF0T0hlUzgtS2RZb1pWRmNlVWhQVnRBc3M0RlR2dDZTd0d6eFB6T0xRcUNzN1Y3VE9qaGtNY0xWbk1OYkNydmt6U0tYVmJfanJuMC1LdzlqSzEzbDBwTFlqc2xuZFg4bUZIdDRJWFloWV9PRUtjYW1rMmhudUg1TU9TTXNSUExhSk9NUG5fRlFSeDIwUnBRdw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "IDFC First Bank vs Bank of Maharashtra Share: ROE and P/B",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzZubDhKOFBNbTFmMWZQbUhUa3diUS1yc2lyOG1FQlk2WEZ1elowQVhyUFJxUFp6bHpXa2IzZi1sQm5LN3AzY0VEWGo2NE4yNmNXaHl1N043aWFyYW5fNFpWQUoySjFOQ3NIcm1mcmJvN1dyN3RvcnVUVmdCMnlSdlpYajQ3aU4wT2FRYmNB?oc=5",
           "type": "news"
         },
         {
@@ -1129,13 +1436,6 @@
           "title": "idfc first bank share price fall after fraud",
           "source": "bfsi.economictimes.indiatimes.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWR3WW50WnRiYjF0Qk5iVmViQzdPbldzVDF4SXpFRDBXV0NzRVUyeExIZC1wakdrNTA2VE10c2hQbnVsdEhVMm9RcUh5YVVQZEN2Q0RlUjU4UVF0M29GLVNZWWNTank3RnZXNmxBRU1zbkdMUjh2allCbGd6VG8wRzJ4cGY4dFN2T2ptQkF3NXBPOFdn?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "IDFC First Bank sets Dec 26 EGM for ₹7,500 crore preferential issue",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWRHRDZJZFZObnRWSjBjai1oMF9CaENPUDdpc1dwazRkTWdDRDV4RVl3WGRYS3VQUVNZQ29vRW90dnZRY0ZhYllZSkt1Nnp6Y3h2MXRwN2tpdWxab01ndlIxdkF1NTFpQnR3SE5Bc0ZYMlR2VGlDMFlpcUU1MnZJSkFmM2Q4akt1ZDI1SllvRUtseHk0V0FvVUpOWGF6RHZHVDhLX0tiLVNOeVB2cUh3T0t0S1h5YjNm?oc=5",
           "type": "news"
         },
         {
@@ -1165,13 +1465,6 @@
           "source": "Livemint",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQkp3cnU0dUp5bmVubHNkRzRDUmE3Vi1XbC12alA4T012QUZ3Ri1IMENLQ29SNnVGd2gyM195UnBVN0tBR1ZyUlg4WXN0bVZDNG1kaWpwcGRmQ2tvcVUwMzZFUWtzRld1ZGxFd0NXRUk3VkRqd2w0bE9USXlId0V1NHFqRG9ZdXJJMEc2U0l6UUxfQ01DLTdJQk9DNERqc2JtelF3Q2ZPb2Z4NlEzRE9oajMxU0wxOWEzbl9ZcWNjUE9zcldfbkppQS1EM0F3RXdyZWh1LVVZZFExcU1hTG1NRWRTT3FMbWZidVVVSHdkNkhKcXFhRm81STlIa2x3SWY1dF9v0gGIAkFVX3lxTFBaSDE5aWNDUjBvT1AzNnEwTmE0emRZb3pCcExTWGxIWXh0blNhMWJrMkNFU1cyVDFHbk4xeTViZ1g4NllQQUFYWERDZGIxZHlaOUU5Q3RSZ3JwWGNfUXluYjdBVmlzZjFVN3BpRVJfUzRxVHpnVUxoTVRXNmRZak5KNnViTWRXaWV2UUozVktGZElQMTNnMnFpOHBoTGZpMEthQ3NoRXQ3blBKYmUtZl9zbDlmYzctRFNhZnN1WjNQeC1mRGdMVnBJRUpNakhSSnV4Wm1YeFY4c0NDczMyT3Z2S2tpcEJZMG5xNHc0U1dBZnEyMjBlUDdlcTVoVDZLSWNUcG1Bdkg0bg?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "IDFC First Bank Ltd. Market Cap – NSE:IDFCFIRSTB",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwWTZhdjBfbGlhejNhdWlIb3JCdlVtNFY5X216ajJFTzZsSDF3ZzFzblhBVU9JdVd5bDA5RVp2T0pkMHo5cVBvUEhNbzEzTElOYk1JamFESl9IeENVaHltd3E3UGNlVnpkNGszMGFBYmlxNXpVUS1nc1ZHdk9xQQ?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -1179,6 +1472,13 @@
     "KPIGREEN": {
       "query": "KPI Green Energy",
       "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "KPI Green jumps 8% on order win from NTPC, BCCL; still 45% below 52-wk high",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWi15bHE0aXFGYzNxdDk5ODVKdnRYbFBZTDlFbVJ1SEdoWXVtMHRjeUZRbUlfNktqbThNRlRwbGk3RHAyVnZSOXJNV1FQRFNRcUw4MGJuYmRrdzVqMVdSSUlmSUVZaU9PQ3FlMEpqaDFwdFVDcElUVUxzZWF3Wng2VWptNGJFZlVkN0w5V2F5V2QyOTRGUE5razczZ0R1N2lGSld6ajI0NmcxZmh0RGVpUFE0QkstMTBWQ0pBR1pVQ1JyUExFcFRNdV9sWlgydEdGclF0Y9IB2gFBVV95cUxNQlFCRnUyU1FqSlZhaktyYlVXcUVJeThhUlNudXFnUHkwelFQcDNOR1M0OFBjaVd6a0xZYVdUUkx3S3hEa251VWg3dU5CRU9jS21qSWxEeHJHT2xqekR2MldSLTFROGR2WGloZXZGYWhNSml5SmxZTU5DSGpjcV8wOXhxdVRyQjFqaWlITVdrNFpnbHNOc1FzSGpEek1JRUJIZ3gwUjVydzBCU1dNOHBfN19Pa2FfQm1NTFYzV3FKbkxaZzc2RWZMaGRfTWNOc0pqQlZKQkZoTFpHQQ?oc=5",
+          "type": "order"
+        },
         {
           "date": "2027-01-01",
           "title": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
@@ -1191,6 +1491,20 @@
           "title": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
           "source": "Moneycontrol.com",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONnpoMElWclpiMkdldFpnTXZZb1FtVzB3bUpxRzRFYWd5Wk9QR0xGdHpuSzF0ZFFpT2N1bDN4Y2RqbE9Qd0xfel9aZlZ0VGQ0Y2tOZE5rMzJkWXpSWXR0YVBESW45ZGJZNVJvRlI5clNUSWMzNWhUWHB1QnRZNUt6ODFvRUk0cW1DU3JoeFhRYzhGZ0p3aU00eGMxUElKZzJGNld5MU1Hc01qZTl6anZTRG4tVzhUcW40VDlvNzlsR1o1REFZZldyRDNYOVZoaUxHcjFUVFRFcDYxdUE4X2xTZHBRUdIB6AFBVV95cUxQUjM4S01QUDdEVUgtZUVTLTJDbGlKcTQzLWJ6RHlybWFQYTJ6NWwwTjA1NnBQRGpSTUJsN1VjaXhkdEN5eXR3dmhzaUFKS1o5cmlSVlY4X24zYU16ZkVRM1pvNmZwRmpRMVh6cEdUREhNc09fZ0pVVTRGdVdIc1JSdWdTQjRQRFNqalhiNVVteWlDWkVCVDVDb0FvTWNGek8tWUlkZk5zVlVuTk9KQ21MTHUxVzk1OG90S3BKZWxkNGQ0WHE2dmRzMktCVjhrU1hYckJQSm9RZzh3ZDRZaHBlVWUtTURELWhI?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "KPI Green Wins 525 MW of Solar Work From NTPC and BCCL",
+          "source": "Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQzROMlNsSmV2VmNaVFdpeE1mZngwTy1OY3lCNGNXWURKamhETzhYLTZyck83Nmk1eXEweEVIaUp0aGZUVmJmSVNTVFFjd3VxaWpDOGpuRzZDMW52cndJNHJRVWtQT1M3VjRaUl9YYzl0Qm5fU3ZsNzc4VVFRclNsYk5tTGY0WnBSNlFQbg?oc=5",
+          "type": "order"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "KPI Green Energy Receives LOA For 500 MW Solar BOS Work At Bikaner, Rajasthan",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQenpMMWYyb0U5ZVc1Q0hRMEM5djJHUzRDcjVlMVk0NGlKRVBSRW9wQTM4TFZfUnh1bkR5dVlpTExfNlV6LWlKT0M0Y1dnVEtQdC1TUkxTSUFwNHdNMlpFdG1rQTF1dy1VZ1RTdDl0TGlSQ1IwUjNMX2p3elJaMXhVbXFqdkZRVlZDX0I1UENGZEJxM0NDanVBZ0J4dDluS2tyNVVKMkdERlBva0dHNWR5X2FMLVFGcUJVU1JBUjlXYkRkOTc3STZMRUVpMFNyWlk5dHdrNVV5MkVwWHJ0M0JZ?oc=5",
           "type": "news"
         },
         {
@@ -1213,46 +1527,75 @@
           "source": "Sahi",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcGhvb0h2YUtUV1ptNDhjYzFkSm1LYXVINUVMVDlFNnFGY3FwSS1OV2gwUGQ5OGdCOFh0S3ZRTEloR0Y2aWU4WjYwWEVNNVFkYUVNaDloSUpDeVNLRzg2cEpucXgwSTJSdEJHSWQyUlc3cC1UZUpESWIyekFQRDJtY1h6T0hKMXpkcGFORWN3?oc=5",
           "type": "order"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "KPI Green Energy KPIGREEN Solar LOA NTPC BCCL 525 MW",
-          "source": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLV9Id3lqbXA1VG43RWVuM1NYQmhZdnVuZ0NyZllMLUJ6OFFOdUdnS2JESXNtZzAzR2pTOEI3elRTU1M2enV3VkV1OTJ1ZlRQVnhTdnN4a1NXSzUzWnZPTmhQcWZ5UWFLSThrNmtmNmN6UEJyZGF5Z1B4c3YySVU2VmZWc3N6V2dlOVVmSlFaMU1PYWtfSzlQRER1MnpnRml2aHNlUjdJV05SczlLMWQ3VVNuY3c3Ri01aE9USjVjRUVYNE1HaXc?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "KPI Green Energy Bags 525 MW Solar Orders From NTPC & BCCL, Advances Towards 10 GW Target By 2030",
-          "source": "Free Press Journal",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdUgxTXU5YnVUbTdOWV9pTTFqa29QOWwzZXk1U2t4cVZjdnlCSDc2UE1xcjV2SEczSm1aMXF6ZUtyYm9rb2d4UTJvNU90Q29PeUNEeWoyd2o3bkxpN2xSb1NfZ0JWLUZlMk1Zb3A2ejNGQkhVSFcwRXpBeXBHWlVKOWhLclpWNHdhTld5c2NnYXNGaXY0VEd2YmpvLWRUQjNSZG4zekpSQmxhQXZUZ3lxanZ6dzFSNkJRcEMzemg0Zk4yTTREejFNek1XMFRPNWtr0gHWAUFVX3lxTE1sRFk2SzZ4WGNfUUZsQmNUN1hiTkpGTkp1ZlZPMkd2WmxHaWtpM2xpaEQ0Y2NtYUVHM0FVbkwwZm1ET01VcEFhTjNLZ192MGJxcEQ1S09Rak9oajBCNGpnZFMxZHVlQ2NmZzRCak42R3lRRm1aUzNDdWFyRFFveEdYVW9NNGRFb1JPT2JGRk9OMWdIUnFoVm56elY2bU43ZTZ3ckswbmRFb3F2dFk1SHhoVWhGMmI5MnBKRXFucEdkcmhOeVpLdnltd1o4VFE3UUVrLUNva3c?oc=5",
-          "type": "order"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "KPI Green Energy secures 500 MW solar BoS and 25 MW solar EPC contracts",
-          "source": "Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQy1LNlJSZU43bmxCaVpodF9lX1BvNDlkaTl1Z2lFQlpnR0xtZm9mVFExYUlkV2VMVUJRcWNVMHBNVldTdHBlLVRqRThoTElVUlFWYkNSOVhOd1FCQmgtLTFyckZBLWVMSlpHMF8xXzQ1azMtTlAtalM5aUh6YnpEaW5GbXBHYktnVE96ZUtySkNYUktaUHFPeTdvWEFzMWdfaktCblpLaVk5ZW1M?oc=5",
-          "type": "order"
         }
       ],
       "ratingSignals": []
     },
     "KAYNES": {
       "query": "Kaynes Technology",
-      "headlines": [],
+      "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Markets Rally, But Kaynes Technology India Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXcyVUF2cGROWjhWQzJvM1BGNHVlblFyVzlXWlczQ2pnWVJLZ3pnVFNFcTkwaGhtNW9XMjEtWXV4N083NjIxMjN3UkFjdmZUTDlLcFNTTTc3UXE2MnJSNGp2bVJ3U0Ixb1A1SndXZno3MjJCWFlfQ09zaVVhd2hXelVfTVBDUENwT3NFelVrTWh4TzBkb2dfX2FmMUxhbXhfZWphdlNuZzNmOHVNSjhjOVRtUUExYkE?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Kaynes Technology stock performance in 2026: Returns and 2027 Outlook",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcktFUm8yN3NzTEVVRzRyT09wRDRUcExVRm5lMlB5ZlE1bjgyUzlJMXRyMDlnMWtBR0xIXzVxZnZ3SDdLZG5GUUV3OFVPRnNGZy0tQjVFb3Q4MWdoNVJHVWk1bnZWcWFDZGp2eDdtWDhSV1VPWDRxcUpDcE50aDd2ZGtjd0JlZw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Kaynes Technology Stock Performance in 2026 and 2027 Outlook: Down 41% as Profit Falls",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSURMNkJmTzhlVW5iczlxejdfOG9qME42Sk1FLTF6ZTdkeXJwaVBodTFkVHc5U01URDR4cjZ4c29Od3JNSmZQM2EwZlQzcnRGSFY3dVlJS0FLcGNPTU90Unh4eFg3RVlrZVVBZVRaSEJGOWtFeEVTUDZsTHNvQ2NtRGVBRXdWcDlYdTI5NjlsaTc?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Five Consecutive Losses Push Kaynes Technology India Ltd to a New 52-Week Low",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZXhpMnU3dmhvMU5vaURjQ0xfTU01dm1Hb0lTMDFrQWdXOU1CenNGZ0cyNEpQX2h6SHZwUTVwbVhrUTRBcmE4c0huVk41czhrcUk3MUFIOWdtQ0FvM3dIbkJrdmdrMTlRNW9hRVVaN184c3o2bDd6Q1NWS3V1RTBUSDgzbmVkWmJjTGNLbm50SDZqS1Jxd0ZGTmwxWVdHcWhpZk05Vi0ycTA0RS1RNS1INWdEaTc4dWFHQWdWRDJ5WXpaWUJJbVgwOW9JU0ZfSHVx?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQnB4Vkc1THh1eEprdjZOekVYMXd3dGRUY20wTzFjS2Q2enYzdFg5LXNqQkN4c0o2c0tIQlh4YllCLUpKZlVrRzlMRllSV1RWaHNaa1lrN3BDNzQwT2x6cXhuOGF0UF9pSWlWaDhTSUhidTkxTFRHY3N2WGl3T0ptcG5YaXRaTndRNnNCSGZoZ2hCcnJ2Q2hqbkVRb2JPV3I3U2xZMVBUZDBCSDRaZ0dSeEpYckRnMDVzd0pSZEhHOFdENHdSLWlDbkdib05BTHV5cVM4c2diUFN5NUpFbjVDQlBuQmhBaWZKNjF6SWl6R0xWN0wyU0wwMFVyWlpydlJBMDhwT3ZR0gGLAkFVX3lxTE5KQkZRR3NDVjdqT1ZCQXRuNkZ0MWpfWms4T0hPa2JBNjkyZnZ1bWVIbFFFSk1idGZFYzBqWjdQdVlPRnhtc3MxT2FnRC1NRXJzZFdPdjgzT0tuM2tDMS10a0h6QzdmUlRGSkNWME5DakxrVTlwRlpWTERONTZQUFIydmxOVlc4VTdSN2hyNXFJNHlKemMtOXQtalpVT3NXTy1nSVVHVGtGOVNMOHpQVHRZajJTeHJSRzRNSmNNN2l1OVpaakdPeURCUmxmWVpPVmgwZVZMRnAyN25vSXlEQ1VMMEFpRnl3a1puQkx0THdhVHV0R1MySi1PcnVMVDJoLU1VM2FIT1c0TWJpMA?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban",
+          "source": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXRCYlNnZzNBazl5VTczWWVuNWdpZkhNXzZNaVQwTWlUUlJDNHFvWkZjOW85MldiODY2ay04dER2eDVmcm5KLWd2SXVLM1pqbkVDVWVjTTdiTW1vamxEMXJ4TlhzQUFPSFN2NkVSblVBb0JRNVVGQ09hc29KM2pNN3JWcDhrajdoQVpyRVFCZjZocXRJb1lmdDFVY3Vxb3lYdFc2N0FBRk5ESDYtNmt0WDFnZzM1akNWMjNueW1mQlVRenEwRlRBd0tYLXdaMnJfVHJodzc2a0NTVlp3aUHSAeMBQVVfeXFMT3B1ai1UM2RuX2pyVVJLNVpmbVh3SVZRSmpfalpQVVRld2NCNmxORUEwYU9iVTlRNWFPWUp0bkVQaDZHWTBzYUJmRjh6MnNDa3RTMDN5bEQwNkN0Z0l3akE4dnpaelQtUzRpQVM5MWxBN3g4clUwQkl6YUJ3dFpmTzN6TkZoQVI3SnRsVVpacmkwOFIwdU1scmZuR0tWdVNGbTFJOExqR0JsMU9Ybmxpdi1hVV9XMTFVOUJya0xDUmYwS3BWc1ZGUXp1a3pIdHNKYlRPZ05ORXN0TUkwaVBOYzlwR3c?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Kaynes Shares Hit 52-Week Low as Profit Worries Linger",
+          "source": "Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWNZMi04ZUdlVG5pRk9LOXUtekExQzNtTWZfeVlycTZySUNZOURtRE5TZlBqZVBicGF3RFlSdlh4NG1FZG9vT1dQVGJhVHlpN3R1R09wQjlKNE1ZR3JFdl9Ub01GcXc5b3QyTXNmSUxBR3FXc2d2NnVaNFJrb2hicHFPT3h3MnNYVHVDVw?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you bu",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObHpEVGlPd0dnYXJRMmUwWVJBa0dacWJpR1VZSFFjbEZBdkI2c2hpS21NM3VYQVRvLUVOdUJOZ3ZWUU9FOWxiOHRkd3RRbFgzRjlQMmQxWHMxT2pNdHlOUUNDbV9lOC0ySWlfb2NaZ3FwNnhqUDYxQUhuYXVQaTUwX2IwbjJGTFhGbGYwUjZzb0V4OVEzNzFJb1hvWlhER0wtSFZ0THBuOFJ5Qk12bnptNUVOZVBZdDhtLW5HUDdEMXJsSWpWeW1reHJERlJKSUxZZWl2MUYyTTNxNW5uenBDeExFY0toc0tGa25CZXpZWmJZbHRtenppakY3bWlHSW43YjBYdWYtN29XZWIyMVRkSNIBlgJBVV95cUxQUjd6X1hKZEdfRjQwenFmUDJicGc5c3ZYOF9uZGdCb0NuUTFFc2l5VEVrVUxEcWRTSDhFTWF0Q2JTaW1XQ2g2amE5MWo2dWxiZEt0RTRzbTdhZnBNX1VTb2VVYnlkYnhjdXI5LThCRFEwMGNoRFZHdlVyVXNKWExMVzRKYV85Y2ItMk1RUDlfUzhWMlNjU2dfOFZZTVVvUVV4aUc2MEtIc2N1Z3RCUzRlaEpKU3VGYmU4RV8xSUJsTXVXZjg2ZXdDaWhELXRKajIwVDR0OFo5QS1EeDVzYXNpMmxyekdFc0lodE1iWDhrOHM2NmxMdXdiZGNkdHhnM21YRkNhUHpWVFV6VjZIVWVhQUdhbHhJQQ?oc=5",
+          "type": "news"
+        }
+      ],
       "ratingSignals": []
     },
     "WABAG": {
       "query": "VA Tech Wabag",
       "headlines": [
-        {
-          "date": "2026-12-30",
-          "title": "VA Tech Wabag fixes record date for ₹5 dividend, AGM on August 12",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkVFNjY0aWRDVEktcENrMnVfdUFoLW94STVJQ05uM2RMeVI4ZktjR1pacVR5bW9yQUVkTm9EQ0RoTFRkMklJSUFwMjlSVVMtRDhZSGV1STBiWDVhZm9fdXpFcFkwVzhuOEd6My1UeTFVVWVtRWVzSGFRNFJzY3paVEZOSXZEamR0Y2F0WUx1Y2F0LTh0bTZjWndxc2ZZYlc0MlBUdzF5dFlDWW1QSFRkdlE5YXNjRnEzVkJDM2lRaGxUcXJQbFlZbGpTTnRkMmdheS1tazlNZHRtRnoydnZvNDk4WGRYZWhyNEo4?oc=5",
-          "type": "news"
-        },
         {
           "date": "2026-12-29",
           "title": "Not Just Large Caps: Geojit's 2027 Top Stocks List Has BEML, Delhivery And 14 More Surprises",
@@ -1301,6 +1644,13 @@
           "source": "Univest",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjlsREQ2V2dRcVdhTmVBM3B2UG9aYTZEM2NzODk2aHFhT3owVXdSY0FFeE5FWFV3dWl3YURZemVzemVjbVJXbGh6cnJ1ejZaX2JEYzRlb0ZyWkk3Z2c2ZUh0T1dnTGd6ZTgzWS1HZzROOVJfQWU5YzRTMzVSVVhpSWlB?oc=5",
           "type": "results"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "WABAG, Partners Launch $100 Million Municipal Water Investment Platform",
+          "source": "Machine Maker",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdU5pZm5aQ1BrVjIxQm9NVE1vS2d6VERWbktHampYNmsxenVZMzY2OHRlTlN5WEdna2FxVXBlS210RWJ5clZmQ2VoQWxlTWJaTDRHOEpZeGs1MU1zRlUyVkUtT0xTS3ZyRUcyd0ZqU2c5dlF6Szgwc3NGSWU4SzdaMERNOEhBXzc5WDBVQTZYMGhmY3NDeEJUMjExS2dBVHBwQWdQdlN3?oc=5",
+          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -1358,11 +1708,11 @@
           "type": "news"
         },
         {
-          "date": "2026-12-29",
-          "title": "Amber Enterprises India Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMy1RMUxsS3FUS2tLbDFnOUpIXzUtNGN1NFFlMVh6UVZ1U1RUalc5dTgxUm5ocUpMUjhWbFE1RU02aHJCZWcwS1lyYTg3eHNmdWlBOUg1eHJnMjB0SnIydlptelF4RF9TMzFHTUM5ZlNuSnVXZXkwQVpIRWFzQTh0bWhxVENOY0ZldUJsNGJWMA?oc=5",
-          "type": "news"
+          "date": "2026-12-28",
+          "title": "Amber Enterprises Share Price 22% Off High: Q2 Loss Why",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqT0JwN00zdVZzeFQtcE1YdTR3SVlLREZXeFJTRFUyTzYxNGxTT3pURTZlRXY1cVJkemUwWTk4UXlSY0tGaUg3UlA4Slc1X2p4WHh5UUxxSmtaYnE3ckY2NlRJMEd6bTVWLV8wOFNJMFVSd1JCNGhmSg?oc=5",
+          "type": "results"
         }
       ],
       "ratingSignals": []
@@ -1371,10 +1721,38 @@
       "query": "Polycab India",
       "headlines": [
         {
+          "date": "2027-01-02",
+          "title": "Polycab India Gains 1.50%: 5 Key Factors Driving the Week’s Volatility",
+          "source": "MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTVR3SWlTSkZLSjlOUFR1TWRXSXN0dldRa3BWazFGMmVsdk9BSEZoX1FMQVZSekdDcERJRU84bHc0aVB5ay1aMi1WeDBRR21PLW53UjNNVWtjbjdkOGlNQzJKSm93NTF2V2hpOElRblRCc2pMZjRRUzhRaHZ5a01sSl94SFBhU25OY0tqMHF6cElXVGQxWXRMc1ZBdHdSUnhEdl9YSEN1Z3RJU24tR3lZOXphYjc1YlAwM3hESGFYZEdsZw?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2027-01-01",
-          "title": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
+          "title": "Polycab Share Price Corrects 25–30% From Recent Peak Despite Record H1 FY27 Performance: 4 Key Factors Behind the Decline",
+          "source": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNU9Fbk4yVjk1VzdOX2J3TzYtMGJRdXlUbjVIc1FfRl9CY0ZvcVkwTGJOaExiemZkUnlGTGk5eFlNdFJhWV8zRnNMb2RCMkFlRG4zdkg3SUxUSlZnRnhEZnY1bEQ0ZDV1TUhUWFlGQld2UlBudkRCLTdqRnY2WGkzVzhmajRGZUZnOHRBTTZweWlvN2ZMU2dmb0lzQmxFSmtzbDRMd2x2aFEzVkJIeXJEdTJBVWNWUWR6NDVtM0hqYjZuY0tVZHJTVHYxRUZ6NlJjeWVGMzVXc0tfTHppZElMcXZrM052UEk4Mlh0Zlo3czVaQ0U?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Polycab India: 25-30% Correction Masks Record H1 Growth",
+          "source": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdU9lM2hiNWhoZl9CMWdVN3p0R09iQ0NNUHVFXzE0N3FWbUQ3YTl5MS1RV3gxdkZvZllNeGkwY1p6X0dBdEo2bm12dmZiNUpDdVh0ZnBCai10dGxfbUcwNlM4ZXlpcWt3c3VkT1NmNzNQaGJYODhwSHh6SlRFazJId2NxTnUwSjVVdGc?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
           "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjJmOVJKVzZtWlh6aDBzY3NFQ25iMUxkZUJLNk8zQ3Q0SkZQSmg1djBPQVpmRFNJUThDNmxYM0tzRXZ0d3BXVnliU0syYVpzc0d6MHVjZlNqZlZuZWl0MW5CeUZwZ0xaRHJGRXN3MGIzZjB3OHkyWDNITEdad3ZsRmRmZ0dBaFlIeEpHd1VnWEY5UEd2dmpsNlhZZlcwOXBhV2Fmc3M1d2M5cHk3QTIyNWQ2LTh0MnBWVUJsZllxZDlJcEFDLUR4N2VxbGkzR2hvRXc40gHYAUFVX3lxTFAzdjBUZzVVVUR5eFVqZ2pNaHdSTnJkUVZOQ2J1UFQxaVpla0ZmZTFtaEcyVHl5d0g2Q09RbDEzZkxqN1RYaks4NEFtMVgxcTVJQTFmTDQweXNmcDM2eFpMR1QyMGx5cG8zUUhpU2pGa1NVTFRUTk9iWkc1Y2UySXM1dF9WNS1oWDhncDRUcVRmM3VHTHpzV2JVRUp0UTRqVmt1M2t6ZXYzZFQ3OGxNMUtkQ0owVHZCNFgzRDlOSkh2NHVBN1dhUlk2OWFGZm1SbVNpSXVlMTBKag?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTXRRV3ZETFJ3RlVPcWpZcndxNVBiVnBUY3pTaTdZZ1l5c3BCa2RwZE9UWDd3bm0xS2JhcFdNTHFDWUxlc0FFOXdGVGIzN0E3NWVoenlpNWVVNGNSaHp0NVZKaU82ek1IXzlJelhDT2ZaeUp4eV90ZzFYSFI5cjJ3bjJET0VfQ2gzNDF6azlQaHZOZWwzMVFuNEFpLW9UQml6eVhYVzBrWHZJTk9QQ0NrY2EzVnJ4cmdkeG9hMkZhM1VQUVdwYnM3WFFWNFpCcl90WmdFdGRhZlY5NVNxdVFlS0pucXEzNDZhSE5FNTlxdkRZbXBMaW1Hanh30gH_AUFVX3lxTE5RcHJvYno0d2t6bE1pbFpxbXcxVkJpbzhJOU9PVUxaUklWT1h0emFvcFV1dkpxWkZPZXExSUY5ZVRYSGtha1pUc1R6Sl95TXRaZE5jMkJLdTJZc2NXOGMyejZDS3JoNkNqQ1pYOW5LQlFBRmN5TkFON0JOZjI3WjRpam1SSmJzd2cwWjlPWkVOck96UUxJQnVIRzN4SEk5UjRJSUJvV0wwSlUxSGllMHZGWktHRlg4U1FDT1RUWXp2SWJpWEJXNFZsRTJyUHJ0Q09MMEpIcFQ5ckotWTZqMzRiR3ZEYlNwc1BjcnphaDZ1SHY5aUJiaGU4MUE0dkFmRQ?oc=5",
+          "type": "results"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "US copper tariff puts Polycab, KEI, RR Kabel in focus—What it means for margins",
+          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYlpaMEM2NlBRcU1EdmFiYVk2c1ZIU0VZNkFzMXBoN3A5RXR4YTM4cGRkLVp6NG8yRnFDUUMyRVlmYkl1cnhtdTRaM1BZQWJna3pRTDkyZDJScExJUlA1dm9nMTQ2SjBMelY3TlRJbHp1NmdyLVJpT01ac0J0TnQtR0FaTVBPY1BfOEFTMlNESE1UTWZ2Y21BQlIwMFZLZllLenlfVlNKdmMtZ1ZtR0ExYVdXQTF3ZXZJYUVuMXRkRjdQTnUyUF9zaTBIRjJycDE2cGfSAdgBQVVfeXFMUHZ2cDlqREkyUmhDX1BvUndFLXdoTFZYbV9VRzVWT0RzRmREWkxwY3NXR0tQelV6UndVaXFtV3hJR1poZXZOWl9BTWt1aF9MMHJYQVZiaERYVTBROUhSUFJocUpVa1RlMXM2SERMNDdKVk1FZDNsU0hNbjJZczNwOUtaSmFqWjhhTzlNb1FmM21sTE9JNkZOMVRnOEFnb3ZQNmczVFNDb244dXplcVZzWWJDN016bmpyTC1aYjM4d0lLUUcyQUVlc1dwMm9kSTBENVJLcFBpUC12?oc=5",
           "type": "news"
         },
         {
@@ -1382,13 +1760,6 @@
           "title": "Copper rally: Price hikes coming? How it will impact Polycab, Havells, RR Kabel",
           "source": "IndiaIPO",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmhPblJXSFQ5bHJFX3FidmdrWWtMUmoxYk5KN1hmNzhIVkdIemhpbUdHV1BfWm53OVRIcDJPdXR5VFBIYWNhYzdZbDJRM2dZb2ZvbUlzQm1PblY3b2FjZVc4OFI3R2lOaU1FVHNRNUdjMXF1QWdLUWp0STA3aWJUeVRJYXJBczN0TE96OWlQaENxdGRBNEF3amZBVjFodkwxV1RkZHNUQjRhaV9wNnlGSg?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2027-01-01",
-          "title": "Laser Power & Infra Ltd (LASERPOWER) Share Price",
-          "source": "Business Today",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlFTaGgxd29JS1hnbC02QWUyVkV1azhVUTRRZk52Y1h3Z0NRYU41WDhtYTg0M256bHF6QndKQU1VekVKbXN2ZTJlTnFFTVdfejBERXJueXFzQW11MG03OHNkVGY0S0J3MUNVV2xxZmUwc2g0SUltRzdlNXBSb1FhN2ZlWVhPQ3NKci03VFNXTzY?oc=5",
           "type": "news"
         },
         {
@@ -1404,27 +1775,6 @@
           "source": "Fortune India",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnViamV0SnlHeHRvY2VyaW9OYjBpSzdDa250b3ROTTg5cEJNdlRHa0hBd0lFUkdrbExOMFFvMUY0Um5ickt4RXBham8tbjloTXpmZF9hbktMMnZPblVTR01wd3ZGVlQ5TXFrbEp4ZGxXYjJ4U3JWYnZFVU1KRXBvYzJmLXl4TC1kMjBZbGNtd2dVNVJoR2JaM2hKOWJZTjVRb3N4UE9zMUtKLWd4WHpJX2pLemNicUZHbXNMUWw2VllaTkxnWDJyc19jRlNNYUI10gHeAUFVX3lxTE55SDZKUkgwbHVYejczQmU5dlp1MkNVRXEyQXpTREV3alZuY0I1N2R1aVR5RmczQjlJaVdMRU5DcExJZS1rY2FYb3pCb1ZEZ2JBNEVBbTlIazI5SF92T2dKdTBTS0tRX2lmTVpfZ3NkTXNCMnZmNjVOWURZV3FVV0E0dG54VGZ0WTBBamNUeF9rT05ad0RiWmwzQ1JvV1Y3VUIxS0xmV1h2U19YYXgzdWlxMHFrUjhYZ1QxQ0tCNVFDSUR5VldsYUlCT28xVEo5WmlaMlpCWjZCYUoteVJjQQ?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Polycab India Share Price",
-          "source": "Upstox",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBldjI2Wm81OFlVS1pReklJU3JKZGwweE9xTWlFY2xHLTNvX0lndWN6eFFGakJ1cDNDY2NiMHNDclFIdV96Tnp3ZFM4TWZEVDU5NEdBaDdiWlUteHd2OTZTclZxcXNzRXVWSFBCcA?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOa2pTbDdheldoeFBDcTdXY3ZoODFVbWkyQjM4RktuSDlmSElybEtiLXhVUnF3dV9nRVdZRlNTdTlQYnZoeWZjZEt3eXA5V0Q1WU4ydnNWRlNKdkxqbmlFemNsSnNzUk1qQlRtWERMVXhxbk9ua1ZlZXhNMmlENkR2c2hIdXQ4UWMtVnpSUkRnRS1FXzNUaGdLcWJjd0FxcWVldmREbVhxdVh5UV9oLUdHSFdYQ0c3TXR6bmpIVi10b0xRb2E3aGtlS3FJME9HN01KQ2d2WHQ4NDZqWFlFOVE2UzRDc1dJWExTSXBnVUE0Tm9mbEplOV9iTXJzVHJmODNqdlJ3OXcxN3BWZGtRNFlnd9IBlgJBVV95cUxOVFcyQUtibHBLZW91aGtYWWlSVlFqR3BDZVZlSGZ2ekF4aEUyek5VU1Fpc3JOMFcxVHBwYVBNNG14UjZnUFM3Tk85WHp2UTIwZ0ZtSWo1QjRjbGk1T1E3XzJHSnB3dE1aSWlvMnRrLUdTWU4xeFNWUXN5dXBUZHlOTUxKdS1ZdnNKUE1TbDhOdXp1QzY0M2I1WVR0Q194RkdUTTBObW5Sc1c3N1U1T0d0bnowTXZqTXozTjZ2eV9ING1mMmNhVnJzajV0WmNUWFd5eHNnSU1GMnZLTmU5ZjRBMmJFWDZ2TUxCNDk4N3VtbndYdHo4NWtTWl9zY2hJTzFPbDNFb1JFU3RjeWF4dVhLTGZudEd4QQ?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Purpose will define why consumers connect with brands in 2027: Polycab India's Shwetal Basu",
-          "source": "MediaNews4U",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGlJNTlTSVpqMTBGcC0xNXJZRXV6WUNPb3N3eEJJdUsyaHJCcHp2emM0OTdIcDNDUk90Ni1TVDVTOHNpSVE2QU9rZUplYVEzenNZbHVMLUVqbVp2VFJLZE9iYmRkUmhLcFdDaFRnLVJNT0Z3XzFzMnVLcDJDMFRwRk1xRXBFSVRESEZpSHlac001d1J0NkF3STAxTk9kejJhZFotblV3UW85a2dia0I2d2JHeHM2YUxMWlE?oc=5",
-          "type": "news"
         }
       ],
       "ratingSignals": []
@@ -1432,6 +1782,13 @@
     "DIXON": {
       "query": "Dixon Technologies",
       "headlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZThhQmtIand5eHdaZXZlQUo5MGZsMXh4Z3lWaEltTXZlM0hPSGpyM1pfUGFIWWZNZnpVSzhSZ2ZDQ2ZhSDlHNkRDZWlyc1I5dzIwejU3YjdFV0RSM2pTNGxTQ0NybFlTWXd2Q0FkdE42NmdpN2RieGJoX09JMWN1ZVRjTmVkNGRxU1p0NGozbks0eHBPSUxQMDg0MU14TE1HZWVYMmlZRWE2TjQ2ZWMxSGxaMnMxd1VvVkR3WERhblhydXJiNmw1LWVHVTloZURHMUJodlJXc1U0OU9jY1A4UDlEeDhySmZ3c0dTdkE1ZWJ0b2JoeGFpaFV0WnDSAYICQVVfeXFMUHBLcGUzSVZxeGxoVEZRelVvWlJVTTdOTHdFbjFYX1Fla0pjbWtOZnlKY25rZmQwV0JSYVR4LTFSUmp1M0ViS1VWaGlnWlA4ZndNeE44a0JJMWRjSGY3WEZwcTNEY1dMM2hPTGFDN1dwRU1RV0JFS3VPOE9hNnh3T2VnQU9NaEpJVEVtU085UE5tQkY2TjFuRDZNZkUtVlNHWGU5bmZSRVlZSWNJbGhJOXhuQ1lsRUxrajBKdkJaaHI0WDNIejc4eGU1RE4wckt6UUhTS0RGX2FQMjJWODNidUNzQ2wwblhxUzM0dUJ4azNYbUZPdktmTmxRaE9Va0NVTEtn?oc=5",
+          "type": "rating"
+        },
         {
           "date": "2027-01-01",
           "title": "Dixon Technologies Share Price Rise and Valuation Check",
@@ -1450,7 +1807,7 @@
           "date": "2026-12-31",
           "title": "Dixon-HKC electronic display JV scrapped as China dilly-dallies on approvals",
           "source": "electronics.economictimes.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONG82cm8yMG5tVVNsaVRFbW92NTRIVW9ZSkhVSmk3SENhbGpsOVJtenNjRzBVS0hVMmdyU3FvR0ZyRmNMQjNjcld3alREZ3EySnhXdjMtLU9kaTd0Z3pBUDhWZ3lDczAwaEloZmpvbTV6V0czODllcmdhdmo0WjV3ZTdxTTZ2Y0NfU3BTbWYxYlRlcXlVb3U4aFFnMHlPdlVieF91STVkZThjQWk3MVJjX0d5aWpORDFUWm5WSGhpSmlEMENOaEVsRlFDZ3QtengyZ3JVd3lFWU02MHRaNU12UHl1LWtzSmlxZEFzRlI1N2pkUdIB9wFBVV95cUxONGdhMEJuZVB5elNEREpSblZIa01tSUhFLVFPVnNVYXJibjgyQnIwUWw0OXRCeHJoYi1BNndkSmx5aXM4X0kwQ0w2VnlDS0hSeENYSS1ISlQ1a2hTMFEtLVFHMGhPZHU5NkdDTG1LVlN3N01TZGZCd3Z0dlZidzBvbkhnVXNjMm1fM3lkNE1ZTjhON2J6YTd6aWhvM0dDTEg2NEpQTm4wbHM5VV9PeV9XMkpUeTJNa1N0VFZJUzBJcS0tX3VGTmVhR2lOYUE1cTd1S3hOSFcyWXNqeEF5MEQtcmx3UzhiSVV6VGtTck1kcmdPZE1KdVUw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONGdhMEJuZVB5elNEREpSblZIa01tSUhFLVFPVnNVYXJibjgyQnIwUWw0OXRCeHJoYi1BNndkSmx5aXM4X0kwQ0w2VnlDS0hSeENYSS1ISlQ1a2hTMFEtLVFHMGhPZHU5NkdDTG1LVlN3N01TZGZCd3Z0dlZidzBvbkhnVXNjMm1fM3lkNE1ZTjhON2J6YTd6aWhvM0dDTEg2NEpQTm4wbHM5VV9PeV9XMkpUeTJNa1N0VFZJUzBJcS0tX3VGTmVhR2lOYUE1cTd1S3hOSFcyWXNqeEF5MEQtcmx3UzhiSVV6VGtTck1kcmdPZE1KdVUw0gH3AUFVX3lxTE40Z2EwQm5lUHl6U0RESlJuVkhrTW1JSEUtUU9Wc1VhcmJuODJCcjBRbDQ5dEJ4cmhiLUE2d2RKbHlpczhfSTBDTDZWeUNLSFJ4Q1hJLUhKVDVraFMwUS0tUUcwaE9kdTk2R0NMbUtWU3c3TVNkZkJ3dnR2VmJ3MG9uSGdVc2MybV8zeWQ0TVlOOE43YnphN3ppaG8zR0NMSDY0SlBObjBsczlVX095X1cySlR5Mk1rU3RUVklTMElxLS1fdUZOZWFHaU5hQTVxN3VLeE5IVzJZc2p4QXkwRC1ybHdTOGJJVXpUa1NyTWRyZ09kTUp1VTA?oc=5",
           "type": "news"
         },
         {
@@ -1480,16 +1837,17 @@
           "source": "Moneycontrol.com",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd3EyaTJfcEZvSnhoaGRKX3lYVGtlZHE4QVZteU40cG9kR25LcE55RUtsOWFaR1FHZGw3dko0T29xNHh2SW1QeHJKWTBlSWJxNFA1c01JMFViTVFibWNkZ2JDY0R0eEczVXJRUktDUnBLZGE0cTVrRHgxeEZ2bkM0THp3NGhKNFpUTWpHWWdHUEQ5TVZDOTM1VVlmR1dmWjZ0T0MyZFRlV29nb0xNSGVLMHY4aHN3b1U1eUJlStIBwgFBVV95cUxPaVJXbDU0Xy1sYVNvdTVKVlluY2F2b2xkUGRzRlFWNVdTcWNmSWllRnBGU2FKdERpSGxjTzhIZlFqaEZUYm0teDVNdUUyUUMyWGJCUXNmazlvWUVxV1dqUll1TWFBRDNHQWRVR19fRHZUbXkydE5FYUlQNHBBYVlYc0d5a0pRV2FrWlhCZ0hRNGRMenR6RWJnZG5OdGE4akFmNkJkTmFXcjV3SEZyN2p1QzdIanV5MEc1TEM5NE14QTlsUQ?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Dixon Technologies stock call: Brokerages divided over growth outlook, execution risks after HKC JV...",
-          "source": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPazEzeWpacWdsOWY3TzFiMXY0VEZwM1NCc1Ryc3FVYWpqLUVVekNoeURXTHFuam1mOTlJTk02LXJLRzBnRGctc1Y4X0RSMEcxS3I5UzR2bW1CbDgyYUxqOWVGWWNVU2t1WDgzRU9hQTFZQmJJUzBwMFg3TUdGdWhRbWZ5b3BRY3VqTnQ1ZTRIX2pET1M2NURjRkJ4bFBTODhkUnA2X29wSERyYW5jLVpNX2xOUzhSZzIxYVhBYW9lLVpmbl9UYmFsZ2E2OTRFQjBhVWdXTUxYOWRYNHo3TnBvc0pySTNGM3kwYXdtQjR5Vkx2MzBUWTFKT012OFppRDNiOU1JbtIBigJBVV95cUxQNHUwRUNIdE1qWXFmWWRDQ0NEMFNPWFo0WTB3SU1UT2laZVdFbDZnb2tiQUNKZnRCUVpFVGFhRUU1UDF5ek0tR0lRMlVSaHBQMHNNV2xyS2xLNnVxazhCS3dTTV9ZMzlpTmJ2OVV1YXJ5YUlBTEVleGQyNE04Qk9yNnhiWjlXQTA0TXJaUEFGWlI5OEIzU0pvcWpfd1kzNzRyMHh4Z1VnOWp2LTZ4Y3BvUlFMRVFvVHNib293X3NRTHFlM05XQzNxSDl0bnBsMy0xZzlWNzRVcjlCT3d1WFQ3M2tqX0E4QV9sa2tMazNYV3BKQVNyTURTNFJWRkprR2J3WURyTFJKU1hfdw?oc=5",
-          "type": "news"
         }
       ],
-      "ratingSignals": []
+      "ratingSignals": [
+        {
+          "date": "2027-01-01",
+          "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+          "broker": null,
+          "target": null,
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZThhQmtIand5eHdaZXZlQUo5MGZsMXh4Z3lWaEltTXZlM0hPSGpyM1pfUGFIWWZNZnpVSzhSZ2ZDQ2ZhSDlHNkRDZWlyc1I5dzIwejU3YjdFV0RSM2pTNGxTQ0NybFlTWXd2Q0FkdE42NmdpN2RieGJoX09JMWN1ZVRjTmVkNGRxU1p0NGozbks0eHBPSUxQMDg0MU14TE1HZWVYMmlZRWE2TjQ2ZWMxSGxaMnMxd1VvVkR3WERhblhydXJiNmw1LWVHVTloZURHMUJodlJXc1U0OU9jY1A4UDlEeDhySmZ3c0dTdkE1ZWJ0b2JoeGFpaFV0WnDSAYICQVVfeXFMUHBLcGUzSVZxeGxoVEZRelVvWlJVTTdOTHdFbjFYX1Fla0pjbWtOZnlKY25rZmQwV0JSYVR4LTFSUmp1M0ViS1VWaGlnWlA4ZndNeE44a0JJMWRjSGY3WEZwcTNEY1dMM2hPTGFDN1dwRU1RV0JFS3VPOE9hNnh3T2VnQU9NaEpJVEVtU085UE5tQkY2TjFuRDZNZkUtVlNHWGU5bmZSRVlZSWNJbGhJOXhuQ1lsRUxrajBKdkJaaHI0WDNIejc4eGU1RE4wckt6UUhTS0RGX2FQMjJWODNidUNzQ2wwblhxUzM0dUJ4azNYbUZPdktmTmxRaE9Va0NVTEtn?oc=5"
+        }
+      ]
     },
     "TECHNOE": {
       "query": "Techno Electric",
@@ -1509,11 +1867,18 @@
           "type": "news"
         },
         {
-          "date": "2026-12-28",
-          "title": "Techno Electric Share Price Analysis 2027: Q2, Levels, Risks",
+          "date": "2026-12-30",
+          "title": "3 Data centre stocks within 15% of 52-week lows—Are reversals in sight?",
+          "source": "The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlNWWWgycTVIdTVKZmRFX0kwLXJVQUY5VFY5dGp4ekhic2VXUVhpcVdxRHRCM3cwNHdjYjZ5X0E5dldtc3gydGtiekJvbU9yWWxycFM0SkxEMXlIU2FsZ1NVRTRpbmxkTFZiZVVQM3RucV9vb3M1OWtPcUw0WmRlRWIzNk81ZWNDLVN5R2NOMUNuTkhoX01qVHFKdGhiVUFnQU5XZ2ZLbGpLckVVTmI4bmNtS1c5Yk5R0gG_AUFVX3lxTFBwWUFrbG16b1FNSlVyZldDeUJXOVVCVFMzMjZmZ2c0d25sWUdtS1Z1Rm1ZMEd6UUZDTmExSmc2dGJoWEtIUVAzbUtXQzl0M0FpSS12S0lPYmlSWDdKenZGN1V5S3phbTQxTlF1WXlRSmNqczY0QUZHel9UWF9uX0dsTkFKblJINjZoSzRkRU9xbzNtXzdaeTczZUJtTmhqelZJV29BNzFtYWVmMGhUMUdXV1lpbkVVbG1pay1kUXVj?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Techno Electric Share Price Target 2030: Rs 1,350 Base Case",
           "source": "Univest",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45U3FuVzJPZjJNb2VFODhocE1hdzdwa0c2U3R1clFMc1p2UUFrQzJWR0FTdTZpVUJxRW5VcnFFbHptbko4bjNScF9LY3ptUS1Ycmw3MGE5cWlqSHlqRmZ6M29xTVhRNm5IY2d6MEJLaG4tZlhSOG1HR0o1M01idw?oc=5",
-          "type": "results"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZ0pvRXJzbW4yUFJoU0Zweml1LVhPOGxrZ3hwcHNKeGpiRGFEamFybXBZUUlDM3lLVENVSUtaRngyYUJLc3lOREhlbDNUQmlxN09rMzU0YVVIZEVfazl5cFB2eVF1V1VvMkx4VUwwN0FHZw?oc=5",
+          "type": "rating"
         },
         {
           "date": "2026-12-28",
@@ -1521,6 +1886,13 @@
           "source": "Kalkine India",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFVKbk9jZU1PY2FJTTJpekswUTJLcVRkNzNXS2VBWFBxSDNIQ0R3alZYNDc1Ujk3ZldzZnJOQi1SbXVBUm9oT3NBdWF5R25TNmtyQ08yLWM1X2g5ZEgyV3F3TWNPdnFwNC1xV1YtZDVPTFJuMVZ2VnJLTTlfU3lpVl9yZmFjY3B2N1RrRk1PRUNXdXFyMkFvV3c2Mko4NjN2TFlrWXJqVkZEMWV5TDFZQVFSSDE5cHh5elhvN3A1ZEp4bzNMSnBSWE1KdEhyaGxxMm1wb2JTQ3REZ1E?oc=5",
           "type": "news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Techno Electric Share Price Analysis 2027: Q2, Levels, Risks",
+          "source": "Univest",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45U3FuVzJPZjJNb2VFODhocE1hdzdwa0c2U3R1clFMc1p2UUFrQzJWR0FTdTZpVUJxRW5VcnFFbHptbko4bjNScF9LY3ptUS1Ycmw3MGE5cWlqSHlqRmZ6M29xTVhRNm5IY2d6MEJLaG4tZlhSOG1HR0o1M01idw?oc=5",
+          "type": "results"
         },
         {
           "date": "2026-12-27",
@@ -1535,23 +1907,17 @@
           "source": "MarketsMojo",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3pfZjF6eDRlY1FCY2xMakhMOFNwNHUtakZwLTNraEJDdzNjYmNrejljX0JVNVVEM0dHTEtES2ZuQ0h5RmJKM0ktNGwwV1hHb2J3blM5RDh0Wk9tN2pLR1c2ek9vSXo5czJoM3h3b0ZnX3VFTF9adFFETGUwa2NWOUZlbGJYNFU5QXVTbEg2YWpTczU1THU0dXdGS0NTZ25BMmV5SkZGb3pVaVNGS3BfRWdzY2ZBdw?oc=5",
           "type": "news"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Techno Electric Trader Analysis | StockIQ",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOajFxbGR2MTdlSFNrdjA5emJUN0RJdm1LTzc0di1oUGxWY3hRX0I5cUhjdFl4VHhzQlhIRFhWQjBYVmVmSEZIT0piOXhZVlR1SnNIWG9sYll2S0RZdHp4OFJrSlM0b0REdEFWTThJOWEtWjlYWDlWR0o0aWJPZjhaRmZHX1NiLXZIUWVkN0Z5cmkxQXg2c2VWRzFHVEhiOGpYcjRZcGluYVc?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Techno Digital to invest around ₹300 crore for capacity expansion in next 6 months; mulls 30 MW of capacity addition in Chennai",
-          "source": "BusinessLine",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMUpFbDJ2RkRKQ3RDbXB0ZXJRa0t6T1BYa2tXN1paM1pXVWI5SGtIcWdJY1FRUXpCOHRZQUFOSjNrYnF5aWV2ZWw5NDlHT2Y1TDhVY0k3N1REbE5hbEdpRTRyZkl5TXhJNkZCRC1lRnJ1Y3hyUU5ieDYyZk9CVjhTVS1XUHVnV3pLSW1Wd0NBazV0RDk4QzBZdGhTVmZPanlqT3l0d3V0dk1MYW1fWElNcm9VbGhZYkxLRmd4aU9YWThMUzhfMUVxLXBiTm5LbUF0TTYzLWI0a1pIZHJmdUFSZmsxVWdhT1lQVnNwTm55NzBpUVNjazFZX3I2NWVlbHRVa05UQm0yRXJCdFctcGtYb2JRR0Rfbm1iQnNxV9IBowJBVV95cUxNaGVMcm5FNEotVTNXUUw4U2dmNjFlakhsWjQ5c2tua3hocGJkdnFmU3dKdGpEd0hNeTlDcEhGNXNvc3J5YnhaeWowekZFdlJUdFBiX3JvVVQtamlCbDJkMEJoMkdGa3lySXh0alhLTjFrMG1NeEdkeU1ROUFVSEstM1NPMURTTlVpNThVWFVPUFduRGRkbldHVVNLSE1KeFlhMlptSzFHUnZhRnllTE5jRjF2d0tVZ3NBQU5Vc0ROLWZsSm1SLTQ1RFRJSkc3QWp2LVdMZGJlTG01RXhHMktWSHU4ZFoyNXEtOW1JUnR6Rlg1UUs1eU1OaEVnVnNwZFhTZ3pvTzlKX1lzbTVrVUpuR1BjQTVNclppaU5tclAybVdJeHc?oc=5",
-          "type": "news"
         }
       ],
-      "ratingSignals": []
+      "ratingSignals": [
+        {
+          "date": "2026-12-29",
+          "title": "Techno Electric Share Price Target 2030: Rs 1,350 Base Case",
+          "broker": null,
+          "target": 1350,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZ0pvRXJzbW4yUFJoU0Zweml1LVhPOGxrZ3hwcHNKeGpiRGFEamFybXBZUUlDM3lLVENVSUtaRngyYUJLc3lOREhlbDNUQmlxN09rMzU0YVVIZEVfazl5cFB2eVF1V1VvMkx4VUwwN0FHZw?oc=5"
+        }
+      ]
     },
     "M&MFIN": {
       "query": "M&M Financial Services",
@@ -1577,6 +1943,13 @@
       "query": "Persistent Systems",
       "headlines": [
         {
+          "date": "2027-01-02",
+          "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONXlTOWZzeW9Sck9xNGdqdFhmZ3dscWpaUUYyNVVXdVNqT05HS2g1Wl9NX1A1MFEwNy1FeTBMekhxdFNCbDk4X0phSFZhT0FoM1JlQ2tsMXFZRWVSMDNzalFScTVuTWZMWUttWGt5NkJkSFl5ZUEyUWJwVUdKdjZrNTNCNG1jQW5ySWNwb0ttaG8tOGZkMWQ0ZVFDbW1oQ3p3ZHpQWWZfRmdoem9JTHJOalM0WUhNak1CMEhDdk9JckwzX3RYb2dSWVQ2aWV0aDllMmlqRnZKeDk0ZGNZS3BHTkd6cmdFb3JZV2JjR3AwUHBfNVJsVmROR0lMYUdKNTNjbTJYQXBNbDNqdTZOeHBRZTl3R0VFRzUzQS1EN2lBT25sejY2Z1N4d1BPaFhadENnMVpmMTZTYUpTdw?oc=5",
+          "type": "news"
+        },
+        {
           "date": "2027-01-01",
           "title": "Compare PERSISTENT SYSTEMS with",
           "source": "Equitymaster",
@@ -1585,9 +1958,9 @@
         },
         {
           "date": "2027-01-01",
-          "title": "Blue Cloud Softech Solutions Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWldpTnFvWWs0Z0hBYXM1SFNLWVdIQXNWVk5YQ0RHV0dHaG5VY1RYT3djc2ZHVHBiczNBR2R5VE1rcDNmNTNhQmIxd0N1RVpSaW42V0Ric2RQUzhSRzlhWE9janRrVXNDT2tRaDA3TWxsTHRONlRVVDhlQmk1cTNmRFhJcVBRc3pzUUZqbGMzaDFlX2c?oc=5",
+          "title": "Persistent System Trader Analysis | StockIQ",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLUJhQjA3VzFDUGRQSnNPMk1NQUxDbHo5bVBFS25DcWVzdWFIei1xVUQ1Z2o0SE5GcnJCeEYzeHIzWml4TmxMWG50Vko2RXdhNk1JUVRTdjVCTFlmT2lCbkU1eFhpSGVBd0RpWGhyTUdvZnd0ay1LTVdwNUxWaUtvbi1GaG1TeTM1aEVNUWRsX194dw?oc=5",
           "type": "news"
         },
         {
@@ -1606,20 +1979,6 @@
         },
         {
           "date": "2026-12-31",
-          "title": "Persistent Systems reappoints Avani Davda as Independent Director for second term",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW90ZWdsYU43NUtCUEJMZVcyYzNUTUxUdzMyS0N0LUNpNENmV3ZuUV9lbGNObFh3dFR0XzFuRFIzcUk4cHlzUExCeWNERWlnME1mQUVPd29UM1h0eGRYMXJ1UzVkODdERmZPemxJM1g2WWRZYm54Q0tjdjJUMkRfX0RyOWcxSVk1a3RGMjFVRERkUXA4N3BJT0JrdTMwSDVVNEpYMlhjdUFOLTktcWxibGpZZThmQkRGY3JRZWJJWF9mTm9M?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
-          "title": "Persistent System Trader Analysis | StockIQ",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLUJhQjA3VzFDUGRQSnNPMk1NQUxDbHo5bVBFS25DcWVzdWFIei1xVUQ1Z2o0SE5GcnJCeEYzeHIzWml4TmxMWG50Vko2RXdhNk1JUVRTdjVCTFlmT2lCbkU1eFhpSGVBd0RpWGhyTUdvZnd0ay1LTVdwNUxWaUtvbi1GaG1TeTM1aEVNUWRsX194dw?oc=5",
-          "type": "news"
-        },
-        {
-          "date": "2026-12-31",
           "title": "IT Q3 Earnings Preview: Nomura Expects Persistent, Coforge To Outpace TCS, Infosys; Rupee May Squeeze Margins",
           "source": "NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd1NHd3h1OTMyME1aTzBaSkZsdlRSODZncFNYNS15ZGdLTEFuckh1cjMxUHF0NEFmZHp1VVA1aEV5SjZFbENuVEEyRGJESElNbWQyclNkb0lENEJGSENBa1JiNkRXb1NuY3hXUDJoODdvNlFsYzd3T1BnR1JpU2tBVHNwaklDMC13Q0x6aGxjdm56eU1LcUdnWE1RQVRueEo5d2hzeEJGREY0aDVuOEZTMXczUVpiMkp2bXphUVVDb2xRQlhYRlRBM0hUdGcwR284bkphb1pIZ1NuX2JzVHEwTC1MbWo1SnRsWEhFTzMzOXMyV2Q2VjhiNG5kaDVwTXJSMWNoT3d3OGVqSWt2cGwwTldKS3BITEVaSG1OdXVWMNIBpwJBVV95cUxQeVJjUExUR2pCOGdPVkRqTlNpaUxKRFhzNjZVcWZwa2ptNmxGRHlNMGw5cGtXdGtEVnpqN0VZQ1BRMHdzNFYtMkFRVkNibkgzQVo3RHpiRmtlZGIzdU5hNWlkY2tsSWItZUEyNHlhLVJTS3haZ3gtVVRfOHdRUFotYzY0WjRvQVQ3dXNPWWIxSngxdndpWWdaUXBsLVdXeFk4b0E2TXJIcElpSEVQSkRhYUJQSl9YNFBSRjROcThmeWdUVmlSZl9HQVpraGpZN2FOTDBGTktVTlFJLXlwaV9tcWhIZjFRVnY2SG5EWTlwcXRSaTBIaFJQcU1oMGlkOFNTNExQMlRNangxWWE1eUllMkRiS2U5N0RaQWxGcXJ5VFllZUpYeXM4?oc=5",
@@ -1630,6 +1989,13 @@
           "title": "Persistent Systems Ltd Downgraded to Hold Amid Mixed Technical and Financial Signals",
           "source": "MarketsMojo",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGxVX2xxNTZyamUzWm9pbVZmZkt4aUpYMHVScldGSEdlM2VfLVhsSEZvQXlrZ0VMWUZMS2pKVV9aR2tiZ1FsY1VIU21CN2NRV3dOcXc1RUdrM0hBcmlWc0tvdGNTaEFMSEVEcVpPRnlCejg3UERHM1JReXdmcWUyVzZ5LWlOVG14anp2c0Zld2k4Q1NKOC14ekxiMFdlaHNjeDVHb3ZTdzNybWV1anJEYV9RNUpLT3ZqQzJOTTVVaUd6ZThSZm54OFN4bTVzVGJFN2FZQWMtUDE0cWxFMkFv?oc=5",
+          "type": "news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Blue Cloud Softech Solutions Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWldpTnFvWWs0Z0hBYXM1SFNLWVdIQXNWVk5YQ0RHV0dHaG5VY1RYT3djc2ZHVHBiczNBR2R5VE1rcDNmNTNhQmIxd0N1RVpSaW42V0Ric2RQUzhSRzlhWE9janRrVXNDT2tRaDA3TWxsTHRONlRVVDhlQmk1cTNmRFhJcVBRc3pzUUZqbGMzaDFlX2c?oc=5",
           "type": "news"
         }
       ],
